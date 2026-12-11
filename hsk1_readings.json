@@ -102,6 +102,554 @@
           ],
           "ans": 0
         }
+      ],
+      "vocab": [
+        {
+          "hanzi": "不客气",
+          "pinyin": "bú kèqi",
+          "pos": "phr.",
+          "vi": "đừng khách sáo, không có gì",
+          "source": "Bài 1"
+        },
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "pos": "adj.",
+          "vi": "tốt, khỏe, hay",
+          "source": "Bài 1"
+        },
+        {
+          "hanzi": "老师",
+          "pinyin": "lǎoshī",
+          "pos": "n.",
+          "vi": "giáo viên, thầy/cô giáo",
+          "source": "Bài 1"
+        },
+        {
+          "hanzi": "们",
+          "pinyin": "men",
+          "pos": "suf.",
+          "vi": "các, chúng (hậu tố số nhiều)",
+          "source": "Bài 1"
+        },
+        {
+          "hanzi": "你好",
+          "pinyin": "nǐ hǎo",
+          "pos": "phr.",
+          "vi": "xin chào",
+          "source": "Bài 1"
+        },
+        {
+          "hanzi": "同学",
+          "pinyin": "tóngxué",
+          "pos": "n.",
+          "vi": "bạn học",
+          "source": "Bài 1"
+        },
+        {
+          "hanzi": "谢谢",
+          "pinyin": "xièxie",
+          "pos": "v.",
+          "vi": "cảm ơn",
+          "source": "Bài 1"
+        },
+        {
+          "hanzi": "学生",
+          "pinyin": "xuésheng",
+          "pos": "n.",
+          "vi": "học sinh, sinh viên",
+          "source": "Bài 1"
+        },
+        {
+          "hanzi": "再见",
+          "pinyin": "zàijiàn",
+          "pos": "v.",
+          "vi": "tạm biệt",
+          "source": "Bài 1"
+        },
+        {
+          "hanzi": "王老师",
+          "pinyin": "Wáng lǎoshī",
+          "pos": "n. (riêng)",
+          "vi": "Thầy/Cô Vương",
+          "source": "Bài 1"
+        },
+        {
+          "hanzi": "不",
+          "pinyin": "bù",
+          "pos": "adv.",
+          "vi": "không",
+          "source": "Bài 2"
+        },
+        {
+          "hanzi": "高兴",
+          "pinyin": "gāoxìng",
+          "pos": "adj.",
+          "vi": "vui vẻ, mừng",
+          "source": "Bài 2"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn",
+          "pos": "adv.",
+          "vi": "rất",
+          "source": "Bài 2"
+        },
+        {
+          "hanzi": "叫",
+          "pinyin": "jiào",
+          "pos": "v.",
+          "vi": "tên là, gọi là",
+          "source": "Bài 2"
+        },
+        {
+          "hanzi": "没关系",
+          "pinyin": "méi guānxi",
+          "pos": "phr.",
+          "vi": "không sao đâu",
+          "source": "Bài 2"
+        },
+        {
+          "hanzi": "名字",
+          "pinyin": "míngzi",
+          "pos": "n.",
+          "vi": "tên",
+          "source": "Bài 2"
+        },
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "pos": "pron.",
+          "vi": "bạn, anh, chị",
+          "source": "Bài 2"
+        },
+        {
+          "hanzi": "请问",
+          "pinyin": "qǐngwèn",
+          "pos": "v.",
+          "vi": "xin hỏi",
+          "source": "Bài 2"
+        },
+        {
+          "hanzi": "认识",
+          "pinyin": "rènshi",
+          "pos": "v.",
+          "vi": "quen biết",
+          "source": "Bài 2"
+        },
+        {
+          "hanzi": "什么",
+          "pinyin": "shénme",
+          "pos": "pron.",
+          "vi": "cái gì",
+          "source": "Bài 2"
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì",
+          "pos": "v.",
+          "vi": "là",
+          "source": "Bài 2"
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "pos": "pron.",
+          "vi": "tôi",
+          "source": "Bài 2"
+        },
+        {
+          "hanzi": "也",
+          "pinyin": "yě",
+          "pos": "adv.",
+          "vi": "cũng",
+          "source": "Bài 2"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de",
+          "pos": "part.",
+          "vi": "của (trợ từ kết cấu)",
+          "source": "Bài 3"
+        },
+        {
+          "hanzi": "对",
+          "pinyin": "duì",
+          "pos": "adj.",
+          "vi": "đúng",
+          "source": "Bài 3"
+        },
+        {
+          "hanzi": "国",
+          "pinyin": "guó",
+          "pos": "n.",
+          "vi": "nước, quốc gia",
+          "source": "Bài 3"
+        },
+        {
+          "hanzi": "还",
+          "pinyin": "hái",
+          "pos": "adv.",
+          "vi": "còn, vẫn, ngoài ra còn",
+          "source": "Bài 3"
+        },
+        {
+          "hanzi": "吗",
+          "pinyin": "ma",
+          "pos": "part.",
+          "vi": "không (trợ từ nghi vấn cuối câu)",
+          "source": "Bài 3"
+        },
+        {
+          "hanzi": "忙",
+          "pinyin": "máng",
+          "pos": "adj.",
+          "vi": "bận",
+          "source": "Bài 3"
+        },
+        {
+          "hanzi": "人",
+          "pinyin": "rén",
+          "pos": "n.",
+          "vi": "người",
+          "source": "Bài 3"
+        },
+        {
+          "hanzi": "她",
+          "pinyin": "tā",
+          "pos": "pron.",
+          "vi": "cô ấy, bà ấy",
+          "source": "Bài 3"
+        },
+        {
+          "hanzi": "太",
+          "pinyin": "tài",
+          "pos": "adv.",
+          "vi": "quá, lắm",
+          "source": "Bài 3"
+        },
+        {
+          "hanzi": "我们",
+          "pinyin": "wǒmen",
+          "pos": "pron.",
+          "vi": "chúng tôi, chúng ta",
+          "source": "Bài 3"
+        },
+        {
+          "hanzi": "这",
+          "pinyin": "zhè",
+          "pos": "pron.",
+          "vi": "này, đây",
+          "source": "Bài 3"
+        },
+        {
+          "hanzi": "法国",
+          "pinyin": "Fǎguó",
+          "pos": "n. (riêng)",
+          "vi": "Nước Pháp",
+          "source": "Bài 3"
+        },
+        {
+          "hanzi": "泰国",
+          "pinyin": "Tàiguó",
+          "pos": "n. (riêng)",
+          "vi": "Thái Lan",
+          "source": "Bài 3"
+        },
+        {
+          "hanzi": "中国",
+          "pinyin": "Zhōngguó",
+          "pos": "n. (riêng)",
+          "vi": "Trung Quốc",
+          "source": "Bài 3"
+        },
+        {
+          "hanzi": "中文",
+          "pinyin": "Zhōngwén",
+          "pos": "n. (riêng)",
+          "vi": "Tiếng Trung",
+          "source": "Bài 3"
+        },
+        {
+          "hanzi": "大",
+          "pinyin": "dà",
+          "pos": "adj.",
+          "vi": "to, lớn",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "个",
+          "pinyin": "gè",
+          "pos": "m.",
+          "vi": "cái, người (lượng từ phổ biến)",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "呢",
+          "pinyin": "ne",
+          "pos": "part.",
+          "vi": "thì sao, nhé, đang... đấy (trợ từ)",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "一",
+          "pinyin": "yī",
+          "pos": "num.",
+          "vi": "một (1)",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "有",
+          "pinyin": "yǒu",
+          "pos": "v.",
+          "vi": "có",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "今天",
+          "pinyin": "jīntiān",
+          "pos": "n.",
+          "vi": "hôm nay",
+          "source": "Bài 5"
+        },
+        {
+          "hanzi": "喜欢",
+          "pinyin": "xǐhuan",
+          "pos": "v.",
+          "vi": "thích",
+          "source": "Bài 5"
+        },
+        {
+          "hanzi": "明天",
+          "pinyin": "míngtiān",
+          "pos": "n.",
+          "vi": "ngày mai",
+          "source": "Bài 6"
+        },
+        {
+          "hanzi": "去",
+          "pinyin": "qù",
+          "pos": "v.",
+          "vi": "đi",
+          "source": "Bài 6"
+        },
+        {
+          "hanzi": "点",
+          "pinyin": "diǎn",
+          "pos": "m.",
+          "vi": "giờ (đồng hồ)",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "见",
+          "pinyin": "jiàn",
+          "pos": "v.",
+          "vi": "gặp, thấy",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "课",
+          "pinyin": "kè",
+          "pos": "n.",
+          "vi": "bài học, tiết học",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "上课",
+          "pinyin": "shàngkè",
+          "pos": "v.",
+          "vi": "lên lớp, vào học",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài",
+          "pos": "v./prep./adv.",
+          "vi": "ở, tại; đang",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "没",
+          "pinyin": "méi",
+          "pos": "adv.",
+          "vi": "không, chưa",
+          "source": "Bài 8"
+        },
+        {
+          "hanzi": "学校",
+          "pinyin": "xuéxiào",
+          "pos": "n.",
+          "vi": "trường học",
+          "source": "Bài 8"
+        },
+        {
+          "hanzi": "朋友",
+          "pinyin": "péngyou",
+          "pos": "n.",
+          "vi": "bạn bè",
+          "source": "Bài 9"
+        },
+        {
+          "hanzi": "上",
+          "pinyin": "shang/shàng",
+          "pos": "n./v.",
+          "vi": "trên, phía trên; lên, đi học/làm",
+          "source": "Bài 9"
+        },
+        {
+          "hanzi": "学习",
+          "pinyin": "xuéxí",
+          "pos": "v.",
+          "vi": "học tập",
+          "source": "Bài 9"
+        },
+        {
+          "hanzi": "大学",
+          "pinyin": "dàxué",
+          "pos": "n.",
+          "vi": "đại học",
+          "source": "Bài 11"
+        },
+        {
+          "hanzi": "大学生",
+          "pinyin": "dàxuéshēng",
+          "pos": "n.",
+          "vi": "sinh viên đại học",
+          "source": "Bài 11"
+        },
+        {
+          "hanzi": "问",
+          "pinyin": "wèn",
+          "pos": "v.",
+          "vi": "hỏi",
+          "source": "Bài 11"
+        },
+        {
+          "hanzi": "学",
+          "pinyin": "xué",
+          "pos": "v.",
+          "vi": "học",
+          "source": "Bài 11"
+        },
+        {
+          "hanzi": "了",
+          "pinyin": "le",
+          "pos": "part.",
+          "vi": "rồi, đã (trợ từ)",
+          "source": "Bài 12"
+        },
+        {
+          "hanzi": "天",
+          "pinyin": "tiān",
+          "pos": "n.",
+          "vi": "ngày, trời",
+          "source": "Bài 12"
+        },
+        {
+          "hanzi": "有点儿",
+          "pinyin": "yǒudiǎnr",
+          "pos": "adv.",
+          "vi": "hơi, có chút",
+          "source": "Bài 12"
+        },
+        {
+          "hanzi": "再",
+          "pinyin": "zài",
+          "pos": "adv.",
+          "vi": "lại, nữa",
+          "source": "Bài 12"
+        },
+        {
+          "hanzi": "可以",
+          "pinyin": "kěyǐ",
+          "pos": "mod.",
+          "vi": "có thể, được",
+          "source": "Bài 13"
+        },
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng",
+          "pos": "v.",
+          "vi": "mời, xin vui lòng",
+          "source": "Bài 13"
+        },
+        {
+          "hanzi": "这个",
+          "pinyin": "zhège",
+          "pos": "pron.",
+          "vi": "cái này, người này",
+          "source": "Bài 13"
+        },
+        {
+          "hanzi": "字",
+          "pinyin": "zì",
+          "pos": "n.",
+          "vi": "chữ",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "汉语",
+          "pinyin": "Hànyǔ",
+          "pos": "n. (riêng)",
+          "vi": "Tiếng Hán, tiếng Trung",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "别",
+          "pinyin": "bié",
+          "pos": "adv.",
+          "vi": "đừng",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "别的",
+          "pinyin": "biéde",
+          "pos": "pron.",
+          "vi": "khác, cái khác",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "教室",
+          "pinyin": "jiàoshì",
+          "pos": "n.",
+          "vi": "phòng học, lớp học",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "老",
+          "pinyin": "lǎo",
+          "pos": "adj.",
+          "vi": "già, cũ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "高",
+          "pinyin": "gāo",
+          "pos": "adj.",
+          "vi": "cao",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "教",
+          "pinyin": "jiāo",
+          "pos": "v.",
+          "vi": "dạy",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "一起",
+          "pinyin": "yìqǐ",
+          "pos": "adv.",
+          "vi": "cùng nhau",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "可是",
+          "pinyin": "kěshì",
+          "pos": "conj.",
+          "vi": "nhưng",
+          "source": "HSK1 3.0+"
+        }
       ]
     },
     {
@@ -200,6 +748,365 @@
           ],
           "ans": 0
         }
+      ],
+      "vocab": [
+        {
+          "hanzi": "大家",
+          "pinyin": "dàjiā",
+          "pos": "pron.",
+          "vi": "mọi người",
+          "source": "Bài 1"
+        },
+        {
+          "hanzi": "工作",
+          "pinyin": "gōngzuò",
+          "pos": "v./n.",
+          "vi": "làm việc, công việc",
+          "source": "Bài 3"
+        },
+        {
+          "hanzi": "姐姐",
+          "pinyin": "jiějie",
+          "pos": "n.",
+          "vi": "chị gái",
+          "source": "Bài 3"
+        },
+        {
+          "hanzi": "哪",
+          "pinyin": "nǎ",
+          "pos": "pron.",
+          "vi": "nào",
+          "source": "Bài 3"
+        },
+        {
+          "hanzi": "八",
+          "pinyin": "bā",
+          "pos": "num.",
+          "vi": "tám (8)",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "爸爸",
+          "pinyin": "bàba",
+          "pos": "n.",
+          "vi": "bố, ba",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "儿子",
+          "pinyin": "érzi",
+          "pos": "n.",
+          "vi": "con trai",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "二",
+          "pinyin": "èr",
+          "pos": "num.",
+          "vi": "hai (2)",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "哥哥",
+          "pinyin": "gēge",
+          "pos": "n.",
+          "vi": "anh trai",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "孩子",
+          "pinyin": "háizi",
+          "pos": "n.",
+          "vi": "con cái, trẻ em",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "和",
+          "pinyin": "hé",
+          "pos": "conj.",
+          "vi": "và",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "几",
+          "pinyin": "jǐ",
+          "pos": "pron.",
+          "vi": "mấy, vài",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "家",
+          "pinyin": "jiā",
+          "pos": "n.",
+          "vi": "nhà, gia đình",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "今年",
+          "pinyin": "jīnnián",
+          "pos": "n.",
+          "vi": "năm nay",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "口",
+          "pinyin": "kǒu",
+          "pos": "m.",
+          "vi": "người (lượng từ nhân khẩu gia đình)",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "两",
+          "pinyin": "liǎng",
+          "pos": "num.",
+          "vi": "hai (dùng trước lượng từ)",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "六",
+          "pinyin": "liù",
+          "pos": "num.",
+          "vi": "sáu (6)",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "妈妈",
+          "pinyin": "māma",
+          "pos": "n.",
+          "vi": "mẹ, má",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "没有",
+          "pinyin": "méiyǒu",
+          "pos": "v.",
+          "vi": "không có",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "妹妹",
+          "pinyin": "mèimei",
+          "pos": "n.",
+          "vi": "em gái",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "女儿",
+          "pinyin": "nǚ'ér",
+          "pos": "n.",
+          "vi": "con gái",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "三",
+          "pinyin": "sān",
+          "pos": "num.",
+          "vi": "ba (3)",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "十",
+          "pinyin": "shí",
+          "pos": "num.",
+          "vi": "mười (10)",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "四",
+          "pinyin": "sì",
+          "pos": "num.",
+          "vi": "bốn (4)",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "岁",
+          "pinyin": "suì",
+          "pos": "m.",
+          "vi": "tuổi",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "他",
+          "pinyin": "tā",
+          "pos": "pron.",
+          "vi": "anh ấy, ông ấy",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "五",
+          "pinyin": "wǔ",
+          "pos": "num.",
+          "vi": "năm (5)",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "非常",
+          "pinyin": "fēicháng",
+          "pos": "adv.",
+          "vi": "rất, vô cùng",
+          "source": "Bài 6"
+        },
+        {
+          "hanzi": "哪儿",
+          "pinyin": "nǎr",
+          "pos": "pron.",
+          "vi": "ở đâu",
+          "source": "Bài 6"
+        },
+        {
+          "hanzi": "医院",
+          "pinyin": "yīyuàn",
+          "pos": "n.",
+          "vi": "bệnh viện",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "小",
+          "pinyin": "xiǎo",
+          "pos": "adj.",
+          "vi": "nhỏ, bé",
+          "source": "Bài 8"
+        },
+        {
+          "hanzi": "医生",
+          "pinyin": "yīshēng",
+          "pos": "n.",
+          "vi": "bác sĩ",
+          "source": "Bài 8"
+        },
+        {
+          "hanzi": "唱",
+          "pinyin": "chàng",
+          "pos": "v.",
+          "vi": "hát",
+          "source": "Bài 9"
+        },
+        {
+          "hanzi": "读书",
+          "pinyin": "dúshū",
+          "pos": "v.",
+          "vi": "đọc sách, đi học",
+          "source": "Bài 9"
+        },
+        {
+          "hanzi": "歌",
+          "pinyin": "gē",
+          "pos": "n.",
+          "vi": "bài hát",
+          "source": "Bài 9"
+        },
+        {
+          "hanzi": "书",
+          "pinyin": "shū",
+          "pos": "n.",
+          "vi": "sách",
+          "source": "Bài 9"
+        },
+        {
+          "hanzi": "女",
+          "pinyin": "nǚ",
+          "pos": "adj.",
+          "vi": "nữ",
+          "source": "Bài 10"
+        },
+        {
+          "hanzi": "弟弟",
+          "pinyin": "dìdi",
+          "pos": "n.",
+          "vi": "em trai",
+          "source": "Bài 11"
+        },
+        {
+          "hanzi": "读",
+          "pinyin": "dú",
+          "pos": "v.",
+          "vi": "đọc, theo học",
+          "source": "Bài 11"
+        },
+        {
+          "hanzi": "医",
+          "pinyin": "yī",
+          "pos": "n.",
+          "vi": "y học, thầy thuốc",
+          "source": "Bài 11"
+        },
+        {
+          "hanzi": "公司",
+          "pinyin": "gōngsī",
+          "pos": "n.",
+          "vi": "công ty",
+          "source": "Bài 12"
+        },
+        {
+          "hanzi": "都",
+          "pinyin": "dōu",
+          "pos": "adv.",
+          "vi": "đều",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "他们",
+          "pinyin": "tāmen",
+          "pos": "pron.",
+          "vi": "họ, bọn họ",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "小学",
+          "pinyin": "xiǎoxué",
+          "pos": "n.",
+          "vi": "trường tiểu học",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "小学生",
+          "pinyin": "xiǎoxuéshēng",
+          "pos": "n.",
+          "vi": "học sinh tiểu học",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "中学",
+          "pinyin": "zhōngxué",
+          "pos": "n.",
+          "vi": "trường trung học",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "中学生",
+          "pinyin": "zhōngxuéshēng",
+          "pos": "n.",
+          "vi": "học sinh trung học",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "家人",
+          "pinyin": "jiārén",
+          "pos": "n.",
+          "vi": "người nhà, gia đình",
+          "source": "Bài 15"
+        },
+        {
+          "hanzi": "年",
+          "pinyin": "nián",
+          "pos": "n.",
+          "vi": "năm",
+          "source": "Bài 15"
+        },
+        {
+          "hanzi": "唱歌",
+          "pinyin": "chànggē",
+          "pos": "v.",
+          "vi": "hát, ca hát",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "但是",
+          "pinyin": "dànshì",
+          "pos": "conj.",
+          "vi": "nhưng mà",
+          "source": "HSK1 3.0+"
+        }
       ]
     },
     {
@@ -297,6 +1204,365 @@
           ],
           "ans": 0
         }
+      ],
+      "vocab": [
+        {
+          "hanzi": "多",
+          "pinyin": "duō",
+          "pos": "adj./adv.",
+          "vi": "nhiều; bao nhiêu (hỏi mức độ)",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "菜",
+          "pinyin": "cài",
+          "pos": "n.",
+          "vi": "món ăn, rau",
+          "source": "Bài 5"
+        },
+        {
+          "hanzi": "电脑",
+          "pinyin": "diànnǎo",
+          "pos": "n.",
+          "vi": "máy tính",
+          "source": "Bài 5"
+        },
+        {
+          "hanzi": "号",
+          "pinyin": "hào",
+          "pos": "n.",
+          "vi": "ngày (trong tháng), số",
+          "source": "Bài 5"
+        },
+        {
+          "hanzi": "会",
+          "pinyin": "huì",
+          "pos": "mod.",
+          "vi": "biết (kỹ năng), sẽ",
+          "source": "Bài 5"
+        },
+        {
+          "hanzi": "饺子",
+          "pinyin": "jiǎozi",
+          "pos": "n.",
+          "vi": "sủi cảo, bánh chẻo",
+          "source": "Bài 5"
+        },
+        {
+          "hanzi": "面条儿",
+          "pinyin": "miàntiáor",
+          "pos": "n.",
+          "vi": "mì sợi",
+          "source": "Bài 5"
+        },
+        {
+          "hanzi": "新",
+          "pinyin": "xīn",
+          "pos": "adj.",
+          "vi": "mới",
+          "source": "Bài 5"
+        },
+        {
+          "hanzi": "星期",
+          "pinyin": "xīngqī",
+          "pos": "n.",
+          "vi": "tuần, thứ (trong tuần)",
+          "source": "Bài 5"
+        },
+        {
+          "hanzi": "星期天",
+          "pinyin": "Xīngqītiān",
+          "pos": "n.",
+          "vi": "Chủ Nhật",
+          "source": "Bài 5"
+        },
+        {
+          "hanzi": "休息",
+          "pinyin": "xiūxi",
+          "pos": "v.",
+          "vi": "nghỉ ngơi",
+          "source": "Bài 5"
+        },
+        {
+          "hanzi": "一些",
+          "pinyin": "yìxiē",
+          "pos": "num.-m.",
+          "vi": "một vài, một số",
+          "source": "Bài 5"
+        },
+        {
+          "hanzi": "月",
+          "pinyin": "yuè",
+          "pos": "n.",
+          "vi": "tháng",
+          "source": "Bài 5"
+        },
+        {
+          "hanzi": "真",
+          "pinyin": "zhēn",
+          "pos": "adv.",
+          "vi": "thật, quả thật",
+          "source": "Bài 5"
+        },
+        {
+          "hanzi": "做",
+          "pinyin": "zuò",
+          "pos": "v.",
+          "vi": "làm",
+          "source": "Bài 5"
+        },
+        {
+          "hanzi": "做饭",
+          "pinyin": "zuò fàn",
+          "pos": "v.",
+          "vi": "nấu cơm, nấu ăn",
+          "source": "Bài 5"
+        },
+        {
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "pos": "v.",
+          "vi": "ăn",
+          "source": "Bài 6"
+        },
+        {
+          "hanzi": "买",
+          "pinyin": "mǎi",
+          "pos": "v.",
+          "vi": "mua",
+          "source": "Bài 6"
+        },
+        {
+          "hanzi": "些",
+          "pinyin": "xiē",
+          "pos": "m.",
+          "vi": "một vài, một ít",
+          "source": "Bài 6"
+        },
+        {
+          "hanzi": "吧",
+          "pinyin": "ba",
+          "pos": "part.",
+          "vi": "nhé, đi, nhỉ (trợ từ ngữ khí)",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "电影",
+          "pinyin": "diànyǐng",
+          "pos": "n.",
+          "vi": "phim, điện ảnh",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "pos": "v.",
+          "vi": "xem, nhìn, đọc",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "上班",
+          "pinyin": "shàngbān",
+          "pos": "v.",
+          "vi": "đi làm",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "下午",
+          "pinyin": "xiàwǔ",
+          "pos": "n.",
+          "vi": "buổi chiều",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "饭",
+          "pinyin": "fàn",
+          "pos": "n.",
+          "vi": "cơm, bữa ăn",
+          "source": "Bài 8"
+        },
+        {
+          "hanzi": "午饭",
+          "pinyin": "wǔfàn",
+          "pos": "n.",
+          "vi": "bữa trưa",
+          "source": "Bài 8"
+        },
+        {
+          "hanzi": "下",
+          "pinyin": "xià",
+          "pos": "n./v.",
+          "vi": "dưới, bên dưới; xuống, rơi (mưa/tuyết)",
+          "source": "Bài 8"
+        },
+        {
+          "hanzi": "水果",
+          "pinyin": "shuǐguǒ",
+          "pos": "n.",
+          "vi": "hoa quả, trái cây",
+          "source": "Bài 10"
+        },
+        {
+          "hanzi": "说",
+          "pinyin": "shuō",
+          "pos": "v.",
+          "vi": "nói",
+          "source": "Bài 11"
+        },
+        {
+          "hanzi": "喝",
+          "pinyin": "hē",
+          "pos": "v.",
+          "vi": "uống",
+          "source": "Bài 12"
+        },
+        {
+          "hanzi": "来",
+          "pinyin": "lái",
+          "pos": "v.",
+          "vi": "đến, tới",
+          "source": "Bài 12"
+        },
+        {
+          "hanzi": "水",
+          "pinyin": "shuǐ",
+          "pos": "n.",
+          "vi": "nước",
+          "source": "Bài 12"
+        },
+        {
+          "hanzi": "茶",
+          "pinyin": "chá",
+          "pos": "n.",
+          "vi": "trà",
+          "source": "Bài 13"
+        },
+        {
+          "hanzi": "说话",
+          "pinyin": "shuōhuà",
+          "pos": "v.",
+          "vi": "nói chuyện",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "中午",
+          "pinyin": "zhōngwǔ",
+          "pos": "n.",
+          "vi": "buổi trưa",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "班",
+          "pinyin": "bān",
+          "pos": "n.",
+          "vi": "lớp học",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "带",
+          "pinyin": "dài",
+          "pos": "v.",
+          "vi": "mang theo, dẫn theo",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "完",
+          "pinyin": "wán",
+          "pos": "v.",
+          "vi": "xong, hết",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "准备",
+          "pinyin": "zhǔnbèi",
+          "pos": "v.",
+          "vi": "chuẩn bị",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "票",
+          "pinyin": "piào",
+          "pos": "n.",
+          "vi": "vé (xem phim, tàu xe)",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "中间",
+          "pinyin": "zhōngjiān",
+          "pos": "n.",
+          "vi": "ở giữa",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "冰箱",
+          "pinyin": "bīngxiāng",
+          "pos": "n.",
+          "vi": "tủ lạnh",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "银行",
+          "pinyin": "yínháng",
+          "pos": "n.",
+          "vi": "ngân hàng",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "难",
+          "pinyin": "nán",
+          "pos": "adj.",
+          "vi": "khó",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "黑",
+          "pinyin": "hēi",
+          "pos": "adj.",
+          "vi": "đen",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "眼镜",
+          "pinyin": "yǎnjìng",
+          "pos": "n.",
+          "vi": "kính mắt",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "毛",
+          "pinyin": "máo",
+          "pos": "m.",
+          "vi": "hào (1/10 tệ)",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "夏天",
+          "pinyin": "xiàtiān",
+          "pos": "n.",
+          "vi": "mùa hè",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "脚",
+          "pinyin": "jiǎo",
+          "pos": "n.",
+          "vi": "bàn chân",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "护照",
+          "pinyin": "hùzhào",
+          "pos": "n.",
+          "vi": "hộ chiếu",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "如果",
+          "pinyin": "rúguǒ",
+          "pos": "conj.",
+          "vi": "nếu như",
+          "source": "HSK1 3.0+"
+        }
       ]
     },
     {
@@ -393,6 +1659,365 @@
             "杯子"
           ],
           "ans": 1
+        }
+      ],
+      "vocab": [
+        {
+          "hanzi": "想",
+          "pinyin": "xiǎng",
+          "pos": "mod./v.",
+          "vi": "muốn; nhớ, nghĩ",
+          "source": "Bài 3"
+        },
+        {
+          "hanzi": "多少",
+          "pinyin": "duōshao",
+          "pos": "pron.",
+          "vi": "bao nhiêu",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "包子",
+          "pinyin": "bāozi",
+          "pos": "n.",
+          "vi": "bánh bao",
+          "source": "Bài 6"
+        },
+        {
+          "hanzi": "超市",
+          "pinyin": "chāoshì",
+          "pos": "n.",
+          "vi": "siêu thị",
+          "source": "Bài 6"
+        },
+        {
+          "hanzi": "出租车",
+          "pinyin": "chūzūchē",
+          "pos": "n.",
+          "vi": "xe taxi",
+          "source": "Bài 6"
+        },
+        {
+          "hanzi": "电话",
+          "pinyin": "diànhuà",
+          "pos": "n.",
+          "vi": "điện thoại",
+          "source": "Bài 6"
+        },
+        {
+          "hanzi": "东西",
+          "pinyin": "dōngxi",
+          "pos": "n.",
+          "vi": "đồ đạc, đồ vật",
+          "source": "Bài 6"
+        },
+        {
+          "hanzi": "好吃",
+          "pinyin": "hǎochī",
+          "pos": "adj.",
+          "vi": "ngon",
+          "source": "Bài 6"
+        },
+        {
+          "hanzi": "米饭",
+          "pinyin": "mǐfàn",
+          "pos": "n.",
+          "vi": "cơm trắng",
+          "source": "Bài 6"
+        },
+        {
+          "hanzi": "那边",
+          "pinyin": "nàbiān",
+          "pos": "pron.",
+          "vi": "bên kia",
+          "source": "Bài 6"
+        },
+        {
+          "hanzi": "牛奶",
+          "pinyin": "niúnǎi",
+          "pos": "n.",
+          "vi": "sữa bò",
+          "source": "Bài 6"
+        },
+        {
+          "hanzi": "手机",
+          "pinyin": "shǒujī",
+          "pos": "n.",
+          "vi": "điện thoại di động",
+          "source": "Bài 6"
+        },
+        {
+          "hanzi": "晚饭",
+          "pinyin": "wǎnfàn",
+          "pos": "n.",
+          "vi": "bữa tối",
+          "source": "Bài 6"
+        },
+        {
+          "hanzi": "怎么",
+          "pinyin": "zěnme",
+          "pos": "pron.",
+          "vi": "như thế nào, sao",
+          "source": "Bài 6"
+        },
+        {
+          "hanzi": "坐",
+          "pinyin": "zuò",
+          "pos": "v.",
+          "vi": "ngồi; đi (bằng phương tiện)",
+          "source": "Bài 6"
+        },
+        {
+          "hanzi": "里",
+          "pinyin": "li/lǐ",
+          "pos": "n.",
+          "vi": "trong, bên trong",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "上午",
+          "pinyin": "shàngwǔ",
+          "pos": "n.",
+          "vi": "buổi sáng",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "晚上",
+          "pinyin": "wǎnshang",
+          "pos": "n.",
+          "vi": "buổi tối",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "边",
+          "pinyin": "bian/biān",
+          "pos": "n.",
+          "vi": "bên, phía",
+          "source": "Bài 9"
+        },
+        {
+          "hanzi": "那",
+          "pinyin": "nà",
+          "pos": "pron.",
+          "vi": "kia, đó; vậy thì",
+          "source": "Bài 9"
+        },
+        {
+          "hanzi": "便宜",
+          "pinyin": "piányi",
+          "pos": "adj.",
+          "vi": "rẻ",
+          "source": "Bài 10"
+        },
+        {
+          "hanzi": "少",
+          "pinyin": "shǎo",
+          "pos": "adj.",
+          "vi": "ít",
+          "source": "Bài 10"
+        },
+        {
+          "hanzi": "车",
+          "pinyin": "chē",
+          "pos": "n.",
+          "vi": "xe",
+          "source": "Bài 11"
+        },
+        {
+          "hanzi": "那里",
+          "pinyin": "nàlǐ",
+          "pos": "pron.",
+          "vi": "ở đó, chỗ kia",
+          "source": "Bài 11"
+        },
+        {
+          "hanzi": "打电话",
+          "pinyin": "dǎ diànhuà",
+          "pos": "v.",
+          "vi": "gọi điện thoại",
+          "source": "Bài 13"
+        },
+        {
+          "hanzi": "给",
+          "pinyin": "gěi",
+          "pos": "v./prep.",
+          "vi": "cho, đưa cho",
+          "source": "Bài 13"
+        },
+        {
+          "hanzi": "鸡蛋",
+          "pinyin": "jīdàn",
+          "pos": "n.",
+          "vi": "trứng gà",
+          "source": "Bài 13"
+        },
+        {
+          "hanzi": "面包",
+          "pinyin": "miànbāo",
+          "pos": "n.",
+          "vi": "bánh mì",
+          "source": "Bài 13"
+        },
+        {
+          "hanzi": "问题",
+          "pinyin": "wèntí",
+          "pos": "n.",
+          "vi": "câu hỏi, vấn đề",
+          "source": "Bài 13"
+        },
+        {
+          "hanzi": "一下",
+          "pinyin": "yíxià",
+          "pos": "num.-m.",
+          "vi": "một chút, một lát",
+          "source": "Bài 13"
+        },
+        {
+          "hanzi": "晚",
+          "pinyin": "wǎn",
+          "pos": "adj.",
+          "vi": "muộn, tối",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "远",
+          "pinyin": "yuǎn",
+          "pos": "adj.",
+          "vi": "xa",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "出",
+          "pinyin": "chū",
+          "pos": "v.",
+          "vi": "ra, đi ra",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "用",
+          "pinyin": "yòng",
+          "pos": "v.",
+          "vi": "dùng, sử dụng",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "包",
+          "pinyin": "bāo",
+          "pos": "n.",
+          "vi": "túi xách, ba lô",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "题",
+          "pinyin": "tí",
+          "pos": "n.",
+          "vi": "đề bài, câu hỏi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "手",
+          "pinyin": "shǒu",
+          "pos": "n.",
+          "vi": "bàn tay",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "离",
+          "pinyin": "lí",
+          "pos": "prep.",
+          "vi": "cách (khoảng cách)",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "等",
+          "pinyin": "děng",
+          "pos": "v.",
+          "vi": "đợi, chờ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "座位",
+          "pinyin": "zuòwèi",
+          "pos": "n.",
+          "vi": "chỗ ngồi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "对面",
+          "pinyin": "duìmiàn",
+          "pos": "n.",
+          "vi": "đối diện",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "空调",
+          "pinyin": "kōngtiáo",
+          "pos": "n.",
+          "vi": "máy điều hòa",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "邮局",
+          "pinyin": "yóujú",
+          "pos": "n.",
+          "vi": "bưu điện",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "重要",
+          "pinyin": "zhòngyào",
+          "pos": "adj.",
+          "vi": "quan trọng",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "黄",
+          "pinyin": "huáng",
+          "pos": "adj.",
+          "vi": "vàng",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "长",
+          "pinyin": "cháng",
+          "pos": "adj.",
+          "vi": "dài",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "晴",
+          "pinyin": "qíng",
+          "pos": "adj.",
+          "vi": "nắng, trời quang",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "秋天",
+          "pinyin": "qiūtiān",
+          "pos": "n.",
+          "vi": "mùa thu",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "疼",
+          "pinyin": "téng",
+          "pos": "adj.",
+          "vi": "đau",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "行李",
+          "pinyin": "xíngli",
+          "pos": "n.",
+          "vi": "hành lý",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "虽然",
+          "pinyin": "suīrán",
+          "pos": "conj.",
+          "vi": "mặc dù",
+          "source": "HSK1 3.0+"
         }
       ]
     },
@@ -492,6 +2117,365 @@
           ],
           "ans": 1
         }
+      ],
+      "vocab": [
+        {
+          "hanzi": "喂",
+          "pinyin": "wèi",
+          "pos": "int.",
+          "vi": "a-lô (nghe điện thoại)",
+          "source": "Bài 3"
+        },
+        {
+          "hanzi": "七",
+          "pinyin": "qī",
+          "pos": "num.",
+          "vi": "bảy (7)",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "好看",
+          "pinyin": "hǎokàn",
+          "pos": "adj.",
+          "vi": "đẹp, hay (xem)",
+          "source": "Bài 5"
+        },
+        {
+          "hanzi": "下班",
+          "pinyin": "xiàbān",
+          "pos": "v.",
+          "vi": "tan làm",
+          "source": "Bài 5"
+        },
+        {
+          "hanzi": "西安饭店",
+          "pinyin": "Xī'ān Fàndiàn",
+          "pos": "n. (riêng)",
+          "vi": "Khách sạn/Nhà hàng Tây An",
+          "source": "Bài 6"
+        },
+        {
+          "hanzi": "半",
+          "pinyin": "bàn",
+          "pos": "num.",
+          "vi": "một nửa, rưỡi",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "电影院",
+          "pinyin": "diànyǐngyuàn",
+          "pos": "n.",
+          "vi": "rạp chiếu phim",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "店",
+          "pinyin": "diàn",
+          "pos": "n.",
+          "vi": "cửa hàng, tiệm",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "分",
+          "pinyin": "fēn",
+          "pos": "m.",
+          "vi": "phút",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "分钟",
+          "pinyin": "fēnzhōng",
+          "pos": "n.",
+          "vi": "phút (khoảng thời gian)",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "后",
+          "pinyin": "hòu",
+          "pos": "n.",
+          "vi": "sau, phía sau",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "事",
+          "pinyin": "shì",
+          "pos": "n.",
+          "vi": "việc, sự việc",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "下课",
+          "pinyin": "xiàkè",
+          "pos": "v.",
+          "vi": "tan học",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "现在",
+          "pinyin": "xiànzài",
+          "pos": "n.",
+          "vi": "bây giờ, hiện tại",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "到",
+          "pinyin": "dào",
+          "pos": "v.",
+          "vi": "đến, tới",
+          "source": "Bài 8"
+        },
+        {
+          "hanzi": "前",
+          "pinyin": "qián",
+          "pos": "n.",
+          "vi": "trước, phía trước",
+          "source": "Bài 8"
+        },
+        {
+          "hanzi": "那个",
+          "pinyin": "nàge",
+          "pos": "pron.",
+          "vi": "cái kia, người kia",
+          "source": "Bài 9"
+        },
+        {
+          "hanzi": "前边",
+          "pinyin": "qiánbian",
+          "pos": "n.",
+          "vi": "phía trước, đằng trước",
+          "source": "Bài 9"
+        },
+        {
+          "hanzi": "饭店",
+          "pinyin": "fàndiàn",
+          "pos": "n.",
+          "vi": "nhà hàng, khách sạn",
+          "source": "Bài 11"
+        },
+        {
+          "hanzi": "找",
+          "pinyin": "zhǎo",
+          "pos": "v.",
+          "vi": "tìm, tìm kiếm",
+          "source": "Bài 11"
+        },
+        {
+          "hanzi": "早",
+          "pinyin": "zǎo",
+          "pos": "adj.",
+          "vi": "sớm",
+          "source": "Bài 15"
+        },
+        {
+          "hanzi": "西安",
+          "pinyin": "Xī'ān",
+          "pos": "n. (riêng)",
+          "vi": "Tây An",
+          "source": "Bài 15"
+        },
+        {
+          "hanzi": "走",
+          "pinyin": "zǒu",
+          "pos": "v.",
+          "vi": "đi bộ, đi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "以后",
+          "pinyin": "yǐhòu",
+          "pos": "n.",
+          "vi": "sau này, sau khi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "方便",
+          "pinyin": "fāngbiàn",
+          "pos": "adj.",
+          "vi": "tiện lợi, thuận tiện",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "爱好",
+          "pinyin": "àihào",
+          "pos": "n./v.",
+          "vi": "sở thích",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "介绍",
+          "pinyin": "jièshào",
+          "pos": "v./n.",
+          "vi": "giới thiệu",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "作业",
+          "pinyin": "zuòyè",
+          "pos": "n.",
+          "vi": "bài tập về nhà",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "奶奶",
+          "pinyin": "nǎinai",
+          "pos": "n.",
+          "vi": "bà nội",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "年轻人",
+          "pinyin": "niánqīngrén",
+          "pos": "n.",
+          "vi": "người trẻ tuổi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "矮",
+          "pinyin": "ǎi",
+          "pos": "adj.",
+          "vi": "thấp, lùn",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "跳舞",
+          "pinyin": "tiàowǔ",
+          "pos": "v.",
+          "vi": "nhảy múa",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "运动",
+          "pinyin": "yùndòng",
+          "pos": "v./n.",
+          "vi": "vận động, thể thao",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "果汁",
+          "pinyin": "guǒzhī",
+          "pos": "n.",
+          "vi": "nước ép hoa quả",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "香蕉",
+          "pinyin": "xiāngjiāo",
+          "pos": "n.",
+          "vi": "chuối",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "自行车",
+          "pinyin": "zìxíngchē",
+          "pos": "n.",
+          "vi": "xe đạp",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "快",
+          "pinyin": "kuài",
+          "pos": "adj.",
+          "vi": "nhanh",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "瓶",
+          "pinyin": "píng",
+          "pos": "m.",
+          "vi": "chai, bình (lượng từ)",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "刚才",
+          "pinyin": "gāngcái",
+          "pos": "n.",
+          "vi": "vừa nãy",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "手表",
+          "pinyin": "shǒubiǎo",
+          "pos": "n.",
+          "vi": "đồng hồ đeo tay",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "门",
+          "pinyin": "mén",
+          "pos": "n.",
+          "vi": "cửa",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "干净",
+          "pinyin": "gānjìng",
+          "pos": "adj.",
+          "vi": "sạch sẽ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "操场",
+          "pinyin": "cāochǎng",
+          "pos": "n.",
+          "vi": "sân vận động, sân tập",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "有意思",
+          "pinyin": "yǒu yìsi",
+          "pos": "adj.",
+          "vi": "thú vị, hay",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "蓝",
+          "pinyin": "lán",
+          "pos": "adj.",
+          "vi": "xanh dương",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "短",
+          "pinyin": "duǎn",
+          "pos": "adj.",
+          "vi": "ngắn",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "阴",
+          "pinyin": "yīn",
+          "pos": "adj.",
+          "vi": "âm u, nhiều mây",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "冬天",
+          "pinyin": "dōngtiān",
+          "pos": "n.",
+          "vi": "mùa đông",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "累",
+          "pinyin": "lèi",
+          "pos": "adj.",
+          "vi": "mệt mỏi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "地图",
+          "pinyin": "dìtú",
+          "pos": "n.",
+          "vi": "bản đồ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "为什么",
+          "pinyin": "wèishénme",
+          "pos": "pron.",
+          "vi": "tại sao",
+          "source": "HSK1 3.0+"
+        }
       ]
     },
     {
@@ -582,6 +2566,365 @@
             "一个机场"
           ],
           "ans": 0
+        }
+      ],
+      "vocab": [
+        {
+          "hanzi": "它",
+          "pinyin": "tā",
+          "pos": "pron.",
+          "vi": "nó (đồ vật, con vật)",
+          "source": "Bài 5"
+        },
+        {
+          "hanzi": "房间",
+          "pinyin": "fángjiān",
+          "pos": "n.",
+          "vi": "phòng, căn phòng",
+          "source": "Bài 8"
+        },
+        {
+          "hanzi": "看见",
+          "pinyin": "kànjiàn",
+          "pos": "v.",
+          "vi": "nhìn thấy",
+          "source": "Bài 8"
+        },
+        {
+          "hanzi": "猫",
+          "pinyin": "māo",
+          "pos": "n.",
+          "vi": "con mèo",
+          "source": "Bài 8"
+        },
+        {
+          "hanzi": "能",
+          "pinyin": "néng",
+          "pos": "mod.",
+          "vi": "có thể",
+          "source": "Bài 8"
+        },
+        {
+          "hanzi": "漂亮",
+          "pinyin": "piàoliang",
+          "pos": "adj.",
+          "vi": "xinh đẹp",
+          "source": "Bài 8"
+        },
+        {
+          "hanzi": "书店",
+          "pinyin": "shūdiàn",
+          "pos": "n.",
+          "vi": "hiệu sách",
+          "source": "Bài 8"
+        },
+        {
+          "hanzi": "外",
+          "pinyin": "wài",
+          "pos": "n.",
+          "vi": "ngoài, bên ngoài",
+          "source": "Bài 8"
+        },
+        {
+          "hanzi": "只",
+          "pinyin": "zhī",
+          "pos": "m.",
+          "vi": "con (lượng từ cho động vật nhỏ)",
+          "source": "Bài 8"
+        },
+        {
+          "hanzi": "桌子",
+          "pinyin": "zhuōzi",
+          "pos": "n.",
+          "vi": "cái bàn",
+          "source": "Bài 8"
+        },
+        {
+          "hanzi": "白天",
+          "pinyin": "báitiān",
+          "pos": "n.",
+          "vi": "ban ngày",
+          "source": "Bài 9"
+        },
+        {
+          "hanzi": "电视",
+          "pinyin": "diànshì",
+          "pos": "n.",
+          "vi": "tivi",
+          "source": "Bài 9"
+        },
+        {
+          "hanzi": "外边",
+          "pinyin": "wàibian",
+          "pos": "n.",
+          "vi": "bên ngoài",
+          "source": "Bài 9"
+        },
+        {
+          "hanzi": "玩",
+          "pinyin": "wán",
+          "pos": "v.",
+          "vi": "chơi",
+          "source": "Bài 9"
+        },
+        {
+          "hanzi": "椅子",
+          "pinyin": "yǐzi",
+          "pos": "n.",
+          "vi": "cái ghế",
+          "source": "Bài 9"
+        },
+        {
+          "hanzi": "时候",
+          "pinyin": "shíhou",
+          "pos": "n.",
+          "vi": "lúc, khi",
+          "source": "Bài 11"
+        },
+        {
+          "hanzi": "睡",
+          "pinyin": "shuì",
+          "pos": "v.",
+          "vi": "ngủ",
+          "source": "Bài 11"
+        },
+        {
+          "hanzi": "睡觉",
+          "pinyin": "shuìjiào",
+          "pos": "v.",
+          "vi": "đi ngủ",
+          "source": "Bài 11"
+        },
+        {
+          "hanzi": "写",
+          "pinyin": "xiě",
+          "pos": "v.",
+          "vi": "viết",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "汉字",
+          "pinyin": "Hànzì",
+          "pos": "n. (riêng)",
+          "vi": "Chữ Hán",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "爱",
+          "pinyin": "ài",
+          "pos": "v.",
+          "vi": "yêu, thích",
+          "source": "Bài 15"
+        },
+        {
+          "hanzi": "常常",
+          "pinyin": "chángcháng",
+          "pos": "adv.",
+          "vi": "thường xuyên",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "照片",
+          "pinyin": "zhàopiàn",
+          "pos": "n.",
+          "vi": "bức ảnh",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "可爱",
+          "pinyin": "kě'ài",
+          "pos": "adj.",
+          "vi": "đáng yêu",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "每",
+          "pinyin": "měi",
+          "pos": "pron.",
+          "vi": "mỗi, mọi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "白",
+          "pinyin": "bái",
+          "pos": "adj.",
+          "vi": "trắng",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "考试",
+          "pinyin": "kǎoshì",
+          "pos": "v./n.",
+          "vi": "thi, kỳ thi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "笔",
+          "pinyin": "bǐ",
+          "pos": "n.",
+          "vi": "cái bút",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "爷爷",
+          "pinyin": "yéye",
+          "pos": "n.",
+          "vi": "ông nội",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "工人",
+          "pinyin": "gōngrén",
+          "pos": "n.",
+          "vi": "công nhân",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "胖",
+          "pinyin": "pàng",
+          "pos": "adj.",
+          "vi": "béo, mập",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "画画儿",
+          "pinyin": "huà huàr",
+          "pos": "v.",
+          "vi": "vẽ tranh",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "游戏",
+          "pinyin": "yóuxì",
+          "pos": "n.",
+          "vi": "trò chơi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "啤酒",
+          "pinyin": "píjiǔ",
+          "pos": "n.",
+          "vi": "bia",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "蛋糕",
+          "pinyin": "dàngāo",
+          "pos": "n.",
+          "vi": "bánh kem, bánh ngọt",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "船",
+          "pinyin": "chuán",
+          "pos": "n.",
+          "vi": "thuyền, tàu thủy",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "慢",
+          "pinyin": "màn",
+          "pos": "adj.",
+          "vi": "chậm",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "公斤",
+          "pinyin": "gōngjīn",
+          "pos": "m.",
+          "vi": "ki-lô-gam (kg)",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "以前",
+          "pinyin": "yǐqián",
+          "pos": "n.",
+          "vi": "trước đây, trước khi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "发",
+          "pinyin": "fā",
+          "pos": "v.",
+          "vi": "gửi (tin nhắn, email)",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "窗户",
+          "pinyin": "chuānghu",
+          "pos": "n.",
+          "vi": "cửa sổ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "安静",
+          "pinyin": "ānjìng",
+          "pos": "adj.",
+          "vi": "yên tĩnh",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "复习",
+          "pinyin": "fùxí",
+          "pos": "v.",
+          "vi": "ôn tập",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "意思",
+          "pinyin": "yìsi",
+          "pos": "n.",
+          "vi": "ý nghĩa",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "绿",
+          "pinyin": "lǜ",
+          "pos": "adj.",
+          "vi": "xanh lá",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "旧",
+          "pinyin": "jiù",
+          "pos": "adj.",
+          "vi": "cũ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "风",
+          "pinyin": "fēng",
+          "pos": "n.",
+          "vi": "gió",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "身体",
+          "pinyin": "shēntǐ",
+          "pos": "n.",
+          "vi": "sức khỏe, cơ thể",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "洗",
+          "pinyin": "xǐ",
+          "pos": "v.",
+          "vi": "rửa, giặt",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "世界",
+          "pinyin": "shìjiè",
+          "pos": "n.",
+          "vi": "thế giới",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "可能",
+          "pinyin": "kěnéng",
+          "pos": "mod./adv.",
+          "vi": "có lẽ, có thể",
+          "source": "HSK1 3.0+"
         }
       ]
     },
@@ -679,6 +3022,365 @@
             "五点"
           ],
           "ans": 0
+        }
+      ],
+      "vocab": [
+        {
+          "hanzi": "第",
+          "pinyin": "dì",
+          "pos": "pref.",
+          "vi": "thứ (tiền tố số thứ tự)",
+          "source": "Bài 9"
+        },
+        {
+          "hanzi": "狗",
+          "pinyin": "gǒu",
+          "pos": "n.",
+          "vi": "con chó",
+          "source": "Bài 9"
+        },
+        {
+          "hanzi": "好听",
+          "pinyin": "hǎotīng",
+          "pos": "adj.",
+          "vi": "hay (nghe), êm tai",
+          "source": "Bài 9"
+        },
+        {
+          "hanzi": "小朋友",
+          "pinyin": "xiǎopéngyǒu",
+          "pos": "n.",
+          "vi": "em nhỏ, bạn nhỏ",
+          "source": "Bài 11"
+        },
+        {
+          "hanzi": "听",
+          "pinyin": "tīng",
+          "pos": "v.",
+          "vi": "nghe",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "好玩儿",
+          "pinyin": "hǎowánr",
+          "pos": "adj.",
+          "vi": "vui, thú vị",
+          "source": "Bài 15"
+        },
+        {
+          "hanzi": "时间",
+          "pinyin": "shíjiān",
+          "pos": "n.",
+          "vi": "thời gian",
+          "source": "Bài 15"
+        },
+        {
+          "hanzi": "公园",
+          "pinyin": "gōngyuán",
+          "pos": "n.",
+          "vi": "công viên",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "对不起",
+          "pinyin": "duìbuqǐ",
+          "pos": "v.",
+          "vi": "xin lỗi",
+          "source": "Bài 2"
+        },
+        {
+          "hanzi": "女朋友",
+          "pinyin": "nǚpéngyou",
+          "pos": "n.",
+          "vi": "bạn gái",
+          "source": "Bài 3"
+        },
+        {
+          "hanzi": "谁",
+          "pinyin": "shéi/shuí",
+          "pos": "pron.",
+          "vi": "ai",
+          "source": "Bài 3"
+        },
+        {
+          "hanzi": "九",
+          "pinyin": "jiǔ",
+          "pos": "num.",
+          "vi": "chín (9)",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "零",
+          "pinyin": "líng",
+          "pos": "num.",
+          "vi": "không (0)",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "千",
+          "pinyin": "qiān",
+          "pos": "num.",
+          "vi": "nghìn (1000)",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "日",
+          "pinyin": "rì",
+          "pos": "n.",
+          "vi": "ngày (văn viết)",
+          "source": "Bài 5"
+        },
+        {
+          "hanzi": "星期日",
+          "pinyin": "Xīngqīrì",
+          "pos": "n.",
+          "vi": "Chủ Nhật",
+          "source": "Bài 5"
+        },
+        {
+          "hanzi": "病人",
+          "pinyin": "bìngrén",
+          "pos": "n.",
+          "vi": "bệnh nhân",
+          "source": "Bài 8"
+        },
+        {
+          "hanzi": "本",
+          "pinyin": "běn",
+          "pos": "m.",
+          "vi": "quyển, cuốn (lượng từ cho sách)",
+          "source": "Bài 9"
+        },
+        {
+          "hanzi": "那儿",
+          "pinyin": "nàr",
+          "pos": "pron.",
+          "vi": "ở kia",
+          "source": "Bài 10"
+        },
+        {
+          "hanzi": "商店",
+          "pinyin": "shāngdiàn",
+          "pos": "n.",
+          "vi": "cửa hàng",
+          "source": "Bài 10"
+        },
+        {
+          "hanzi": "哪里",
+          "pinyin": "nǎlǐ",
+          "pos": "pron.",
+          "vi": "ở đâu, chỗ nào",
+          "source": "Bài 11"
+        },
+        {
+          "hanzi": "回",
+          "pinyin": "huí",
+          "pos": "v.",
+          "vi": "về, quay về",
+          "source": "Bài 12"
+        },
+        {
+          "hanzi": "服务员",
+          "pinyin": "fúwùyuán",
+          "pos": "n.",
+          "vi": "nhân viên phục vụ",
+          "source": "Bài 13"
+        },
+        {
+          "hanzi": "哪些",
+          "pinyin": "nǎxiē",
+          "pos": "pron.",
+          "vi": "những cái nào",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "有的",
+          "pinyin": "yǒude",
+          "pos": "pron.",
+          "vi": "có người, có cái",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "帮助",
+          "pinyin": "bāngzhù",
+          "pos": "v./n.",
+          "vi": "giúp đỡ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "姓",
+          "pinyin": "xìng",
+          "pos": "v./n.",
+          "vi": "họ (tên họ)",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "铅笔",
+          "pinyin": "qiānbǐ",
+          "pos": "n.",
+          "vi": "bút chì",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "丈夫",
+          "pinyin": "zhàngfu",
+          "pos": "n.",
+          "vi": "chồng",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "经理",
+          "pinyin": "jīnglǐ",
+          "pos": "n.",
+          "vi": "giám đốc, quản lý",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "瘦",
+          "pinyin": "shòu",
+          "pos": "adj.",
+          "vi": "gầy, ốm",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "游泳",
+          "pinyin": "yóuyǒng",
+          "pos": "v.",
+          "vi": "bơi lội",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "音乐",
+          "pinyin": "yīnyuè",
+          "pos": "n.",
+          "vi": "âm nhạc",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "牛肉",
+          "pinyin": "niúròu",
+          "pos": "n.",
+          "vi": "thịt bò",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "生日",
+          "pinyin": "shēngrì",
+          "pos": "n.",
+          "vi": "sinh nhật",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "路",
+          "pinyin": "lù",
+          "pos": "n.",
+          "vi": "con đường",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "跑",
+          "pinyin": "pǎo",
+          "pos": "v.",
+          "vi": "chạy",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "刻",
+          "pinyin": "kè",
+          "pos": "m.",
+          "vi": "khắc (15 phút)",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "经常",
+          "pinyin": "jīngcháng",
+          "pos": "adv.",
+          "vi": "thường xuyên",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "短信",
+          "pinyin": "duǎnxìn",
+          "pos": "n.",
+          "vi": "tin nhắn",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "灯",
+          "pinyin": "dēng",
+          "pos": "n.",
+          "vi": "đèn",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "鸟",
+          "pinyin": "niǎo",
+          "pos": "n.",
+          "vi": "con chim",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "预习",
+          "pinyin": "yùxí",
+          "pos": "v.",
+          "vi": "chuẩn bị bài trước",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "希望",
+          "pinyin": "xīwàng",
+          "pos": "v./n.",
+          "vi": "hy vọng",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "裤子",
+          "pinyin": "kùzi",
+          "pos": "n.",
+          "vi": "cái quần",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "不错",
+          "pinyin": "búcuò",
+          "pos": "adj.",
+          "vi": "khá tốt, không tồi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "刮风",
+          "pinyin": "guā fēng",
+          "pos": "v.",
+          "vi": "thổi gió",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "头",
+          "pinyin": "tóu",
+          "pos": "n.",
+          "vi": "đầu",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "笑",
+          "pinyin": "xiào",
+          "pos": "v.",
+          "vi": "cười",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "城市",
+          "pinyin": "chéngshì",
+          "pos": "n.",
+          "vi": "thành phố",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "必须",
+          "pinyin": "bìxū",
+          "pos": "adv.",
+          "vi": "nhất định phải",
+          "source": "HSK1 3.0+"
         }
       ]
     },
@@ -783,6 +3485,365 @@
           ],
           "ans": 1
         }
+      ],
+      "vocab": [
+        {
+          "hanzi": "您",
+          "pinyin": "nín",
+          "pos": "pron.",
+          "vi": "ngài, ông, bà (kính ngữ của 你)",
+          "source": "Bài 1"
+        },
+        {
+          "hanzi": "百",
+          "pinyin": "bǎi",
+          "pos": "num.",
+          "vi": "trăm (100)",
+          "source": "Bài 4"
+        },
+        {
+          "hanzi": "杯子",
+          "pinyin": "bēizi",
+          "pos": "n.",
+          "vi": "cái cốc, cái ly",
+          "source": "Bài 10"
+        },
+        {
+          "hanzi": "贵",
+          "pinyin": "guì",
+          "pos": "adj.",
+          "vi": "đắt",
+          "source": "Bài 10"
+        },
+        {
+          "hanzi": "件",
+          "pinyin": "jiàn",
+          "pos": "m.",
+          "vi": "chiếc, cái (lượng từ quần áo/việc)",
+          "source": "Bài 10"
+        },
+        {
+          "hanzi": "斤",
+          "pinyin": "jīn",
+          "pos": "m.",
+          "vi": "cân Trung Quốc (500g)",
+          "source": "Bài 10"
+        },
+        {
+          "hanzi": "块",
+          "pinyin": "kuài",
+          "pos": "m.",
+          "vi": "đồng, tệ (đơn vị tiền tệ)",
+          "source": "Bài 10"
+        },
+        {
+          "hanzi": "那些",
+          "pinyin": "nàxiē",
+          "pos": "pron.",
+          "vi": "những cái kia",
+          "source": "Bài 10"
+        },
+        {
+          "hanzi": "男",
+          "pinyin": "nán",
+          "pos": "adj.",
+          "vi": "nam",
+          "source": "Bài 10"
+        },
+        {
+          "hanzi": "苹果",
+          "pinyin": "píngguǒ",
+          "pos": "n.",
+          "vi": "quả táo",
+          "source": "Bài 10"
+        },
+        {
+          "hanzi": "钱",
+          "pinyin": "qián",
+          "pos": "n.",
+          "vi": "tiền",
+          "source": "Bài 10"
+        },
+        {
+          "hanzi": "衣服",
+          "pinyin": "yīfu",
+          "pos": "n.",
+          "vi": "quần áo",
+          "source": "Bài 10"
+        },
+        {
+          "hanzi": "元",
+          "pinyin": "yuán",
+          "pos": "m.",
+          "vi": "nhân dân tệ (đơn vị tiền tệ)",
+          "source": "Bài 10"
+        },
+        {
+          "hanzi": "怎么样",
+          "pinyin": "zěnmeyàng",
+          "pos": "pron.",
+          "vi": "thế nào, ra sao",
+          "source": "Bài 10"
+        },
+        {
+          "hanzi": "这边",
+          "pinyin": "zhèbiān",
+          "pos": "pron.",
+          "vi": "bên này",
+          "source": "Bài 10"
+        },
+        {
+          "hanzi": "这儿",
+          "pinyin": "zhèr",
+          "pos": "pron.",
+          "vi": "ở đây",
+          "source": "Bài 10"
+        },
+        {
+          "hanzi": "这些",
+          "pinyin": "zhèxiē",
+          "pos": "pron.",
+          "vi": "những cái này",
+          "source": "Bài 10"
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yào",
+          "pos": "mod./v.",
+          "vi": "muốn, cần, phải, sắp",
+          "source": "Bài 11"
+        },
+        {
+          "hanzi": "杯",
+          "pinyin": "bēi",
+          "pos": "m.",
+          "vi": "cốc, ly, tách (lượng từ)",
+          "source": "Bài 13"
+        },
+        {
+          "hanzi": "欢迎",
+          "pinyin": "huānyíng",
+          "pos": "v.",
+          "vi": "hoan nghênh, chào đón",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "一共",
+          "pinyin": "yígòng",
+          "pos": "adv.",
+          "vi": "tổng cộng",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "觉得",
+          "pinyin": "juéde",
+          "pos": "v.",
+          "vi": "cảm thấy, thấy rằng",
+          "source": "Bài 12"
+        },
+        {
+          "hanzi": "卖",
+          "pinyin": "mài",
+          "pos": "v.",
+          "vi": "bán",
+          "source": "Bài 13"
+        },
+        {
+          "hanzi": "它们",
+          "pinyin": "tāmen",
+          "pos": "pron.",
+          "vi": "chúng nó (đồ vật, con vật)",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "有些",
+          "pinyin": "yǒuxiē",
+          "pos": "pron.",
+          "vi": "một số, có một vài",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "懂",
+          "pinyin": "dǒng",
+          "pos": "v.",
+          "vi": "hiểu",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "英文",
+          "pinyin": "Yīngwén",
+          "pos": "n.",
+          "vi": "tiếng Anh",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "本子",
+          "pinyin": "běnzi",
+          "pos": "n.",
+          "vi": "quyển vở",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "妻子",
+          "pinyin": "qīzi",
+          "pos": "n.",
+          "vi": "vợ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "司机",
+          "pinyin": "sījī",
+          "pos": "n.",
+          "vi": "tài xế, lái xe",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "聪明",
+          "pinyin": "cōngming",
+          "pos": "adj.",
+          "vi": "thông minh",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "跑步",
+          "pinyin": "pǎobù",
+          "pos": "v.",
+          "vi": "chạy bộ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "报纸",
+          "pinyin": "bàozhǐ",
+          "pos": "n.",
+          "vi": "báo giấy",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "羊肉",
+          "pinyin": "yángròu",
+          "pos": "n.",
+          "vi": "thịt cừu",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "快乐",
+          "pinyin": "kuàilè",
+          "pos": "adj.",
+          "vi": "vui vẻ, hạnh phúc",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "路口",
+          "pinyin": "lùkǒu",
+          "pos": "n.",
+          "vi": "ngã tư, giao lộ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "进",
+          "pinyin": "jìn",
+          "pos": "v.",
+          "vi": "vào, bước vào",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "差",
+          "pinyin": "chà",
+          "pos": "v.",
+          "vi": "kém (giờ), thiếu",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "总是",
+          "pinyin": "zǒngshì",
+          "pos": "adv.",
+          "vi": "luôn luôn",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "旁边",
+          "pinyin": "pángbiān",
+          "pos": "n.",
+          "vi": "bên cạnh",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "镜子",
+          "pinyin": "jìngzi",
+          "pos": "n.",
+          "vi": "cái gương",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "花",
+          "pinyin": "huā",
+          "pos": "n.",
+          "vi": "bông hoa",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "练习",
+          "pinyin": "liànxí",
+          "pos": "v./n.",
+          "vi": "luyện tập, bài tập",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "打算",
+          "pinyin": "dǎsuàn",
+          "pos": "v./n.",
+          "vi": "dự định",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "裙子",
+          "pinyin": "qúnzi",
+          "pos": "n.",
+          "vi": "cái váy",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "合适",
+          "pinyin": "héshì",
+          "pos": "adj.",
+          "vi": "phù hợp, vừa vặn",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "暖和",
+          "pinyin": "nuǎnhuo",
+          "pos": "adj.",
+          "vi": "ấm áp",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "眼睛",
+          "pinyin": "yǎnjing",
+          "pos": "n.",
+          "vi": "mắt",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "哭",
+          "pinyin": "kū",
+          "pos": "v.",
+          "vi": "khóc",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "地方",
+          "pinyin": "dìfang",
+          "pos": "n.",
+          "vi": "nơi, địa phương",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "最",
+          "pinyin": "zuì",
+          "pos": "adv.",
+          "vi": "nhất",
+          "source": "HSK1 3.0+"
+        }
       ]
     },
     {
@@ -880,6 +3941,365 @@
             "不下雨，可是很冷"
           ],
           "ans": 2
+        }
+      ],
+      "vocab": [
+        {
+          "hanzi": "没事",
+          "pinyin": "méishì",
+          "pos": "phr.",
+          "vi": "không có việc gì, không sao",
+          "source": "Bài 2"
+        },
+        {
+          "hanzi": "胡医生",
+          "pinyin": "Hú yīshēng",
+          "pos": "n. (riêng)",
+          "vi": "Bác sĩ Hồ",
+          "source": "Bài 8"
+        },
+        {
+          "hanzi": "穿",
+          "pinyin": "chuān",
+          "pos": "v.",
+          "vi": "mặc (quần áo), đi (giày)",
+          "source": "Bài 10"
+        },
+        {
+          "hanzi": "开车",
+          "pinyin": "kāichē",
+          "pos": "v.",
+          "vi": "lái xe",
+          "source": "Bài 11"
+        },
+        {
+          "hanzi": "起床",
+          "pinyin": "qǐchuáng",
+          "pos": "v.",
+          "vi": "thức dậy, rời giường",
+          "source": "Bài 11"
+        },
+        {
+          "hanzi": "正在",
+          "pinyin": "zhèngzài",
+          "pos": "adv.",
+          "vi": "đang",
+          "source": "Bài 11"
+        },
+        {
+          "hanzi": "昨天",
+          "pinyin": "zuótiān",
+          "pos": "n.",
+          "vi": "hôm qua",
+          "source": "Bài 11"
+        },
+        {
+          "hanzi": "病",
+          "pinyin": "bìng",
+          "pos": "n./v.",
+          "vi": "bệnh, bị ốm",
+          "source": "Bài 12"
+        },
+        {
+          "hanzi": "看病",
+          "pinyin": "kànbìng",
+          "pos": "v.",
+          "vi": "khám bệnh",
+          "source": "Bài 12"
+        },
+        {
+          "hanzi": "冷",
+          "pinyin": "lěng",
+          "pos": "adj.",
+          "vi": "lạnh",
+          "source": "Bài 12"
+        },
+        {
+          "hanzi": "热",
+          "pinyin": "rè",
+          "pos": "adj.",
+          "vi": "nóng",
+          "source": "Bài 12"
+        },
+        {
+          "hanzi": "生病",
+          "pinyin": "shēngbìng",
+          "pos": "v.",
+          "vi": "bị ốm, đổ bệnh",
+          "source": "Bài 12"
+        },
+        {
+          "hanzi": "天气",
+          "pinyin": "tiānqì",
+          "pos": "n.",
+          "vi": "thời tiết",
+          "source": "Bài 12"
+        },
+        {
+          "hanzi": "下雨",
+          "pinyin": "xià yǔ",
+          "pos": "v.",
+          "vi": "trời mưa",
+          "source": "Bài 12"
+        },
+        {
+          "hanzi": "雪",
+          "pinyin": "xuě",
+          "pos": "n.",
+          "vi": "tuyết",
+          "source": "Bài 12"
+        },
+        {
+          "hanzi": "药",
+          "pinyin": "yào",
+          "pos": "n.",
+          "vi": "thuốc",
+          "source": "Bài 12"
+        },
+        {
+          "hanzi": "一点儿",
+          "pinyin": "yìdiǎnr",
+          "pos": "num.-m.",
+          "vi": "một chút, một ít",
+          "source": "Bài 12"
+        },
+        {
+          "hanzi": "雨",
+          "pinyin": "yǔ",
+          "pos": "n.",
+          "vi": "mưa",
+          "source": "Bài 12"
+        },
+        {
+          "hanzi": "不要",
+          "pinyin": "búyào",
+          "pos": "adv.",
+          "vi": "đừng, không cần",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "开",
+          "pinyin": "kāi",
+          "pos": "v.",
+          "vi": "mở, lái (xe)",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "上学",
+          "pinyin": "shàngxué",
+          "pos": "v.",
+          "vi": "đi học",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "北京",
+          "pinyin": "Běijīng",
+          "pos": "n. (riêng)",
+          "vi": "Bắc Kinh",
+          "source": "Bài 15"
+        },
+        {
+          "hanzi": "床",
+          "pinyin": "chuáng",
+          "pos": "n.",
+          "vi": "cái giường",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "她们",
+          "pinyin": "tāmen",
+          "pos": "pron.",
+          "vi": "các cô ấy",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "哪个",
+          "pinyin": "nǎge",
+          "pos": "pron.",
+          "vi": "cái nào, người nào",
+          "source": "Bài 15"
+        },
+        {
+          "hanzi": "告诉",
+          "pinyin": "gàosu",
+          "pos": "v.",
+          "vi": "nói cho biết, bảo",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "英语",
+          "pinyin": "Yīngyǔ",
+          "pos": "n.",
+          "vi": "tiếng Anh",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "词典",
+          "pinyin": "cídiǎn",
+          "pos": "n.",
+          "vi": "từ điển",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "父母",
+          "pinyin": "fùmǔ",
+          "pos": "n.",
+          "vi": "bố mẹ, cha mẹ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "记者",
+          "pinyin": "jìzhě",
+          "pos": "n.",
+          "vi": "phóng viên",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "热情",
+          "pinyin": "rèqíng",
+          "pos": "adj.",
+          "vi": "nhiệt tình",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "打篮球",
+          "pinyin": "dǎ lánqiú",
+          "pos": "v.",
+          "vi": "chơi bóng rổ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "故事",
+          "pinyin": "gùshi",
+          "pos": "n.",
+          "vi": "câu chuyện",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "鱼",
+          "pinyin": "yú",
+          "pos": "n.",
+          "vi": "cá",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "公共汽车",
+          "pinyin": "gōnggòng qìchē",
+          "pos": "n.",
+          "vi": "xe buýt",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "车站",
+          "pinyin": "chēzhàn",
+          "pos": "n.",
+          "vi": "bến xe, nhà ga",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "拿",
+          "pinyin": "ná",
+          "pos": "v.",
+          "vi": "cầm, lấy",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "开始",
+          "pinyin": "kāishǐ",
+          "pos": "v.",
+          "vi": "bắt đầu",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "马上",
+          "pinyin": "mǎshàng",
+          "pos": "adv.",
+          "vi": "lập tức, ngay bây giờ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "左边",
+          "pinyin": "zuǒbian",
+          "pos": "n.",
+          "vi": "bên trái",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "相机",
+          "pinyin": "xiàngjī",
+          "pos": "n.",
+          "vi": "máy ảnh",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "树",
+          "pinyin": "shù",
+          "pos": "n.",
+          "vi": "cái cây",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "错",
+          "pinyin": "cuò",
+          "pos": "adj.",
+          "vi": "sai",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "颜色",
+          "pinyin": "yánsè",
+          "pos": "n.",
+          "vi": "màu sắc",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "鞋",
+          "pinyin": "xié",
+          "pos": "n.",
+          "vi": "giày",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "试",
+          "pinyin": "shì",
+          "pos": "v.",
+          "vi": "thử (quần áo)",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "凉快",
+          "pinyin": "liángkuai",
+          "pos": "adj.",
+          "vi": "mát mẻ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "鼻子",
+          "pinyin": "bízi",
+          "pos": "n.",
+          "vi": "mũi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "旅游",
+          "pinyin": "lǚyóu",
+          "pos": "v.",
+          "vi": "du lịch",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "因为",
+          "pinyin": "yīnwèi",
+          "pos": "conj.",
+          "vi": "bởi vì",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "从",
+          "pinyin": "cóng",
+          "pos": "prep.",
+          "vi": "từ",
+          "source": "HSK1 3.0+"
         }
       ]
     },
@@ -979,7 +4399,367 @@
           ],
           "ans": 0
         }
+      ],
+      "vocab": [
+        {
+          "hanzi": "你们",
+          "pinyin": "nǐmen",
+          "pos": "pron.",
+          "vi": "các bạn",
+          "source": "Bài 1"
+        },
+        {
+          "hanzi": "早上",
+          "pinyin": "zǎoshang",
+          "pos": "n.",
+          "vi": "buổi sáng sớm",
+          "source": "Bài 7"
+        },
+        {
+          "hanzi": "女士",
+          "pinyin": "nǚshì",
+          "pos": "n.",
+          "vi": "quý bà, cô, chị (lịch sự)",
+          "source": "Bài 13"
+        },
+        {
+          "hanzi": "先生",
+          "pinyin": "xiānsheng",
+          "pos": "n.",
+          "vi": "ông, anh, ngài",
+          "source": "Bài 13"
+        },
+        {
+          "hanzi": "早饭",
+          "pinyin": "zǎofàn",
+          "pos": "n.",
+          "vi": "bữa sáng",
+          "source": "Bài 13"
+        },
+        {
+          "hanzi": "火车",
+          "pinyin": "huǒchē",
+          "pos": "n.",
+          "vi": "tàu hỏa",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "明年",
+          "pinyin": "míngnián",
+          "pos": "n.",
+          "vi": "năm sau",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "飞机",
+          "pinyin": "fēijī",
+          "pos": "n.",
+          "vi": "máy bay",
+          "source": "Bài 15"
+        },
+        {
+          "hanzi": "机场",
+          "pinyin": "jīchǎng",
+          "pos": "n.",
+          "vi": "sân bay",
+          "source": "Bài 15"
+        },
+        {
+          "hanzi": "接",
+          "pinyin": "jiē",
+          "pos": "v.",
+          "vi": "đón, nhận",
+          "source": "Bài 15"
+        },
+        {
+          "hanzi": "男朋友",
+          "pinyin": "nánpéngyou",
+          "pos": "n.",
+          "vi": "bạn trai",
+          "source": "Bài 15"
+        },
+        {
+          "hanzi": "去年",
+          "pinyin": "qùnián",
+          "pos": "n.",
+          "vi": "năm ngoái",
+          "source": "Bài 15"
+        },
+        {
+          "hanzi": "小时",
+          "pinyin": "xiǎoshí",
+          "pos": "n.",
+          "vi": "tiếng đồng hồ, giờ",
+          "source": "Bài 15"
+        },
+        {
+          "hanzi": "大兴机场",
+          "pinyin": "Dàxīng Jīchǎng",
+          "pos": "n. (riêng)",
+          "vi": "Sân bay Đại Hưng",
+          "source": "Bài 15"
+        },
+        {
+          "hanzi": "次",
+          "pinyin": "cì",
+          "pos": "m.",
+          "vi": "lần (lượng từ)",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "菜单",
+          "pinyin": "càidān",
+          "pos": "n.",
+          "vi": "thực đơn",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "当然",
+          "pinyin": "dāngrán",
+          "pos": "adv.",
+          "vi": "tất nhiên",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "特别",
+          "pinyin": "tèbié",
+          "pos": "adv.",
+          "vi": "đặc biệt, cực kỳ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "过",
+          "pinyin": "guo",
+          "pos": "part.",
+          "vi": "từng (trợ từ động thái)",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "售货员",
+          "pinyin": "shòuhuòyuán",
+          "pos": "n.",
+          "vi": "nhân viên bán hàng",
+          "source": "Bài 10"
+        },
+        {
+          "hanzi": "知道",
+          "pinyin": "zhīdào",
+          "pos": "v.",
+          "vi": "biết",
+          "source": "Bài 11"
+        },
+        {
+          "hanzi": "这里",
+          "pinyin": "zhèlǐ",
+          "pos": "pron.",
+          "vi": "ở đây",
+          "source": "Bài 12"
+        },
+        {
+          "hanzi": "一半",
+          "pinyin": "yíbàn",
+          "pos": "num.",
+          "vi": "một nửa",
+          "source": "Bài 13"
+        },
+        {
+          "hanzi": "听见",
+          "pinyin": "tīngjiàn",
+          "pos": "v.",
+          "vi": "nghe thấy",
+          "source": "Bài 14"
+        },
+        {
+          "hanzi": "住",
+          "pinyin": "zhù",
+          "pos": "v.",
+          "vi": "ở, sống, cư trú",
+          "source": "Bài 15"
+        },
+        {
+          "hanzi": "回答",
+          "pinyin": "huídá",
+          "pos": "v./n.",
+          "vi": "trả lời",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "语言",
+          "pinyin": "yǔyán",
+          "pos": "n.",
+          "vi": "ngôn ngữ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "爱人",
+          "pinyin": "àiren",
+          "pos": "n.",
+          "vi": "vợ/chồng, người yêu",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "老人",
+          "pinyin": "lǎorén",
+          "pos": "n.",
+          "vi": "người già",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "年轻",
+          "pinyin": "niánqīng",
+          "pos": "adj.",
+          "vi": "trẻ tuổi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "认真",
+          "pinyin": "rènzhēn",
+          "pos": "adj.",
+          "vi": "chăm chỉ, nghiêm túc",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "踢足球",
+          "pinyin": "tī zúqiú",
+          "pos": "v.",
+          "vi": "đá bóng",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "咖啡",
+          "pinyin": "kāfēi",
+          "pos": "n.",
+          "vi": "cà phê",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "西瓜",
+          "pinyin": "xīguā",
+          "pos": "n.",
+          "vi": "dưa hấu",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "地铁",
+          "pinyin": "dìtiě",
+          "pos": "n.",
+          "vi": "tàu điện ngầm",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "近",
+          "pinyin": "jìn",
+          "pos": "adj.",
+          "vi": "gần",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "放",
+          "pinyin": "fàng",
+          "pos": "v.",
+          "vi": "đặt, để",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "结束",
+          "pinyin": "jiéshù",
+          "pos": "v.",
+          "vi": "kết thúc",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "已经",
+          "pinyin": "yǐjīng",
+          "pos": "adv.",
+          "vi": "đã... rồi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "右边",
+          "pinyin": "yòubian",
+          "pos": "n.",
+          "vi": "bên phải",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "电视机",
+          "pinyin": "diànshìjī",
+          "pos": "n.",
+          "vi": "máy tivi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "图书馆",
+          "pinyin": "túshūguǎn",
+          "pos": "n.",
+          "vi": "thư viện",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "容易",
+          "pinyin": "róngyì",
+          "pos": "adj.",
+          "vi": "dễ dàng",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "红",
+          "pinyin": "hóng",
+          "pos": "adj.",
+          "vi": "đỏ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "帽子",
+          "pinyin": "màozi",
+          "pos": "n.",
+          "vi": "cái mũ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "送",
+          "pinyin": "sòng",
+          "pos": "v.",
+          "vi": "tặng, tiễn, giao",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "春天",
+          "pinyin": "chūntiān",
+          "pos": "n.",
+          "vi": "mùa xuân",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "耳朵",
+          "pinyin": "ěrduo",
+          "pos": "n.",
+          "vi": "tai",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "宾馆",
+          "pinyin": "bīnguǎn",
+          "pos": "n.",
+          "vi": "khách sạn",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "所以",
+          "pinyin": "suǒyǐ",
+          "pos": "conj.",
+          "vi": "cho nên",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "着",
+          "pinyin": "zhe",
+          "pos": "part.",
+          "vi": "đang (trạng thái tiếp diễn)",
+          "source": "HSK1 3.0+"
+        }
       ]
     }
-  ]
+  ],
+  "total_vocab": 537
 }
