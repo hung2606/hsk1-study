@@ -1,0 +1,5935 @@
+{
+  "story_title_zh": "北京一年 · 立体纸艺故事书",
+  "story_title_vi": "Một Năm Ở Bắc Kinh — Sách Pop-up Cắt Giấy Tương Tác",
+  "total_vocab": 537,
+  "cast": [
+    {
+      "id": "liwen",
+      "name_zh": "李文",
+      "name_py": "Lǐ Wén",
+      "name_vi": "Lý Văn",
+      "role": "Sinh viên đại học 22 tuổi ở Bắc Kinh — chăm chỉ, biết làm sủi cảo, chủ của mèo Mimi.",
+      "color": "#2b5b84"
+    },
+    {
+      "id": "mali",
+      "name_zh": "玛丽",
+      "name_py": "Mǎlì",
+      "name_vi": "Mary",
+      "role": "Lưu học sinh người Pháp học cùng lớp — tò mò, mê chụp ảnh và khám phá Bắc Kinh.",
+      "color": "#c84b31"
+    },
+    {
+      "id": "wang",
+      "name_zh": "王老师",
+      "name_py": "Wáng lǎoshī",
+      "name_vi": "Thầy Vương",
+      "role": "Thầy dạy tiếng Hán ấm áp, vui tính, đồng hành cùng hai bạn suốt năm học.",
+      "color": "#3d6b52"
+    },
+    {
+      "id": "mimi",
+      "name_zh": "小猫咪咪",
+      "name_py": "Xiǎo māo Mīmī",
+      "name_vi": "Mèo nhỏ Mimi",
+      "role": "Chú mèo vàng 2 tuổi tinh nghịch trong phòng Lý Văn, chuyên nhảy bàn và trốn hộp giấy.",
+      "color": "#d9822b"
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "act": "Chặng 1 · Mùa Thu Nhập Học",
+      "location_zh": "大学教室",
+      "location_vi": "Lớp học Đại học Bắc Kinh",
+      "prototype_id": "globe",
+      "is_prototype": true,
+      "title_zh": "王老师教室里的新同学",
+      "title_py": "Wáng lǎoshī jiàoshì li de xīn tóngxué",
+      "title_vi": "Người bạn mới trong lớp Thầy Vương",
+      "story_bridge": "Mở đầu hành trình: Ngày khai giảng mùa thu ở Bắc Kinh, Lý Văn bước vào lớp của Thầy Vương và ngồi cạnh cô bạn người Pháp Mary.",
+      "popup_scene": "Cổng trường & lớp học cắt giấy 3 lớp: bảng đen của Thầy Vương ở hậu cảnh, bàn gỗ có Quả địa cầu giấy ở trung cảnh, Lý Văn và Mary bật dậy ở tiền cảnh.",
+      "interaction_design": "Xoay Quả địa cầu giấy chọn quốc gia (中国 / 法国 / 泰国) để đổi câu giới thiệu quốc tịch + kéo Lẫy giấy (Pull-tab) để gập/mở chữ 不 và 吗？",
+      "grammar_focus": [
+        "Trật tự câu S + V + O",
+        "Câu chữ 是 / 不是",
+        "Trợ từ sở hữu 的",
+        "Câu hỏi Có/Không với 吗"
+      ],
+      "pull_tab": {
+        "label": "Lẫy giấy Câu chữ 是 & 吗",
+        "states": [
+          {
+            "mode": "Khẳng định",
+            "zh": "玛丽 [是] 法国人。",
+            "py": "Mǎlì shì Fǎguórén.",
+            "vi": "Mary là người Pháp.",
+            "note": "Cấu trúc chuẩn: Chủ ngữ + 是 + Quốc tịch/Danh từ."
+          },
+          {
+            "mode": "Phủ định (不)",
+            "zh": "李文 [不是] 法国人。",
+            "py": "Lǐ Wén bú shì Fǎguórén.",
+            "vi": "Lý Văn không phải là người Pháp.",
+            "note": "Mảnh giấy 不 bật lên đứng trước 是 (đọc biến điệu thành bú shì)."
+          },
+          {
+            "mode": "Nghi vấn (吗)",
+            "zh": "玛丽 [是] 法国人 [吗]？",
+            "py": "Mǎlì shì Fǎguórén ma?",
+            "vi": "Mary là người Pháp phải không?",
+            "note": "Giữ nguyên câu trần thuật, bật thêm mảnh giấy 吗？ ở cuối câu."
+          }
+        ]
+      },
+      "scene_props": [
+        {
+          "zh": "老师",
+          "py": "lǎoshī",
+          "vi": "thầy/cô giáo"
+        },
+        {
+          "zh": "同学",
+          "py": "tóngxué",
+          "vi": "bạn học"
+        },
+        {
+          "zh": "教室",
+          "py": "jiàoshì",
+          "vi": "phòng học"
+        },
+        {
+          "zh": "词典",
+          "py": "cídiǎn",
+          "vi": "từ điển"
+        }
+      ],
+      "lines": [
+        {
+          "sp": "王老师",
+          "zh": "同学们，大家好！欢迎来到我们的汉语班。我是王老师。",
+          "py": "Tóngxuémen, dàjiā hǎo! Huānyíng lái dào wǒmen de Hànyǔ bān. Wǒ shì Wáng lǎoshī.",
+          "vi": "Chào tất cả các em! Chào mừng đến với lớp tiếng Hán của chúng ta. Thầy là thầy Vương."
+        },
+        {
+          "sp": "李文",
+          "zh": "王老师，您好！你好，新同学，请问你叫什么名字？",
+          "py": "Wáng lǎoshī, nín hǎo! Nǐ hǎo, xīn tóngxué, qǐngwèn nǐ jiào shénme míngzi?",
+          "vi": "Em chào thầy Vương ạ! Chào bạn học mới, xin hỏi bạn tên là gì?"
+        },
+        {
+          "sp": "玛丽",
+          "zh": "你好！我叫玛丽。你呢？你叫什么名字？",
+          "py": "Nǐ hǎo! Wǒ jiào Mǎlì. Nǐ ne? Nǐ jiào shénme míngzi?",
+          "vi": "Xin chào! Mình tên là Mary. Còn bạn? Bạn tên là gì?"
+        },
+        {
+          "sp": "李文",
+          "zh": "我姓李，叫李文。很高兴认识你！你是法国人吗？",
+          "py": "Wǒ xìng Lǐ, jiào Lǐ Wén. Hěn gāoxìng rènshi nǐ! Nǐ shì Fǎguórén ma?",
+          "vi": "Mình họ Lý, tên là Lý Văn. Rất vui được quen bạn! Bạn là người Pháp phải không?"
+        },
+        {
+          "sp": "玛丽",
+          "zh": "对，我是法国人，今年刚来北京读大学。你是中国人吗？",
+          "py": "Duì, wǒ shì Fǎguórén, jīnnián gāng lái Běijīng dú dàxué. Nǐ shì Zhōngguórén ma?",
+          "vi": "Đúng vậy, mình là người Pháp, năm nay mới tới Bắc Kinh học đại học. Bạn là người Trung Quốc à?"
+        },
+        {
+          "sp": "李文",
+          "zh": "是的，我是中国人。以后学习汉语有不懂的问题，我可以帮你！",
+          "py": "Shì de, wǒ shì Zhōngguórén. Yǐhòu xuéxí Hànyǔ yǒu bù dǒng de wèntí, wǒ kěyǐ bāng nǐ!",
+          "vi": "Đúng rồi, mình là người Trung Quốc. Sau này học tiếng Hán có câu hỏi nào chưa hiểu, mình có thể giúp bạn!"
+        },
+        {
+          "sp": "王老师",
+          "zh": "太好了！李文和玛丽现在是同桌，你们一起看桌上的词典和课本吧。",
+          "py": "Tài hǎo le! Lǐ Wén hé Mǎlì xiànzài shì tóngzhuō, nǐmen yìqǐ kàn zhuō shang de cídiǎn hé kèběn ba.",
+          "vi": "Tốt quá! Lý Văn và Mary giờ là bạn cùng bàn, hai em cùng xem từ điển và sách trên bàn nhé."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "谢谢王老师，也谢谢你，李文！",
+          "py": "Xièxie Wáng lǎoshī, yě xièxie nǐ, Lǐ Wén!",
+          "vi": "Em cảm ơn thầy Vương, cũng cảm ơn bạn nhé Lý Văn!"
+        },
+        {
+          "sp": "李文",
+          "zh": "不客气！我们以后就是好朋友了。",
+          "py": "Bú kèqi! Wǒmen yǐhòu jiù shì hǎo péngyou le.",
+          "vi": "Đừng khách sáo! Từ giờ chúng mình là bạn tốt rồi."
+        }
+      ],
+      "questions": [
+        {
+          "q": "李文和玛丽在哪儿认识？(Lý Văn và Mary quen nhau ở đâu?)",
+          "opts": [
+            "在王老师的汉语班",
+            "在机场",
+            "在医院"
+          ],
+          "ans": 0
+        },
+        {
+          "q": "玛丽是哪国人？(Mary là người nước nào?)",
+          "opts": [
+            "中国人",
+            "法国人",
+            "泰国人"
+          ],
+          "ans": 1
+        },
+        {
+          "q": "李文说以后可以帮玛丽做什么？(Lý Văn nói sau này có thể giúp Mary việc gì?)",
+          "opts": [
+            "买衣服",
+            "学习汉语",
+            "看病"
+          ],
+          "ans": 1
+        }
+      ],
+      "vocab": [
+        {
+          "hanzi": "不客气",
+          "pinyin": "bú kèqi",
+          "pos": "phr.",
+          "vi": "đừng khách sáo, không có gì",
+          "source": "Giáo trình Bài 1"
+        },
+        {
+          "hanzi": "大家",
+          "pinyin": "dàjiā",
+          "pos": "pron.",
+          "vi": "mọi người",
+          "source": "Giáo trình Bài 1"
+        },
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "pos": "adj.",
+          "vi": "tốt, khỏe, hay",
+          "source": "Giáo trình Bài 1"
+        },
+        {
+          "hanzi": "老师",
+          "pinyin": "lǎoshī",
+          "pos": "n.",
+          "vi": "giáo viên, thầy/cô giáo",
+          "source": "Giáo trình Bài 1"
+        },
+        {
+          "hanzi": "们",
+          "pinyin": "men",
+          "pos": "suf.",
+          "vi": "các, chúng (hậu tố số nhiều)",
+          "source": "Giáo trình Bài 1"
+        },
+        {
+          "hanzi": "你好",
+          "pinyin": "nǐ hǎo",
+          "pos": "phr.",
+          "vi": "xin chào",
+          "source": "Giáo trình Bài 1"
+        },
+        {
+          "hanzi": "你们",
+          "pinyin": "nǐmen",
+          "pos": "pron.",
+          "vi": "các bạn",
+          "source": "Giáo trình Bài 1"
+        },
+        {
+          "hanzi": "您",
+          "pinyin": "nín",
+          "pos": "pron.",
+          "vi": "ngài, ông, bà (kính ngữ của 你)",
+          "source": "Giáo trình Bài 1"
+        },
+        {
+          "hanzi": "同学",
+          "pinyin": "tóngxué",
+          "pos": "n.",
+          "vi": "bạn học",
+          "source": "Giáo trình Bài 1"
+        },
+        {
+          "hanzi": "谢谢",
+          "pinyin": "xièxie",
+          "pos": "v.",
+          "vi": "cảm ơn",
+          "source": "Giáo trình Bài 1"
+        },
+        {
+          "hanzi": "王老师",
+          "pinyin": "Wáng lǎoshī",
+          "pos": "n. (riêng)",
+          "vi": "Thầy/Cô Vương",
+          "source": "Giáo trình Bài 1"
+        },
+        {
+          "hanzi": "不",
+          "pinyin": "bù",
+          "pos": "adv.",
+          "vi": "không",
+          "source": "Giáo trình Bài 2"
+        },
+        {
+          "hanzi": "高兴",
+          "pinyin": "gāoxìng",
+          "pos": "adj.",
+          "vi": "vui vẻ, mừng",
+          "source": "Giáo trình Bài 2"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn",
+          "pos": "adv.",
+          "vi": "rất",
+          "source": "Giáo trình Bài 2"
+        },
+        {
+          "hanzi": "叫",
+          "pinyin": "jiào",
+          "pos": "v.",
+          "vi": "tên là, gọi là",
+          "source": "Giáo trình Bài 2"
+        },
+        {
+          "hanzi": "名字",
+          "pinyin": "míngzi",
+          "pos": "n.",
+          "vi": "tên",
+          "source": "Giáo trình Bài 2"
+        },
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "pos": "pron.",
+          "vi": "bạn, anh, chị",
+          "source": "Giáo trình Bài 2"
+        },
+        {
+          "hanzi": "请问",
+          "pinyin": "qǐngwèn",
+          "pos": "v.",
+          "vi": "xin hỏi",
+          "source": "Giáo trình Bài 2"
+        },
+        {
+          "hanzi": "认识",
+          "pinyin": "rènshi",
+          "pos": "v.",
+          "vi": "quen biết",
+          "source": "Giáo trình Bài 2"
+        },
+        {
+          "hanzi": "什么",
+          "pinyin": "shénme",
+          "pos": "pron.",
+          "vi": "cái gì",
+          "source": "Giáo trình Bài 2"
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì",
+          "pos": "v.",
+          "vi": "là",
+          "source": "Giáo trình Bài 2"
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "pos": "pron.",
+          "vi": "tôi",
+          "source": "Giáo trình Bài 2"
+        },
+        {
+          "hanzi": "也",
+          "pinyin": "yě",
+          "pos": "adv.",
+          "vi": "cũng",
+          "source": "Giáo trình Bài 2"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de",
+          "pos": "part.",
+          "vi": "của (trợ từ kết cấu)",
+          "source": "Giáo trình Bài 3"
+        },
+        {
+          "hanzi": "对",
+          "pinyin": "duì",
+          "pos": "adj.",
+          "vi": "đúng",
+          "source": "Giáo trình Bài 3"
+        },
+        {
+          "hanzi": "国",
+          "pinyin": "guó",
+          "pos": "n.",
+          "vi": "nước, quốc gia",
+          "source": "Giáo trình Bài 3"
+        },
+        {
+          "hanzi": "吗",
+          "pinyin": "ma",
+          "pos": "part.",
+          "vi": "không (trợ từ nghi vấn cuối câu)",
+          "source": "Giáo trình Bài 3"
+        },
+        {
+          "hanzi": "人",
+          "pinyin": "rén",
+          "pos": "n.",
+          "vi": "người",
+          "source": "Giáo trình Bài 3"
+        },
+        {
+          "hanzi": "太",
+          "pinyin": "tài",
+          "pos": "adv.",
+          "vi": "quá, lắm",
+          "source": "Giáo trình Bài 3"
+        },
+        {
+          "hanzi": "我们",
+          "pinyin": "wǒmen",
+          "pos": "pron.",
+          "vi": "chúng tôi, chúng ta",
+          "source": "Giáo trình Bài 3"
+        },
+        {
+          "hanzi": "法国",
+          "pinyin": "Fǎguó",
+          "pos": "n. (riêng)",
+          "vi": "Nước Pháp",
+          "source": "Giáo trình Bài 3"
+        },
+        {
+          "hanzi": "中国",
+          "pinyin": "Zhōngguó",
+          "pos": "n. (riêng)",
+          "vi": "Trung Quốc",
+          "source": "Giáo trình Bài 3"
+        },
+        {
+          "hanzi": "大",
+          "pinyin": "dà",
+          "pos": "adj.",
+          "vi": "to, lớn",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "和",
+          "pinyin": "hé",
+          "pos": "conj.",
+          "vi": "và",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "家",
+          "pinyin": "jiā",
+          "pos": "n.",
+          "vi": "nhà, gia đình",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "今年",
+          "pinyin": "jīnnián",
+          "pos": "n.",
+          "vi": "năm nay",
+          "source": "Giáo trình Bài 4"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "act": "Chặng 1 · Mùa Thu Nhập Học",
+      "location_zh": "教室课桌",
+      "location_vi": "Bàn học sau giờ tan lớp",
+      "prototype_id": null,
+      "is_prototype": false,
+      "title_zh": "本子里的家人照片",
+      "title_py": "Běnzi li de jiārén zhàopiàn",
+      "title_vi": "Tấm ảnh gia đình kẹp trong trang vở",
+      "story_bridge": "Tan buổi học đầu tiên, Mary nhìn thấy tấm ảnh gia đình kẹp trong vở của Lý Văn (có cả một chú mèo nhỏ!), hai bạn liền kể cho nhau nghe về người thân.",
+      "popup_scene": "Khung ảnh gia đình bằng giấy gấp mở ra như album nổi 3D: bố, mẹ, anh trai, em gái Lý Văn và bóng dáng chú mèo nhỏ ở góc ảnh.",
+      "interaction_design": "Lật từng nhân vật giấy trong khung ảnh gia đình để đếm số nhân khẩu (口 / 个) và phân biệt 二十岁 (số đếm) với 两个孩子 (dùng 两 trước lượng từ).",
+      "grammar_focus": [
+        "Câu chữ 有 / 没有",
+        "Số đếm & phân biệt 二 / 两",
+        "Lượng từ 个 / 口",
+        "Trợ từ 呢 (1) hỏi ngược lại"
+      ],
+      "pull_tab": {
+        "label": "Lẫy giấy Sở hữu 有 / 没有",
+        "states": [
+          {
+            "mode": "Có (有)",
+            "zh": "我哥哥 [有] 两个孩子。",
+            "py": "Wǒ gēge yǒu liǎng gè háizi.",
+            "vi": "Anh trai tôi có hai người con.",
+            "note": "Trước lượng từ 个 dùng 两 (liǎng), không dùng 二."
+          },
+          {
+            "mode": "Không có (没有)",
+            "zh": "我 [没有] 姐姐，也 [没有] 弟弟。",
+            "py": "Wǒ méiyǒu jiějie, yě méiyǒu dìdi.",
+            "vi": "Tôi không có chị gái, cũng không có em trai.",
+            "note": "Phủ định của 有 bắt buộc dùng 没有 (tuyệt đối không nói 不有!)."
+          }
+        ]
+      },
+      "scene_props": [
+        {
+          "zh": "照片",
+          "py": "zhàopiàn",
+          "vi": "bức ảnh"
+        },
+        {
+          "zh": "家人",
+          "py": "jiārén",
+          "vi": "người nhà"
+        },
+        {
+          "zh": "医生",
+          "py": "yīshēng",
+          "vi": "bác sĩ"
+        },
+        {
+          "zh": "孩子",
+          "py": "háizi",
+          "vi": "con cái, trẻ em"
+        }
+      ],
+      "lines": [
+        {
+          "sp": "玛丽",
+          "zh": "李文，你本子里的这张照片真好看！这是你的家人吗？",
+          "py": "Lǐ Wén, nǐ běnzi li de zhè zhāng zhàopiàn zhēn hǎokàn! Zhè shì nǐ de jiārén ma?",
+          "vi": "Lý Văn ơi, tấm ảnh trong vở của bạn đẹp thật đấy! Đây là gia đình bạn à?"
+        },
+        {
+          "sp": "李文",
+          "zh": "对，我家有五口人：爸爸、妈妈、哥哥、妹妹和我。",
+          "py": "Duì, wǒ jiā yǒu wǔ kǒu rén: bàba, māma, gēge, mèimei hé wǒ.",
+          "vi": "Đúng rồi, nhà mình có 5 người: bố, mẹ, anh trai, em gái và mình."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "你爸爸妈妈做什么工作？",
+          "py": "Nǐ bàba māma zuò shénme gōngzuò?",
+          "vi": "Bố mẹ bạn làm nghề gì?"
+        },
+        {
+          "sp": "李文",
+          "zh": "我爸爸今年五十岁，是医院的医生；我妈妈四十八岁，是中学老师。",
+          "py": "Wǒ bàba jīnnián wǔshí suì, shì yīyuàn de yīshēng; wǒ māma sìshíbā suì, shì zhōngxué lǎoshī.",
+          "vi": "Bố mình năm nay 50 tuổi, là bác sĩ ở bệnh viện; mẹ mình 48 tuổi, là giáo viên trung học."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "旁边这两个小朋友是谁？真可爱！",
+          "py": "Pángbiān zhè liǎng gè xiǎopéngyǒu shì shéi? Zhēn kě'ài!",
+          "vi": "Hai em nhỏ bên cạnh là ai thế? Đáng yêu quá!"
+        },
+        {
+          "sp": "李文",
+          "zh": "是我哥哥的两个孩子，一个儿子，一个女儿。他们都是小学生。",
+          "py": "Shì wǒ gēge de liǎng gè háizi, yí gè érzi, yí gè nǚ'ér. Tāmen dōu shì xiǎoxuéshēng.",
+          "vi": "Là hai người con của anh trai mình, một con trai, một con gái. Các cháu đều là học sinh tiểu học."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "我家只有三口人，我没有哥哥，也没有妹妹。咦，你手里抱着一只小猫！",
+          "py": "Wǒ jiā zhǐ yǒu sān kǒu rén, wǒ méiyǒu gēge, yě méiyǒu mèimei. Yí, nǐ shǒu li bào zhe yì zhī xiǎo māo!",
+          "vi": "Nhà mình chỉ có 3 người, mình không có anh trai cũng không có em gái. Ô kìa, trên tay bạn đang bế một chú mèo nhỏ!"
+        },
+        {
+          "sp": "李文",
+          "zh": "哈哈，它叫咪咪，现在就住在北京我的房间里！下次欢迎你来看它。",
+          "py": "Hāhā, tā jiào Mīmī, xiànzài jiù zhù zài Běijīng wǒ de fángjiān li! Xià cì huānyíng nǐ lái kàn tā.",
+          "vi": "Haha, nó tên là Mimi, hiện đang sống ngay trong phòng mình ở Bắc Kinh đấy! Lần tới mời bạn ghé thăm nó nhé."
+        }
+      ],
+      "questions": [
+        {
+          "q": "李文家有几口人？(Nhà Lý Văn có mấy người?)",
+          "opts": [
+            "三口人",
+            "五口人",
+            "六口人"
+          ],
+          "ans": 1
+        },
+        {
+          "q": "玛丽家有几口人？(Nhà Mary có mấy người?)",
+          "opts": [
+            "三口人",
+            "四口人",
+            "五口人"
+          ],
+          "ans": 0
+        },
+        {
+          "q": "小猫咪咪现在住在哪儿？(Chú mèo Mimi hiện đang ở đâu?)",
+          "opts": [
+            "法国",
+            "学校教室",
+            "李文在北京的房间里"
+          ],
+          "ans": 2
+        }
+      ],
+      "vocab": [
+        {
+          "hanzi": "学生",
+          "pinyin": "xuésheng",
+          "pos": "n.",
+          "vi": "học sinh, sinh viên",
+          "source": "Giáo trình Bài 1"
+        },
+        {
+          "hanzi": "工作",
+          "pinyin": "gōngzuò",
+          "pos": "v./n.",
+          "vi": "làm việc, công việc",
+          "source": "Giáo trình Bài 3"
+        },
+        {
+          "hanzi": "谁",
+          "pinyin": "shéi/shuí",
+          "pos": "pron.",
+          "vi": "ai",
+          "source": "Giáo trình Bài 3"
+        },
+        {
+          "hanzi": "这",
+          "pinyin": "zhè",
+          "pos": "pron.",
+          "vi": "này, đây",
+          "source": "Giáo trình Bài 3"
+        },
+        {
+          "hanzi": "八",
+          "pinyin": "bā",
+          "pos": "num.",
+          "vi": "tám (8)",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "爸爸",
+          "pinyin": "bàba",
+          "pos": "n.",
+          "vi": "bố, ba",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "儿子",
+          "pinyin": "érzi",
+          "pos": "n.",
+          "vi": "con trai",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "哥哥",
+          "pinyin": "gēge",
+          "pos": "n.",
+          "vi": "anh trai",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "个",
+          "pinyin": "gè",
+          "pos": "m.",
+          "vi": "cái, người (lượng từ phổ biến)",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "孩子",
+          "pinyin": "háizi",
+          "pos": "n.",
+          "vi": "con cái, trẻ em",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "口",
+          "pinyin": "kǒu",
+          "pos": "m.",
+          "vi": "người (lượng từ nhân khẩu gia đình)",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "两",
+          "pinyin": "liǎng",
+          "pos": "num.",
+          "vi": "hai (dùng trước lượng từ)",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "妈妈",
+          "pinyin": "māma",
+          "pos": "n.",
+          "vi": "mẹ, má",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "没有",
+          "pinyin": "méiyǒu",
+          "pos": "v.",
+          "vi": "không có",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "妹妹",
+          "pinyin": "mèimei",
+          "pos": "n.",
+          "vi": "em gái",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "女儿",
+          "pinyin": "nǚ'ér",
+          "pos": "n.",
+          "vi": "con gái",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "三",
+          "pinyin": "sān",
+          "pos": "num.",
+          "vi": "ba (3)",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "十",
+          "pinyin": "shí",
+          "pos": "num.",
+          "vi": "mười (10)",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "四",
+          "pinyin": "sì",
+          "pos": "num.",
+          "vi": "bốn (4)",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "岁",
+          "pinyin": "suì",
+          "pos": "m.",
+          "vi": "tuổi",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "他",
+          "pinyin": "tā",
+          "pos": "pron.",
+          "vi": "anh ấy, ông ấy",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "五",
+          "pinyin": "wǔ",
+          "pos": "num.",
+          "vi": "năm (5)",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "一",
+          "pinyin": "yī",
+          "pos": "num.",
+          "vi": "một (1)",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "有",
+          "pinyin": "yǒu",
+          "pos": "v.",
+          "vi": "có",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "好看",
+          "pinyin": "hǎokàn",
+          "pos": "adj.",
+          "vi": "đẹp, hay (xem)",
+          "source": "Giáo trình Bài 5"
+        },
+        {
+          "hanzi": "它",
+          "pinyin": "tā",
+          "pos": "pron.",
+          "vi": "nó (đồ vật, con vật)",
+          "source": "Giáo trình Bài 5"
+        },
+        {
+          "hanzi": "真",
+          "pinyin": "zhēn",
+          "pos": "adv.",
+          "vi": "thật, quả thật",
+          "source": "Giáo trình Bài 5"
+        },
+        {
+          "hanzi": "做",
+          "pinyin": "zuò",
+          "pos": "v.",
+          "vi": "làm",
+          "source": "Giáo trình Bài 5"
+        },
+        {
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "pos": "v.",
+          "vi": "xem, nhìn, đọc",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "里",
+          "pinyin": "li/lǐ",
+          "pos": "n.",
+          "vi": "trong, bên trong",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "现在",
+          "pinyin": "xiànzài",
+          "pos": "n.",
+          "vi": "bây giờ, hiện tại",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "医院",
+          "pinyin": "yīyuàn",
+          "pos": "n.",
+          "vi": "bệnh viện",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài",
+          "pos": "v./prep./adv.",
+          "vi": "ở, tại; đang",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "房间",
+          "pinyin": "fángjiān",
+          "pos": "n.",
+          "vi": "phòng, căn phòng",
+          "source": "Giáo trình Bài 8"
+        },
+        {
+          "hanzi": "猫",
+          "pinyin": "māo",
+          "pos": "n.",
+          "vi": "con mèo",
+          "source": "Giáo trình Bài 8"
+        },
+        {
+          "hanzi": "没",
+          "pinyin": "méi",
+          "pos": "adv.",
+          "vi": "không, chưa",
+          "source": "Giáo trình Bài 8"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "act": "Chặng 1 · Mùa Thu Nhập Học",
+      "location_zh": "校园长椅",
+      "location_vi": "Ghế đá sân trường",
+      "prototype_id": null,
+      "is_prototype": false,
+      "title_zh": "星期天的饺子之约",
+      "title_py": "Xīngqītiān de jiǎozi zhī yuē",
+      "title_vi": "Lời hẹn làm sủi cảo ngày Chủ Nhật",
+      "story_bridge": "Nghe Mary nói nhớ bữa cơm gia đình và muốn gặp chú mèo Mimi, Lý Văn xem tờ lịch tháng 10 rồi mời Mary Chủ Nhật này tới nhà cùng gói sủi cảo.",
+      "popup_scene": "Cuốn lịch bàn bằng giấy lật từng tờ ngày tháng (十月八号 · 星期天) bên cạnh khay bánh sủi cảo và bát mì sợi bằng giấy cắt.",
+      "interaction_design": "Lật tờ lịch giấy chọn Tháng (月) → Ngày (号) → Thứ (星期) theo đúng trật tự từ lớn đến nhỏ của tiếng Trung + bật/tắt kỹ năng 会 / 不会.",
+      "grammar_focus": [
+        "Cách nói Ngày, Tháng, Thứ",
+        "Câu vị ngữ danh từ",
+        "Động từ năng nguyện 会 (biết làm)"
+      ],
+      "pull_tab": {
+        "label": "Lẫy giấy Kỹ năng 会 / 不会",
+        "states": [
+          {
+            "mode": "Biết làm (会)",
+            "zh": "李文 [会] 做中国菜和饺子。",
+            "py": "Lǐ Wén huì zuò Zhōngguó cài hé jiǎozi.",
+            "vi": "Lý Văn biết nấu món Trung Quốc và làm sủi cảo.",
+            "note": "会 đặt trước động từ chỉ kỹ năng học được."
+          },
+          {
+            "mode": "Không biết (不会)",
+            "zh": "玛丽 [不会] 做饺子。",
+            "py": "Mǎlì bú huì zuò jiǎozi.",
+            "vi": "Mary không biết làm sủi cảo.",
+            "note": "Phủ định thêm 不 trước 会 (bú huì)."
+          }
+        ]
+      },
+      "scene_props": [
+        {
+          "zh": "星期天",
+          "py": "Xīngqītiān",
+          "vi": "Chủ Nhật"
+        },
+        {
+          "zh": "饺子",
+          "py": "jiǎozi",
+          "vi": "sủi cảo"
+        },
+        {
+          "zh": "面条儿",
+          "py": "miàntiáor",
+          "vi": "mì sợi"
+        },
+        {
+          "zh": "做饭",
+          "py": "zuò fàn",
+          "vi": "nấu ăn"
+        }
+      ],
+      "lines": [
+        {
+          "sp": "玛丽",
+          "zh": "李文，请问明天是几月几号？星期几？",
+          "py": "Lǐ Wén, qǐngwèn míngtiān shì jǐ yuè jǐ hào? Xīngqījǐ?",
+          "vi": "Lý Văn ơi, xin hỏi ngày mai là ngày mấy tháng mấy? Thứ mấy nhỉ?"
+        },
+        {
+          "sp": "李文",
+          "zh": "明天十月八号，星期天！明天没有课，我们都休息。",
+          "py": "Míngtiān shí yuè bā hào, Xīngqītiān! Míngtiān méiyǒu kè, wǒmen dōu xiūxi.",
+          "vi": "Ngày mai là Chủ Nhật mùng 8 tháng 10! Mai không có tiết học, chúng mình đều được nghỉ."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "太好了！你星期天休息的时候喜欢做什么？",
+          "py": "Tài hǎo le! Nǐ Xīngqītiān xiūxi de shíhou xǐhuan zuò shénme?",
+          "vi": "Tuyệt quá! Chủ Nhật được nghỉ bạn thường thích làm gì?"
+        },
+        {
+          "sp": "李文",
+          "zh": "我喜欢在家做饭。我会做中国菜，也会做饺子和面条儿。",
+          "py": "Wǒ xǐhuan zài jiā zuò fàn. Wǒ huì zuò Zhōngguó cài, yě huì zuò jiǎozi hé miàntiáor.",
+          "vi": "Mình thích nấu ăn ở nhà. Mình biết nấu món Trung Quốc, cũng biết làm sủi cảo và mì sợi."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "真厉害！我不会做中国菜，可是我非常喜欢吃饺子！",
+          "py": "Zhēn lìhai! Wǒ bú huì zuò Zhōngguó cài, kěshì wǒ fēicháng xǐhuan chī jiǎozi!",
+          "vi": "Giỏi thật đấy! Mình không biết nấu món Trung, nhưng mình cực kỳ thích ăn sủi cảo!"
+        },
+        {
+          "sp": "李文",
+          "zh": "那明天中午你来我家吧！我教你做饺子，你还可以跟小猫咪咪玩儿。",
+          "py": "Nà míngtiān zhōngwǔ nǐ lái wǒ jiā ba! Wǒ jiāo nǐ zuò jiǎozi, nǐ hái kěyǐ gēn xiǎo māo Mīmī wánr.",
+          "vi": "Vậy trưa mai bạn qua nhà mình nhé! Mình dạy bạn gói sủi cảo, bạn còn được chơi với mèo Mimi nữa."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "真的吗？太开心了！那我们明天早上先一起去买菜吧？",
+          "py": "Zhēn de ma? Tài kāixīn le! Nà wǒmen míngtiān zǎoshang xiān yìqǐ qù mǎi cài ba?",
+          "vi": "Thật hả? Vui quá đi! Thế sáng mai chúng mình cùng đi mua đồ nấu ăn trước nhé?"
+        },
+        {
+          "sp": "李文",
+          "zh": "好主意！明天上午九点见！",
+          "py": "Hǎo zhǔyi! Míngtiān shàngwǔ jiǔ diǎn jiàn!",
+          "vi": "Ý hay đấy! 9 giờ sáng mai gặp nhé!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "十月八号是星期几？(Mùng 8 tháng 10 là thứ mấy?)",
+          "opts": [
+            "星期五",
+            "星期六",
+            "星期天"
+          ],
+          "ans": 2
+        },
+        {
+          "q": "李文会做什么？(Lý Văn biết làm món gì?)",
+          "opts": [
+            "中国菜、饺子和面条儿",
+            "法国蛋糕",
+            "什么都不会"
+          ],
+          "ans": 0
+        },
+        {
+          "q": "他们约好明天早上先做什么？(Họ hẹn sáng mai làm gì trước?)",
+          "opts": [
+            "去考试",
+            "一起去买菜",
+            "去看病"
+          ],
+          "ans": 1
+        }
+      ],
+      "vocab": [
+        {
+          "hanzi": "还",
+          "pinyin": "hái",
+          "pos": "adv.",
+          "vi": "còn, vẫn, ngoài ra còn",
+          "source": "Giáo trình Bài 3"
+        },
+        {
+          "hanzi": "几",
+          "pinyin": "jǐ",
+          "pos": "pron.",
+          "vi": "mấy, vài",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "九",
+          "pinyin": "jiǔ",
+          "pos": "num.",
+          "vi": "chín (9)",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "菜",
+          "pinyin": "cài",
+          "pos": "n.",
+          "vi": "món ăn, rau",
+          "source": "Giáo trình Bài 5"
+        },
+        {
+          "hanzi": "号",
+          "pinyin": "hào",
+          "pos": "n.",
+          "vi": "ngày (trong tháng), số",
+          "source": "Giáo trình Bài 5"
+        },
+        {
+          "hanzi": "会",
+          "pinyin": "huì",
+          "pos": "mod.",
+          "vi": "biết (kỹ năng), sẽ",
+          "source": "Giáo trình Bài 5"
+        },
+        {
+          "hanzi": "饺子",
+          "pinyin": "jiǎozi",
+          "pos": "n.",
+          "vi": "sủi cảo, bánh chẻo",
+          "source": "Giáo trình Bài 5"
+        },
+        {
+          "hanzi": "面条儿",
+          "pinyin": "miàntiáor",
+          "pos": "n.",
+          "vi": "mì sợi",
+          "source": "Giáo trình Bài 5"
+        },
+        {
+          "hanzi": "喜欢",
+          "pinyin": "xǐhuan",
+          "pos": "v.",
+          "vi": "thích",
+          "source": "Giáo trình Bài 5"
+        },
+        {
+          "hanzi": "星期",
+          "pinyin": "xīngqī",
+          "pos": "n.",
+          "vi": "tuần, thứ (trong tuần)",
+          "source": "Giáo trình Bài 5"
+        },
+        {
+          "hanzi": "星期天",
+          "pinyin": "Xīngqītiān",
+          "pos": "n.",
+          "vi": "Chủ Nhật",
+          "source": "Giáo trình Bài 5"
+        },
+        {
+          "hanzi": "休息",
+          "pinyin": "xiūxi",
+          "pos": "v.",
+          "vi": "nghỉ ngơi",
+          "source": "Giáo trình Bài 5"
+        },
+        {
+          "hanzi": "月",
+          "pinyin": "yuè",
+          "pos": "n.",
+          "vi": "tháng",
+          "source": "Giáo trình Bài 5"
+        },
+        {
+          "hanzi": "做饭",
+          "pinyin": "zuò fàn",
+          "pos": "v.",
+          "vi": "nấu cơm, nấu ăn",
+          "source": "Giáo trình Bài 5"
+        },
+        {
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "pos": "v.",
+          "vi": "ăn",
+          "source": "Giáo trình Bài 6"
+        },
+        {
+          "hanzi": "非常",
+          "pinyin": "fēicháng",
+          "pos": "adv.",
+          "vi": "rất, vô cùng",
+          "source": "Giáo trình Bài 6"
+        },
+        {
+          "hanzi": "买",
+          "pinyin": "mǎi",
+          "pos": "v.",
+          "vi": "mua",
+          "source": "Giáo trình Bài 6"
+        },
+        {
+          "hanzi": "明天",
+          "pinyin": "míngtiān",
+          "pos": "n.",
+          "vi": "ngày mai",
+          "source": "Giáo trình Bài 6"
+        },
+        {
+          "hanzi": "去",
+          "pinyin": "qù",
+          "pos": "v.",
+          "vi": "đi",
+          "source": "Giáo trình Bài 6"
+        },
+        {
+          "hanzi": "吧",
+          "pinyin": "ba",
+          "pos": "part.",
+          "vi": "nhé, đi, nhỉ (trợ từ ngữ khí)",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "点",
+          "pinyin": "diǎn",
+          "pos": "m.",
+          "vi": "giờ (đồng hồ)",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "见",
+          "pinyin": "jiàn",
+          "pos": "v.",
+          "vi": "gặp, thấy",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "课",
+          "pinyin": "kè",
+          "pos": "n.",
+          "vi": "bài học, tiết học",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "上午",
+          "pinyin": "shàngwǔ",
+          "pos": "n.",
+          "vi": "buổi sáng",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "早上",
+          "pinyin": "zǎoshang",
+          "pos": "n.",
+          "vi": "buổi sáng sớm",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "饭",
+          "pinyin": "fàn",
+          "pos": "n.",
+          "vi": "cơm, bữa ăn",
+          "source": "Giáo trình Bài 8"
+        },
+        {
+          "hanzi": "小",
+          "pinyin": "xiǎo",
+          "pos": "adj.",
+          "vi": "nhỏ, bé",
+          "source": "Giáo trình Bài 8"
+        },
+        {
+          "hanzi": "那",
+          "pinyin": "nà",
+          "pos": "pron.",
+          "vi": "kia, đó; vậy thì",
+          "source": "Giáo trình Bài 9"
+        },
+        {
+          "hanzi": "上",
+          "pinyin": "shang/shàng",
+          "pos": "n./v.",
+          "vi": "trên, phía trên; lên, đi học/làm",
+          "source": "Giáo trình Bài 9"
+        },
+        {
+          "hanzi": "玩",
+          "pinyin": "wán",
+          "pos": "v.",
+          "vi": "chơi",
+          "source": "Giáo trình Bài 9"
+        },
+        {
+          "hanzi": "时候",
+          "pinyin": "shíhou",
+          "pos": "n.",
+          "vi": "lúc, khi",
+          "source": "Giáo trình Bài 11"
+        },
+        {
+          "hanzi": "问",
+          "pinyin": "wèn",
+          "pos": "v.",
+          "vi": "hỏi",
+          "source": "Giáo trình Bài 11"
+        },
+        {
+          "hanzi": "来",
+          "pinyin": "lái",
+          "pos": "v.",
+          "vi": "đến, tới",
+          "source": "Giáo trình Bài 12"
+        },
+        {
+          "hanzi": "了",
+          "pinyin": "le",
+          "pos": "part.",
+          "vi": "rồi, đã (trợ từ)",
+          "source": "Giáo trình Bài 12"
+        },
+        {
+          "hanzi": "天",
+          "pinyin": "tiān",
+          "pos": "n.",
+          "vi": "ngày, trời",
+          "source": "Giáo trình Bài 12"
+        },
+        {
+          "hanzi": "可以",
+          "pinyin": "kěyǐ",
+          "pos": "mod.",
+          "vi": "có thể, được",
+          "source": "Giáo trình Bài 13"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "act": "Chặng 1 · Mùa Thu Nhập Học",
+      "location_zh": "北京大超市",
+      "location_vi": "Siêu thị gần khu trọ",
+      "prototype_id": null,
+      "is_prototype": false,
+      "title_zh": "坐出租车去超市买东西",
+      "title_py": "Zuò chūzūchē qù chāoshì mǎi dōngxi",
+      "title_vi": "Đi taxi ra siêu thị mua nguyên liệu",
+      "story_bridge": "Sáng Chủ Nhật đúng hẹn, Lý Văn và Mary cùng bắt taxi đến siêu thị lớn mua rau, trứng, sữa và bánh mì để chuẩn bị bữa sủi cảo.",
+      "popup_scene": "Chiếc xe taxi vàng bằng giấy trượt trên con đường gấp nếp dẫn tới tòa siêu thị dựng nổi với xe đẩy hàng đầy sữa, trứng, bánh bao.",
+      "interaction_design": "Chọn phương tiện giấy (出租车 / 公共汽车 / 自行车) gắn vào trước động từ 去超市买东西 để lắp câu liên động đúng thứ tự.",
+      "grammar_focus": [
+        "Động từ năng nguyện 想 (muốn)",
+        "Câu liên động (坐...去...买...)",
+        "Đại từ nghi vấn 怎么 (như thế nào)"
+      ],
+      "pull_tab": {
+        "label": "Lẫy giấy Câu liên động Phương tiện + Đích đến",
+        "states": [
+          {
+            "mode": "Đi bằng gì (坐...去)",
+            "zh": "我们 [坐出租车] [去超市]。",
+            "py": "Wǒmen zuò chūzūchē qù chāoshì.",
+            "vi": "Chúng tôi đi taxi tới siêu thị.",
+            "note": "Phương tiện (坐出租车) luôn đứng TRƯỚC hành động đi tới đích (去超市)."
+          },
+          {
+            "mode": "Đi để làm gì (去...买)",
+            "zh": "我们 [去超市] [买牛奶和鸡蛋]。",
+            "py": "Wǒmen qù chāoshì mǎi niúnǎi hé jīdàn.",
+            "vi": "Chúng tôi đi siêu thị mua sữa và trứng gà.",
+            "note": "Hai động từ nối tiếp: 去超市 (đi siêu thị) → 买... (để mua...)."
+          }
+        ]
+      },
+      "scene_props": [
+        {
+          "zh": "出租车",
+          "py": "chūzūchē",
+          "vi": "xe taxi"
+        },
+        {
+          "zh": "超市",
+          "py": "chāoshì",
+          "vi": "siêu thị"
+        },
+        {
+          "zh": "牛奶",
+          "py": "niúnǎi",
+          "vi": "sữa bò"
+        },
+        {
+          "zh": "鸡蛋",
+          "py": "jīdàn",
+          "vi": "trứng gà"
+        }
+      ],
+      "lines": [
+        {
+          "sp": "玛丽",
+          "zh": "李文，早！那家大超市离这儿远吗？我们怎么去？",
+          "py": "Lǐ Wén, zǎo! Nà jiā dà chāoshì lí zhèr yuǎn ma? Wǒmen zěnme qù?",
+          "vi": "Chào buổi sáng Lý Văn! Siêu thị lớn đó cách đây có xa không? Chúng mình đi bằng gì?"
+        },
+        {
+          "sp": "李文",
+          "zh": "有一点儿远，我们坐出租车去吧，十分钟就到了。",
+          "py": "Yǒu yìdiǎnr yuǎn, wǒmen zuò chūzūchē qù ba, shí fēnzhōng jiù dào le.",
+          "vi": "Hơi xa một chút, chúng mình đi taxi tới đó nhé, 10 phút là tới thôi."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "好啊！今天做饺子，你想买一些什么东西？",
+          "py": "Hǎo a! Jīntiān zuò jiǎozi, nǐ xiǎng mǎi yìxiē shénme dōngxi?",
+          "vi": "Được đấy! Hôm nay làm sủi cảo, bạn muốn mua những gì?"
+        },
+        {
+          "sp": "李文",
+          "zh": "家里还有米饭，我想买牛肉、鸡蛋和一些青菜。",
+          "py": "Jiālǐ hái yǒu mǐfàn, wǒ xiǎng mǎi niúròu, jīdàn hé yìxiē qīngcài.",
+          "vi": "Ở nhà vẫn còn gạo, mình muốn mua thịt bò, trứng gà và một ít rau xanh."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "我想买两瓶牛奶和一些面包当明天的早饭。再给咪咪买一条小鱼吧！",
+          "py": "Wǒ xiǎng mǎi liǎng píng niúnǎi hé yìxiē miànbāo dāng míngtiān de zǎofàn. Zài gěi Mīmī mǎi yì tiáo xiǎo yú ba!",
+          "vi": "Mình muốn mua hai chai sữa bò và ít bánh mì làm bữa sáng ngày mai. Mua thêm cho mèo Mimi một con cá nhỏ nữa nhé!"
+        },
+        {
+          "sp": "李文",
+          "zh": "哈哈，咪咪一定非常高兴！你看，超市那边还有热包子，真香！",
+          "py": "Hāhā, Mīmī yídìng fēicháng gāoxìng! Nǐ kàn, chāoshì nàbiān hái yǒu rè bāozi, zhēn xiāng!",
+          "vi": "Haha, Mimi chắc chắn sẽ mừng lắm! Bạn nhìn kìa, bên kia siêu thị còn có bánh bao nóng, thơm thật!"
+        },
+        {
+          "sp": "玛丽",
+          "zh": "对了，李文，你的手机号是多少？我用手机记一下，方便给你打电话。",
+          "py": "Duìle, Lǐ Wén, nǐ de shǒujīhào shì duōshao? Wǒ yòng shǒujī jì yíxià, fāngbiàn gěi nǐ dǎ diànhuà.",
+          "vi": "À đúng rồi Lý Văn, số di động của bạn là bao nhiêu? Mình lưu vào điện thoại để tiện gọi cho bạn."
+        },
+        {
+          "sp": "李文",
+          "zh": "我的手机号是一三八五六零九。买完东西我们马上回家做饭！",
+          "py": "Wǒ de shǒujīhào shì yī-sān-bā-wǔ-liù-líng-jiǔ. Mǎi wán dōngxi wǒmen mǎshàng huí jiā zuò fàn!",
+          "vi": "Số của mình là 138-5609. Mua xong đồ chúng mình về nhà nấu cơm ngay nhé!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "李文和玛丽怎么去超市？(Lý Văn và Mary đi siêu thị bằng gì?)",
+          "opts": [
+            "走路去",
+            "坐出租车去",
+            "坐飞机去"
+          ],
+          "ans": 1
+        },
+        {
+          "q": "玛丽想给小猫咪咪买什么？(Mary muốn mua gì cho mèo Mimi?)",
+          "opts": [
+            "一条小鱼",
+            "面包",
+            "包子"
+          ],
+          "ans": 0
+        },
+        {
+          "q": "玛丽为什么要记李文的手机号？(Tại sao Mary lưu số điện thoại của Lý Văn?)",
+          "opts": [
+            "方便给他打电话",
+            "要买新手机",
+            "王老师问的"
+          ],
+          "ans": 0
+        }
+      ],
+      "vocab": [
+        {
+          "hanzi": "想",
+          "pinyin": "xiǎng",
+          "pos": "mod./v.",
+          "vi": "muốn; nhớ, nghĩ",
+          "source": "Giáo trình Bài 3"
+        },
+        {
+          "hanzi": "多",
+          "pinyin": "duō",
+          "pos": "adj./adv.",
+          "vi": "nhiều; bao nhiêu (hỏi mức độ)",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "多少",
+          "pinyin": "duōshao",
+          "pos": "pron.",
+          "vi": "bao nhiêu",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "零",
+          "pinyin": "líng",
+          "pos": "num.",
+          "vi": "không (0)",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "六",
+          "pinyin": "liù",
+          "pos": "num.",
+          "vi": "sáu (6)",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "今天",
+          "pinyin": "jīntiān",
+          "pos": "n.",
+          "vi": "hôm nay",
+          "source": "Giáo trình Bài 5"
+        },
+        {
+          "hanzi": "一些",
+          "pinyin": "yìxiē",
+          "pos": "num.-m.",
+          "vi": "một vài, một số",
+          "source": "Giáo trình Bài 5"
+        },
+        {
+          "hanzi": "包子",
+          "pinyin": "bāozi",
+          "pos": "n.",
+          "vi": "bánh bao",
+          "source": "Giáo trình Bài 6"
+        },
+        {
+          "hanzi": "超市",
+          "pinyin": "chāoshì",
+          "pos": "n.",
+          "vi": "siêu thị",
+          "source": "Giáo trình Bài 6"
+        },
+        {
+          "hanzi": "出租车",
+          "pinyin": "chūzūchē",
+          "pos": "n.",
+          "vi": "xe taxi",
+          "source": "Giáo trình Bài 6"
+        },
+        {
+          "hanzi": "电话",
+          "pinyin": "diànhuà",
+          "pos": "n.",
+          "vi": "điện thoại",
+          "source": "Giáo trình Bài 6"
+        },
+        {
+          "hanzi": "东西",
+          "pinyin": "dōngxi",
+          "pos": "n.",
+          "vi": "đồ đạc, đồ vật",
+          "source": "Giáo trình Bài 6"
+        },
+        {
+          "hanzi": "米饭",
+          "pinyin": "mǐfàn",
+          "pos": "n.",
+          "vi": "cơm trắng",
+          "source": "Giáo trình Bài 6"
+        },
+        {
+          "hanzi": "那边",
+          "pinyin": "nàbiān",
+          "pos": "pron.",
+          "vi": "bên kia",
+          "source": "Giáo trình Bài 6"
+        },
+        {
+          "hanzi": "牛奶",
+          "pinyin": "niúnǎi",
+          "pos": "n.",
+          "vi": "sữa bò",
+          "source": "Giáo trình Bài 6"
+        },
+        {
+          "hanzi": "手机",
+          "pinyin": "shǒujī",
+          "pos": "n.",
+          "vi": "điện thoại di động",
+          "source": "Giáo trình Bài 6"
+        },
+        {
+          "hanzi": "些",
+          "pinyin": "xiē",
+          "pos": "m.",
+          "vi": "một vài, một ít",
+          "source": "Giáo trình Bài 6"
+        },
+        {
+          "hanzi": "怎么",
+          "pinyin": "zěnme",
+          "pos": "pron.",
+          "vi": "như thế nào, sao",
+          "source": "Giáo trình Bài 6"
+        },
+        {
+          "hanzi": "坐",
+          "pinyin": "zuò",
+          "pos": "v.",
+          "vi": "ngồi; đi (bằng phương tiện)",
+          "source": "Giáo trình Bài 6"
+        },
+        {
+          "hanzi": "分",
+          "pinyin": "fēn",
+          "pos": "m.",
+          "vi": "phút",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "分钟",
+          "pinyin": "fēnzhōng",
+          "pos": "n.",
+          "vi": "phút (khoảng thời gian)",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "到",
+          "pinyin": "dào",
+          "pos": "v.",
+          "vi": "đến, tới",
+          "source": "Giáo trình Bài 8"
+        },
+        {
+          "hanzi": "下",
+          "pinyin": "xià",
+          "pos": "n./v.",
+          "vi": "dưới, bên dưới; xuống, rơi (mưa/tuyết)",
+          "source": "Giáo trình Bài 8"
+        },
+        {
+          "hanzi": "边",
+          "pinyin": "bian/biān",
+          "pos": "n.",
+          "vi": "bên, phía",
+          "source": "Giáo trình Bài 9"
+        },
+        {
+          "hanzi": "少",
+          "pinyin": "shǎo",
+          "pos": "adj.",
+          "vi": "ít",
+          "source": "Giáo trình Bài 10"
+        },
+        {
+          "hanzi": "这儿",
+          "pinyin": "zhèr",
+          "pos": "pron.",
+          "vi": "ở đây",
+          "source": "Giáo trình Bài 10"
+        },
+        {
+          "hanzi": "车",
+          "pinyin": "chē",
+          "pos": "n.",
+          "vi": "xe",
+          "source": "Giáo trình Bài 11"
+        },
+        {
+          "hanzi": "回",
+          "pinyin": "huí",
+          "pos": "v.",
+          "vi": "về, quay về",
+          "source": "Giáo trình Bài 12"
+        },
+        {
+          "hanzi": "热",
+          "pinyin": "rè",
+          "pos": "adj.",
+          "vi": "nóng",
+          "source": "Giáo trình Bài 12"
+        },
+        {
+          "hanzi": "一点儿",
+          "pinyin": "yìdiǎnr",
+          "pos": "num.-m.",
+          "vi": "một chút, một ít",
+          "source": "Giáo trình Bài 12"
+        },
+        {
+          "hanzi": "再",
+          "pinyin": "zài",
+          "pos": "adv.",
+          "vi": "lại, nữa",
+          "source": "Giáo trình Bài 12"
+        },
+        {
+          "hanzi": "打电话",
+          "pinyin": "dǎ diànhuà",
+          "pos": "v.",
+          "vi": "gọi điện thoại",
+          "source": "Giáo trình Bài 13"
+        },
+        {
+          "hanzi": "给",
+          "pinyin": "gěi",
+          "pos": "v./prep.",
+          "vi": "cho, đưa cho",
+          "source": "Giáo trình Bài 13"
+        },
+        {
+          "hanzi": "鸡蛋",
+          "pinyin": "jīdàn",
+          "pos": "n.",
+          "vi": "trứng gà",
+          "source": "Giáo trình Bài 13"
+        },
+        {
+          "hanzi": "面包",
+          "pinyin": "miànbāo",
+          "pos": "n.",
+          "vi": "bánh mì",
+          "source": "Giáo trình Bài 13"
+        },
+        {
+          "hanzi": "一下",
+          "pinyin": "yíxià",
+          "pos": "num.-m.",
+          "vi": "một chút, một lát",
+          "source": "Giáo trình Bài 13"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "act": "Chặng 2 · Nhịp Sống Bắc Kinh",
+      "location_zh": "西安饭店与电影院",
+      "location_vi": "Nhà hàng Tây An & Rạp chiếu phim",
+      "prototype_id": null,
+      "is_prototype": false,
+      "title_zh": "晚上六点半下班去看电影",
+      "title_py": "Wǎnshang liù diǎn bàn xiàbān qù kàn diànyǐng",
+      "title_vi": "6 giờ rưỡi tối tan làm đi xem phim",
+      "story_bridge": "Nhờ đã lưu số điện thoại ở siêu thị, chiều thứ Sáu Mary gọi cho Lý Văn (đang làm thêm ở hiệu sách trường) để rủ tối nay ăn tối rồi đi xem phim.",
+      "popup_scene": "Mặt tiền Rạp chiếu phim cổ điển và Nhà hàng Tây An dựng nổi dưới bầu trời hoàng hôn giấy, phía trên có tháp đồng hồ điểm 6:30.",
+      "interaction_design": "Xoay kim đồng hồ giấy qua các mốc 5:10 tan học → 6:30 tan làm → 7:30 xem phim để thấy vị trí trạng ngữ thời gian trong câu.",
+      "grammar_focus": [
+        "Cách nói giờ phút (点 / 分 / 半)",
+        "Trợ từ 吧 (1) rủ rê",
+        "Vị trí trạng ngữ chỉ thời gian",
+        "Trợ từ 呢 (2) hỏi đồ vật ở đâu"
+      ],
+      "pull_tab": {
+        "label": "Lẫy giấy Câu rủ rê với 吧",
+        "states": [
+          {
+            "mode": "Trần thuật",
+            "zh": "我们晚上七点半去看电影。",
+            "py": "Wǒmen wǎnshang qī diǎn bàn qù kàn diànyǐng.",
+            "vi": "7 giờ rưỡi tối chúng tôi đi xem phim.",
+            "note": "Thời gian (晚上七点半) luôn đứng trước động từ (去看电影)."
+          },
+          {
+            "mode": "Rủ rê (吧！)",
+            "zh": "我们晚上七点半去看电影 [吧]！",
+            "py": "Wǒmen wǎnshang qī diǎn bàn qù kàn diànyǐng ba!",
+            "vi": "7 giờ rưỡi tối chúng mình đi xem phim nhé!",
+            "note": "Bật mảnh giấy 吧！ ở cuối câu biến câu nói thành lời rủ rê thân mật."
+          }
+        ]
+      },
+      "scene_props": [
+        {
+          "zh": "电影院",
+          "py": "diànyǐngyuàn",
+          "vi": "rạp chiếu phim"
+        },
+        {
+          "zh": "饭店",
+          "py": "fàndiàn",
+          "vi": "nhà hàng"
+        },
+        {
+          "zh": "票",
+          "py": "piào",
+          "vi": "vé"
+        },
+        {
+          "zh": "手表",
+          "py": "shǒubiǎo",
+          "vi": "đồng hồ đeo tay"
+        }
+      ],
+      "lines": [
+        {
+          "sp": "玛丽",
+          "zh": "喂，李文，现在几点了？你还在学校书店工作吗？",
+          "py": "Wèi, Lǐ Wén, xiànzài jǐ diǎn le? Nǐ hái zài xuéxiào shūdiàn gōngzuò ma?",
+          "vi": "Alo Lý Văn, bây giờ mấy giờ rồi? Bạn vẫn đang làm thêm ở hiệu sách trường à?"
+        },
+        {
+          "sp": "李文",
+          "zh": "我看一下手表，现在下午五点十分。你已经下课了吗？",
+          "py": "Wǒ kàn yíxià shǒubiǎo, xiànzài xiàwǔ wǔ diǎn shí fēn. Nǐ yǐjīng xiàkè le ma?",
+          "vi": "Để mình xem đồng hồ, bây giờ là 5 giờ 10 phút chiều. Bạn tan học rồi à?"
+        },
+        {
+          "sp": "玛丽",
+          "zh": "我五点就下课了。你今天晚上几点下班？",
+          "py": "Wǒ wǔ diǎn jiù xiàkè le. Nǐ jīntiān wǎnshang jǐ diǎn xiàbān?",
+          "vi": "Mình tan học từ lúc 5 giờ rồi. Tối nay mấy giờ bạn tan làm?"
+        },
+        {
+          "sp": "李文",
+          "zh": "我晚上六点半下班。今天书店来了很多新书，有一点儿忙。有事吗？",
+          "py": "Wǒ wǎnshang liù diǎn bàn xiàbān. Jīntiān shūdiàn lái le hěn duō xīn shū, yǒu yìdiǎnr máng. Yǒu shì ma?",
+          "vi": "Mình tan làm lúc 6 giờ rưỡi tối. Hôm nay hiệu sách về nhiều sách mới nên hơi bận. Có chuyện gì thế?"
+        },
+        {
+          "sp": "玛丽",
+          "zh": "王老师说最近有一个中国电影非常好看！我们晚上七点半去电影院看电影吧！",
+          "py": "Wáng lǎoshī shuō zuìjìn yǒu yí gè Zhōngguó diànyǐng fēicháng hǎokàn! Wǒmen wǎnshang qī diǎn bàn qù diànyǐngyuàn kàn diànyǐng ba!",
+          "vi": "Thầy Vương bảo gần đây có một bộ phim Trung Quốc hay lắm! 7 giờ rưỡi tối nay chúng mình ra rạp xem phim nhé!"
+        },
+        {
+          "sp": "李文",
+          "zh": "好啊！你下班以后我们先去西安饭店吃晚饭，电影院就在饭店后边，走五分钟就到。",
+          "py": "Hǎo a! Wǒ xiàbān yǐhòu wǒmen xiān qù Xī'ān Fàndiàn chī wǎnfàn, diànyǐngyuàn jiù zài fàndiàn hòubian, zǒu wǔ fēnzhōng jiù dào.",
+          "vi": "Được chứ! Mình tan làm xong chúng ta ghé Nhà hàng Tây An ăn tối trước, rạp phim ở ngay sau nhà hàng, đi bộ 5 phút là tới."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "太方便了！我已经买好两张电影票了。咦，我的钱包呢？哦，在包里！",
+          "py": "Tài fāngbiàn le! Wǒ yǐjīng mǎi hǎo liǎng zhāng diànyǐngpiào le. Yí, wǒ de qiánbāo ne? Ó, zài bāo li!",
+          "vi": "Tiện quá! Mình mua sẵn 2 vé xem phim rồi. Ủa, ví tiền của mình đâu rồi nhỉ? À, ở trong túi!"
+        },
+        {
+          "sp": "李文",
+          "zh": "哈哈，别忘带票！晚上六点四十我们在西安饭店门口见！",
+          "py": "Hāhā, bié wàng dài piào! Wǎnshang liù diǎn sìshí wǒmen zài Xī'ān Fàndiàn ménkǒu jiàn!",
+          "vi": "Haha, đừng quên mang vé nhé! 6 giờ 40 tối gặp nhau trước cửa Nhà hàng Tây An!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "李文晚上几点下班？(Mấy giờ tối Lý Văn tan làm?)",
+          "opts": [
+            "五点十分",
+            "六点半",
+            "七点半"
+          ],
+          "ans": 1
+        },
+        {
+          "q": "谁说那个中国电影非常好看？(Ai giới thiệu bộ phim Trung Quốc đó rất hay?)",
+          "opts": [
+            "王老师",
+            "医生",
+            "司机"
+          ],
+          "ans": 0
+        },
+        {
+          "q": "电影院在哪儿？(Rạp chiếu phim nằm ở đâu?)",
+          "opts": [
+            "学校前边",
+            "西安饭店后边",
+            "医院旁边"
+          ],
+          "ans": 1
+        }
+      ],
+      "vocab": [
+        {
+          "hanzi": "忙",
+          "pinyin": "máng",
+          "pos": "adj.",
+          "vi": "bận",
+          "source": "Giáo trình Bài 3"
+        },
+        {
+          "hanzi": "喂",
+          "pinyin": "wèi",
+          "pos": "int.",
+          "vi": "a-lô (nghe điện thoại)",
+          "source": "Giáo trình Bài 3"
+        },
+        {
+          "hanzi": "呢",
+          "pinyin": "ne",
+          "pos": "part.",
+          "vi": "thì sao, nhé, đang... đấy (trợ từ)",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "七",
+          "pinyin": "qī",
+          "pos": "num.",
+          "vi": "bảy (7)",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "下班",
+          "pinyin": "xiàbān",
+          "pos": "v.",
+          "vi": "tan làm",
+          "source": "Giáo trình Bài 5"
+        },
+        {
+          "hanzi": "新",
+          "pinyin": "xīn",
+          "pos": "adj.",
+          "vi": "mới",
+          "source": "Giáo trình Bài 5"
+        },
+        {
+          "hanzi": "晚饭",
+          "pinyin": "wǎnfàn",
+          "pos": "n.",
+          "vi": "bữa tối",
+          "source": "Giáo trình Bài 6"
+        },
+        {
+          "hanzi": "西安饭店",
+          "pinyin": "Xī'ān Fàndiàn",
+          "pos": "n. (riêng)",
+          "vi": "Khách sạn/Nhà hàng Tây An",
+          "source": "Giáo trình Bài 6"
+        },
+        {
+          "hanzi": "半",
+          "pinyin": "bàn",
+          "pos": "num.",
+          "vi": "một nửa, rưỡi",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "电影",
+          "pinyin": "diànyǐng",
+          "pos": "n.",
+          "vi": "phim, điện ảnh",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "电影院",
+          "pinyin": "diànyǐngyuàn",
+          "pos": "n.",
+          "vi": "rạp chiếu phim",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "店",
+          "pinyin": "diàn",
+          "pos": "n.",
+          "vi": "cửa hàng, tiệm",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "后",
+          "pinyin": "hòu",
+          "pos": "n.",
+          "vi": "sau, phía sau",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "事",
+          "pinyin": "shì",
+          "pos": "n.",
+          "vi": "việc, sự việc",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "晚上",
+          "pinyin": "wǎnshang",
+          "pos": "n.",
+          "vi": "buổi tối",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "下课",
+          "pinyin": "xiàkè",
+          "pos": "v.",
+          "vi": "tan học",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "下午",
+          "pinyin": "xiàwǔ",
+          "pos": "n.",
+          "vi": "buổi chiều",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "书店",
+          "pinyin": "shūdiàn",
+          "pos": "n.",
+          "vi": "hiệu sách",
+          "source": "Giáo trình Bài 8"
+        },
+        {
+          "hanzi": "学校",
+          "pinyin": "xuéxiào",
+          "pos": "n.",
+          "vi": "trường học",
+          "source": "Giáo trình Bài 8"
+        },
+        {
+          "hanzi": "书",
+          "pinyin": "shū",
+          "pos": "n.",
+          "vi": "sách",
+          "source": "Giáo trình Bài 9"
+        },
+        {
+          "hanzi": "钱",
+          "pinyin": "qián",
+          "pos": "n.",
+          "vi": "tiền",
+          "source": "Giáo trình Bài 10"
+        },
+        {
+          "hanzi": "饭店",
+          "pinyin": "fàndiàn",
+          "pos": "n.",
+          "vi": "nhà hàng, khách sạn",
+          "source": "Giáo trình Bài 11"
+        },
+        {
+          "hanzi": "说",
+          "pinyin": "shuō",
+          "pos": "v.",
+          "vi": "nói",
+          "source": "Giáo trình Bài 11"
+        },
+        {
+          "hanzi": "学",
+          "pinyin": "xué",
+          "pos": "v.",
+          "vi": "học",
+          "source": "Giáo trình Bài 11"
+        },
+        {
+          "hanzi": "晚",
+          "pinyin": "wǎn",
+          "pos": "adj.",
+          "vi": "muộn, tối",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "西安",
+          "pinyin": "Xī'ān",
+          "pos": "n. (riêng)",
+          "vi": "Tây An",
+          "source": "Giáo trình Bài 15"
+        },
+        {
+          "hanzi": "班",
+          "pinyin": "bān",
+          "pos": "n.",
+          "vi": "lớp học",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "走",
+          "pinyin": "zǒu",
+          "pos": "v.",
+          "vi": "đi bộ, đi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "以后",
+          "pinyin": "yǐhòu",
+          "pos": "n.",
+          "vi": "sau này, sau khi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "方便",
+          "pinyin": "fāngbiàn",
+          "pos": "adj.",
+          "vi": "tiện lợi, thuận tiện",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "手",
+          "pinyin": "shǒu",
+          "pos": "n.",
+          "vi": "bàn tay",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "已经",
+          "pinyin": "yǐjīng",
+          "pos": "adv.",
+          "vi": "đã... rồi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "老",
+          "pinyin": "lǎo",
+          "pos": "adj.",
+          "vi": "già, cũ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "别",
+          "pinyin": "bié",
+          "pos": "adv.",
+          "vi": "đừng",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "带",
+          "pinyin": "dài",
+          "pos": "v.",
+          "vi": "mang theo, dẫn theo",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "近",
+          "pinyin": "jìn",
+          "pos": "adj.",
+          "vi": "gần",
+          "source": "HSK1 3.0+"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "act": "Chặng 2 · Nhịp Sống Bắc Kinh",
+      "location_zh": "李文的房间",
+      "location_vi": "Căn phòng nhỏ của Lý Văn",
+      "prototype_id": "cat_room",
+      "is_prototype": true,
+      "title_zh": "房间里调皮的小猫咪咪",
+      "title_py": "Fángjiān li tiáopí de xiǎo māo Mīmī",
+      "title_vi": "Chú mèo Mimi tinh nghịch trong phòng",
+      "story_bridge": "Hôm sau Mary ghé phòng Lý Văn mượn cuốn sách tiếng Trung để đọc thêm về bộ phim tối qua, nhưng chú mèo Mimi cứ chạy trốn khắp phòng bắt hai bạn đi tìm!",
+      "popup_scene": "Căn phòng cắt giấy dựng nổi gồm Cửa sổ nhìn ra vườn cây, Chiếc bàn gỗ có máy tính & sách, Chiếc ghế, Hộp giấy mở nắp và Chú mèo Mimi gắn lò xo.",
+      "interaction_design": "Kéo-thả chú mèo giấy Mimi đặt lên mặt bàn (桌子上), chui xuống gầm bàn (桌子下边), nhảy vào hộp (盒子里), lên ghế (椅子上) hoặc ra ngoài cửa sổ (窗户外面) — cả 2 mẫu câu 在 và 有 tự đổi tức thì!",
+      "grammar_focus": [
+        "Phương vị từ (上 / 下 / 里 / 外 / 旁边)",
+        "Giới từ 在 + Địa điểm + Động từ",
+        "Câu tồn hiện Địa điểm + 有...",
+        "Động từ năng nguyện 能"
+      ],
+      "pull_tab": {
+        "label": "Lẫy giấy Đổi góc nhìn: Vị trí (在) ↔ Tồn hiện (有)",
+        "states": [
+          {
+            "mode": "Mèo ở đâu (在)",
+            "zh": "小猫咪咪 [在] 桌子下边。",
+            "py": "Xiǎo māo Mīmī zài zhuōzi xiàbian.",
+            "vi": "Mèo nhỏ Mimi ở dưới gầm bàn.",
+            "note": "Khi đã biết đối tượng (Mimi): Chủ ngữ + 在 + Vị trí."
+          },
+          {
+            "mode": "Ở đó có gì (有)",
+            "zh": "桌子下边 [有] 一只小猫。",
+            "py": "Zhuōzi xiàbian yǒu yì zhī xiǎo māo.",
+            "vi": "Dưới gầm bàn có một chú mèo nhỏ.",
+            "note": "Mô tả không gian có vật gì: Vị trí đặt đầu câu + 有 + Số lượng + Danh từ."
+          }
+        ]
+      },
+      "scene_props": [
+        {
+          "zh": "桌子",
+          "py": "zhuōzi",
+          "vi": "cái bàn"
+        },
+        {
+          "zh": "椅子",
+          "py": "yǐzi",
+          "vi": "cái ghế"
+        },
+        {
+          "zh": "电脑",
+          "py": "diànnǎo",
+          "vi": "máy tính"
+        },
+        {
+          "zh": "猫",
+          "py": "māo",
+          "vi": "con mèo"
+        }
+      ],
+      "lines": [
+        {
+          "sp": "玛丽",
+          "zh": "李文，你的房间虽然不大，可是非常干净，也很漂亮！",
+          "py": "Lǐ Wén, nǐ de fángjiān suīrán bú dà, kěshì fēicháng gānjìng, yě hěn piàoliang!",
+          "vi": "Lý Văn ơi, phòng bạn tuy không lớn nhưng cực kỳ sạch sẽ và đẹp quá!"
+        },
+        {
+          "sp": "李文",
+          "zh": "谢谢！你看，房间里有一张大桌子，桌子上有一台新电脑和很多中文书。",
+          "py": "Xièxie! Nǐ kàn, fángjiān li yǒu yì zhāng dà zhuōzi, zhuōzi shang yǒu yì tái xīn diànnǎo hé hěn duō Zhōngwén shū.",
+          "vi": "Cảm ơn bạn! Nhìn này, trong phòng có một chiếc bàn lớn, trên bàn có máy tính mới và rất nhiều sách tiếng Trung."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "咦，小猫咪咪呢？我怎么没看见它？它在床上吗？",
+          "py": "Yí, xiǎo māo Mīmī ne? Wǒ zěnme méi kànjiàn tā? Tā zài chuáng shang ma?",
+          "vi": "Ủa, chú mèo Mimi đâu rồi? Sao mình chưa nhìn thấy nó? Nó ở trên giường à?"
+        },
+        {
+          "sp": "李文",
+          "zh": "不在床上。刚才它还在椅子上睡觉，现在去哪儿了？",
+          "py": "Bú zài chuáng shang. Gāngcái tā hái zài yǐzi shang shuìjiào, xiànzài qù nǎr le?",
+          "vi": "Không có trên giường. Vừa nãy nó còn ngủ trên ghế, giờ chạy đi đâu rồi nhỉ?"
+        },
+        {
+          "sp": "玛丽",
+          "zh": "哈哈，我能看见它的尾巴！它在桌子下边的盒子里呢！",
+          "py": "Hāhā, wǒ néng kànjiàn tā de wěiba! Tā zài zhuōzi xiàbian de hézi li ne!",
+          "vi": "Haha, mình nhìn thấy cái đuôi của nó rồi! Nó đang ở trong chiếc hộp dưới gầm bàn kìa!"
+        },
+        {
+          "sp": "李文",
+          "zh": "咪咪真调皮！每天晚上我在房间里学习、写汉字，它就在电脑旁边看我。",
+          "py": "Mīmī zhēn tiáopí! Měitiān wǎnshang wǒ zài fángjiān li xuéxí, xiě Hànzì, tā jiù zài diànnǎo pángbiān kàn wǒ.",
+          "vi": "Mimi nghịch thật đấy! Tối nào mình học bài, viết chữ Hán trong phòng, nó cũng ngồi ngay cạnh máy tính nhìn mình."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "窗户外面还有绿树和小鸟，住在这儿真安静！",
+          "py": "Chuānghu wàimian hái yǒu lǜ shù hé xiǎo niǎo, zhù zài zhèr zhēn ānjìng!",
+          "vi": "Ngoài cửa sổ còn có cây xanh và chim nhỏ, ở đây yên tĩnh thật!"
+        },
+        {
+          "sp": "李文",
+          "zh": "是啊，你要找的那本故事书就在书架中间，我拿给你。",
+          "py": "Shì a, nǐ yào zhǎo de nà běn gùshishū jiù zài shūjià zhōngjiān, wǒ ná gěi nǐ.",
+          "vi": "Đúng vậy, cuốn sách truyện bạn tìm ở ngay giữa giá sách, để mình lấy cho bạn."
+        }
+      ],
+      "questions": [
+        {
+          "q": "李文的桌子上有什么？(Trên bàn của Lý Văn có gì?)",
+          "opts": [
+            "一台新电脑和很多中文书",
+            "一只小狗",
+            "电视机和冰箱"
+          ],
+          "ans": 0
+        },
+        {
+          "q": "玛丽在哪儿看见了小猫咪咪？(Mary nhìn thấy mèo Mimi ở đâu?)",
+          "opts": [
+            "床上",
+            "桌子下边的盒子里",
+            "窗户外面"
+          ],
+          "ans": 1
+        },
+        {
+          "q": "李文每天晚上在房间里做什么？(Mỗi tối Lý Văn làm gì trong phòng?)",
+          "opts": [
+            "学习、写汉字",
+            "跳舞",
+            "打篮球"
+          ],
+          "ans": 0
+        }
+      ],
+      "vocab": [
+        {
+          "hanzi": "哪",
+          "pinyin": "nǎ",
+          "pos": "pron.",
+          "vi": "nào",
+          "source": "Giáo trình Bài 3"
+        },
+        {
+          "hanzi": "中文",
+          "pinyin": "Zhōngwén",
+          "pos": "n. (riêng)",
+          "vi": "Tiếng Trung",
+          "source": "Giáo trình Bài 3"
+        },
+        {
+          "hanzi": "电脑",
+          "pinyin": "diànnǎo",
+          "pos": "n.",
+          "vi": "máy tính",
+          "source": "Giáo trình Bài 5"
+        },
+        {
+          "hanzi": "哪儿",
+          "pinyin": "nǎr",
+          "pos": "pron.",
+          "vi": "ở đâu",
+          "source": "Giáo trình Bài 6"
+        },
+        {
+          "hanzi": "看见",
+          "pinyin": "kànjiàn",
+          "pos": "v.",
+          "vi": "nhìn thấy",
+          "source": "Giáo trình Bài 8"
+        },
+        {
+          "hanzi": "能",
+          "pinyin": "néng",
+          "pos": "mod.",
+          "vi": "có thể",
+          "source": "Giáo trình Bài 8"
+        },
+        {
+          "hanzi": "漂亮",
+          "pinyin": "piàoliang",
+          "pos": "adj.",
+          "vi": "xinh đẹp",
+          "source": "Giáo trình Bài 8"
+        },
+        {
+          "hanzi": "外",
+          "pinyin": "wài",
+          "pos": "n.",
+          "vi": "ngoài, bên ngoài",
+          "source": "Giáo trình Bài 8"
+        },
+        {
+          "hanzi": "桌子",
+          "pinyin": "zhuōzi",
+          "pos": "n.",
+          "vi": "cái bàn",
+          "source": "Giáo trình Bài 8"
+        },
+        {
+          "hanzi": "本",
+          "pinyin": "běn",
+          "pos": "m.",
+          "vi": "quyển, cuốn (lượng từ cho sách)",
+          "source": "Giáo trình Bài 9"
+        },
+        {
+          "hanzi": "学习",
+          "pinyin": "xuéxí",
+          "pos": "v.",
+          "vi": "học tập",
+          "source": "Giáo trình Bài 9"
+        },
+        {
+          "hanzi": "椅子",
+          "pinyin": "yǐzi",
+          "pos": "n.",
+          "vi": "cái ghế",
+          "source": "Giáo trình Bài 9"
+        },
+        {
+          "hanzi": "睡",
+          "pinyin": "shuì",
+          "pos": "v.",
+          "vi": "ngủ",
+          "source": "Giáo trình Bài 11"
+        },
+        {
+          "hanzi": "睡觉",
+          "pinyin": "shuìjiào",
+          "pos": "v.",
+          "vi": "đi ngủ",
+          "source": "Giáo trình Bài 11"
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yào",
+          "pos": "mod./v.",
+          "vi": "muốn, cần, phải, sắp",
+          "source": "Giáo trình Bài 11"
+        },
+        {
+          "hanzi": "找",
+          "pinyin": "zhǎo",
+          "pos": "v.",
+          "vi": "tìm, tìm kiếm",
+          "source": "Giáo trình Bài 11"
+        },
+        {
+          "hanzi": "写",
+          "pinyin": "xiě",
+          "pos": "v.",
+          "vi": "viết",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "字",
+          "pinyin": "zì",
+          "pos": "n.",
+          "vi": "chữ",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "汉字",
+          "pinyin": "Hànzì",
+          "pos": "n. (riêng)",
+          "vi": "Chữ Hán",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "住",
+          "pinyin": "zhù",
+          "pos": "v.",
+          "vi": "ở, sống, cư trú",
+          "source": "Giáo trình Bài 15"
+        },
+        {
+          "hanzi": "绿",
+          "pinyin": "lǜ",
+          "pos": "adj.",
+          "vi": "xanh lá",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "可是",
+          "pinyin": "kěshì",
+          "pos": "conj.",
+          "vi": "nhưng",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "床",
+          "pinyin": "chuáng",
+          "pos": "n.",
+          "vi": "cái giường",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "每",
+          "pinyin": "měi",
+          "pos": "pron.",
+          "vi": "mỗi, mọi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "中间",
+          "pinyin": "zhōngjiān",
+          "pos": "n.",
+          "vi": "ở giữa",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "鸟",
+          "pinyin": "niǎo",
+          "pos": "n.",
+          "vi": "con chim",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "安静",
+          "pinyin": "ānjìng",
+          "pos": "adj.",
+          "vi": "yên tĩnh",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "拿",
+          "pinyin": "ná",
+          "pos": "v.",
+          "vi": "cầm, lấy",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "干净",
+          "pinyin": "gānjìng",
+          "pos": "adj.",
+          "vi": "sạch sẽ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "树",
+          "pinyin": "shù",
+          "pos": "n.",
+          "vi": "cái cây",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "虽然",
+          "pinyin": "suīrán",
+          "pos": "conj.",
+          "vi": "mặc dù",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "故事",
+          "pinyin": "gùshi",
+          "pos": "n.",
+          "vi": "câu chuyện",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "刚才",
+          "pinyin": "gāngcái",
+          "pos": "n.",
+          "vi": "vừa nãy",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "窗户",
+          "pinyin": "chuānghu",
+          "pos": "n.",
+          "vi": "cửa sổ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "旁边",
+          "pinyin": "pángbiān",
+          "pos": "n.",
+          "vi": "bên cạnh",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "年轻人",
+          "pinyin": "niánqīngrén",
+          "pos": "n.",
+          "vi": "người trẻ tuổi",
+          "source": "HSK1 3.0+"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "act": "Chặng 2 · Nhịp Sống Bắc Kinh",
+      "location_zh": "学校与前边的公园",
+      "location_vi": "Lớp học & Công viên trước cổng trường",
+      "prototype_id": null,
+      "is_prototype": false,
+      "title_zh": "王老师的唱歌课和公园散步",
+      "title_py": "Wáng lǎoshī de chànggē kè hé gōngyuán sànbù",
+      "title_vi": "Tiết học hát của Thầy Vương và buổi chiều công viên",
+      "story_bridge": "Đầu tuần mới, Lý Văn và Mary háo hức lên trường vì Thầy Vương có một tiết học đặc biệt: học tiếng Trung qua bài hát, rồi chiều cả hai ra công viên trước cổng trường.",
+      "popup_scene": "Bên trái trang sách là bục giảng của Thầy Vương với khuông nhạc giấy bay lên; bên phải là cổng công viên có ghế gỗ, cây xanh và chú chó nhỏ.",
+      "interaction_design": "Sắp xếp các mảnh ghép thẻ giấy [Chủ ngữ] + [Thời gian] + [在 + Địa điểm] + [Động từ] vào rãnh giấy trên trang sách; nếu đặt Địa điểm trước Thời gian thẻ sẽ nảy ra nhắc sửa!",
+      "grammar_focus": [
+        "Câu tồn hiện (1)",
+        "Thứ tự Thời gian đứng trước Địa điểm",
+        "Tiền tố số thứ tự 第 (第一 / 第二)"
+      ],
+      "pull_tab": {
+        "label": "Lẫy giấy Trật tự Thời gian + Địa điểm",
+        "states": [
+          {
+            "mode": "Chuẩn tiếng Trung",
+            "zh": "我 [明天上午] [在学校] 学习。",
+            "py": "Wǒ míngtiān shàngwǔ zài xuéxiào xuéxí.",
+            "vi": "Sáng mai tôi học ở trường.",
+            "note": "Quy tắc vàng: Chủ ngữ + Thời gian (明天上午) + Địa điểm (在学校) + Động từ (学习)."
+          },
+          {
+            "mode": "Số thứ tự (第)",
+            "zh": "[第一节] 是汉语课，[第二节] 是唱歌课。",
+            "py": "Dì-yī jié shì Hànyǔ kè, dì-èr jié shì chànggē kè.",
+            "vi": "Tiết thứ nhất là tiếng Hán, tiết thứ hai là học hát.",
+            "note": "Thêm 第 trước số đếm để biến thành số thứ tự."
+          }
+        ]
+      },
+      "scene_props": [
+        {
+          "zh": "学校",
+          "py": "xuéxiào",
+          "vi": "trường học"
+        },
+        {
+          "zh": "歌",
+          "py": "gē",
+          "vi": "bài hát"
+        },
+        {
+          "zh": "公园",
+          "py": "gōngyuán",
+          "vi": "công viên"
+        },
+        {
+          "zh": "狗",
+          "py": "gǒu",
+          "vi": "con chó"
+        }
+      ],
+      "lines": [
+        {
+          "sp": "玛丽",
+          "zh": "李文，今天上午我们在教室有几节课？",
+          "py": "Lǐ Wén, jīntiān shàngwǔ wǒmen zài jiàoshì yǒu jǐ jié kè?",
+          "vi": "Lý Văn, sáng nay chúng mình có mấy tiết học ở lớp?"
+        },
+        {
+          "sp": "李文",
+          "zh": "今天上午有两节课。第一节课我们读课文、写汉字。",
+          "py": "Jīntiān shàngwǔ yǒu liǎng jié kè. Dì-yī jié kè wǒmen dú kèwén, xiě Hànzì.",
+          "vi": "Sáng nay có hai tiết. Tiết thứ nhất chúng mình đọc bài khóa và viết chữ Hán."
+        },
+        {
+          "sp": "王老师",
+          "zh": "同学们，第二节课我们不写字，老师教大家唱一首中文歌！",
+          "py": "Tóngxuémen, dì-èr jié kè wǒmen bù xiězì, lǎoshī jiāo dàjiā chàng yì shǒu Zhōngwén gē!",
+          "vi": "Các em ơi, tiết thứ hai chúng ta không viết chữ nữa, thầy dạy cả lớp hát một bài tiếng Trung nhé!"
+        },
+        {
+          "sp": "玛丽",
+          "zh": "哇，王老师唱得太好听了！学唱中文歌真有意思！",
+          "py": "Wa, Wáng lǎoshī chàng de tài hǎotīng le! Xué chàng Zhōngwén gē zhēn yǒu yìsi!",
+          "vi": "Oa, thầy Vương hát hay quá! Học hát tiếng Trung thú vị thật đấy!"
+        },
+        {
+          "sp": "李文",
+          "zh": "玛丽，今天下午你有时间吗？学校前边有一个大公园，我们去那儿练习唱歌吧。",
+          "py": "Mǎlì, jīntiān xiàwǔ nǐ yǒu shíjiān ma? Xuéxiào qiánbian yǒu yí gè dà gōngyuán, wǒmen qù nàr liànxí chànggē ba.",
+          "vi": "Mary, chiều nay bạn có thời gian không? Phía trước trường có một công viên lớn, chúng mình ra đó tập hát nhé."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "好啊！我中午在学校食堂吃完午饭，下午两点在公园门口等你。",
+          "py": "Hǎo a! Wǒ zhōngwǔ zài xuéxiào shítáng chī wán wǔfàn, xiàwǔ liǎng diǎn zài gōngyuán ménkǒu děng nǐ.",
+          "vi": "Được luôn! Trưa mình ăn trưa ở căng-tin trường xong, 2 giờ chiều đợi bạn ở cổng công viên."
+        },
+        {
+          "sp": "李文",
+          "zh": "没问题！那个公园里有很多花，草地上常常有小朋友和小狗在玩儿。",
+          "py": "Méi wèntí! Nàge gōngyuán li yǒu hěn duō huā, cǎodì shang chángcháng yǒu xiǎopéngyǒu hé xiǎogǒu zài wánr.",
+          "vi": "Không vấn đề gì! Trong công viên đó có nhiều hoa, trên bãi cỏ thường có các em nhỏ và cún con chơi đùa."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "我带上相机去拍几张好看的照片！下午两点见！",
+          "py": "Wǒ dài shang xiàngjī qù pāi jǐ zhāng hǎokàn de zhàopiàn! Xiàwǔ liǎng diǎn jiàn!",
+          "vi": "Mình sẽ mang theo máy ảnh chụp vài tấm thật đẹp! Hẹn gặp lúc 2 giờ chiều!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "第二节课王老师教大家做什么？(Tiết thứ hai Thầy Vương dạy cả lớp làm gì?)",
+          "opts": [
+            "做饺子",
+            "唱中文歌",
+            "画画儿"
+          ],
+          "ans": 1
+        },
+        {
+          "q": "大公园在学校的哪边？(Công viên lớn nằm ở phía nào của trường?)",
+          "opts": [
+            "学校前边",
+            "学校里边",
+            "医院对面"
+          ],
+          "ans": 0
+        },
+        {
+          "q": "玛丽下午两点在哪儿等李文？(2 giờ chiều Mary đợi Lý Văn ở đâu?)",
+          "opts": [
+            "在教室里",
+            "在公园门口",
+            "在机场"
+          ],
+          "ans": 1
+        }
+      ],
+      "vocab": [
+        {
+          "hanzi": "二",
+          "pinyin": "èr",
+          "pos": "num.",
+          "vi": "hai (2)",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "前",
+          "pinyin": "qián",
+          "pos": "n.",
+          "vi": "trước, phía trước",
+          "source": "Giáo trình Bài 8"
+        },
+        {
+          "hanzi": "午饭",
+          "pinyin": "wǔfàn",
+          "pos": "n.",
+          "vi": "bữa trưa",
+          "source": "Giáo trình Bài 8"
+        },
+        {
+          "hanzi": "唱",
+          "pinyin": "chàng",
+          "pos": "v.",
+          "vi": "hát",
+          "source": "Giáo trình Bài 9"
+        },
+        {
+          "hanzi": "第",
+          "pinyin": "dì",
+          "pos": "pref.",
+          "vi": "thứ (tiền tố số thứ tự)",
+          "source": "Giáo trình Bài 9"
+        },
+        {
+          "hanzi": "歌",
+          "pinyin": "gē",
+          "pos": "n.",
+          "vi": "bài hát",
+          "source": "Giáo trình Bài 9"
+        },
+        {
+          "hanzi": "狗",
+          "pinyin": "gǒu",
+          "pos": "n.",
+          "vi": "con chó",
+          "source": "Giáo trình Bài 9"
+        },
+        {
+          "hanzi": "好听",
+          "pinyin": "hǎotīng",
+          "pos": "adj.",
+          "vi": "hay (nghe), êm tai",
+          "source": "Giáo trình Bài 9"
+        },
+        {
+          "hanzi": "那个",
+          "pinyin": "nàge",
+          "pos": "pron.",
+          "vi": "cái kia, người kia",
+          "source": "Giáo trình Bài 9"
+        },
+        {
+          "hanzi": "朋友",
+          "pinyin": "péngyou",
+          "pos": "n.",
+          "vi": "bạn bè",
+          "source": "Giáo trình Bài 9"
+        },
+        {
+          "hanzi": "前边",
+          "pinyin": "qiánbian",
+          "pos": "n.",
+          "vi": "phía trước, đằng trước",
+          "source": "Giáo trình Bài 9"
+        },
+        {
+          "hanzi": "那儿",
+          "pinyin": "nàr",
+          "pos": "pron.",
+          "vi": "ở kia",
+          "source": "Giáo trình Bài 10"
+        },
+        {
+          "hanzi": "读",
+          "pinyin": "dú",
+          "pos": "v.",
+          "vi": "đọc, theo học",
+          "source": "Giáo trình Bài 11"
+        },
+        {
+          "hanzi": "小朋友",
+          "pinyin": "xiǎopéngyǒu",
+          "pos": "n.",
+          "vi": "em nhỏ, bạn nhỏ",
+          "source": "Giáo trình Bài 11"
+        },
+        {
+          "hanzi": "问题",
+          "pinyin": "wèntí",
+          "pos": "n.",
+          "vi": "câu hỏi, vấn đề",
+          "source": "Giáo trình Bài 13"
+        },
+        {
+          "hanzi": "听",
+          "pinyin": "tīng",
+          "pos": "v.",
+          "vi": "nghe",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "中午",
+          "pinyin": "zhōngwǔ",
+          "pos": "n.",
+          "vi": "buổi trưa",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "时间",
+          "pinyin": "shíjiān",
+          "pos": "n.",
+          "vi": "thời gian",
+          "source": "Giáo trình Bài 15"
+        },
+        {
+          "hanzi": "相机",
+          "pinyin": "xiàngjī",
+          "pos": "n.",
+          "vi": "máy ảnh",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "常常",
+          "pinyin": "chángcháng",
+          "pos": "adv.",
+          "vi": "thường xuyên",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "唱歌",
+          "pinyin": "chànggē",
+          "pos": "v.",
+          "vi": "hát, ca hát",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "完",
+          "pinyin": "wán",
+          "pos": "v.",
+          "vi": "xong, hết",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "公园",
+          "pinyin": "gōngyuán",
+          "pos": "n.",
+          "vi": "công viên",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "教",
+          "pinyin": "jiāo",
+          "pos": "v.",
+          "vi": "dạy",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "教室",
+          "pinyin": "jiàoshì",
+          "pos": "n.",
+          "vi": "phòng học, lớp học",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "练习",
+          "pinyin": "liànxí",
+          "pos": "v./n.",
+          "vi": "luyện tập, bài tập",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "题",
+          "pinyin": "tí",
+          "pos": "n.",
+          "vi": "đề bài, câu hỏi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "等",
+          "pinyin": "děng",
+          "pos": "v.",
+          "vi": "đợi, chờ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "门",
+          "pinyin": "mén",
+          "pos": "n.",
+          "vi": "cửa",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "有意思",
+          "pinyin": "yǒu yìsi",
+          "pos": "adj.",
+          "vi": "thú vị, hay",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "花",
+          "pinyin": "huā",
+          "pos": "n.",
+          "vi": "bông hoa",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "意思",
+          "pinyin": "yìsi",
+          "pos": "n.",
+          "vi": "ý nghĩa",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "照片",
+          "pinyin": "zhàopiàn",
+          "pos": "n.",
+          "vi": "bức ảnh",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "报纸",
+          "pinyin": "bàozhǐ",
+          "pos": "n.",
+          "vi": "báo giấy",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "英语",
+          "pinyin": "Yīngyǔ",
+          "pos": "n.",
+          "vi": "tiếng Anh",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "胖",
+          "pinyin": "pàng",
+          "pos": "adj.",
+          "vi": "béo, mập",
+          "source": "HSK1 3.0+"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "act": "Chặng 2 · Nhịp Sống Bắc Kinh",
+      "location_zh": "公园旁边的商店",
+      "location_vi": "Cửa hàng hoa quả & tạp hóa cạnh công viên",
+      "prototype_id": "apple_scale",
+      "is_prototype": true,
+      "title_zh": "这儿的苹果真便宜！",
+      "title_py": "Zhèr de píngguǒ zhēn piányi!",
+      "title_vi": "Táo ở đây rẻ thật đấy!",
+      "story_bridge": "Dạo công viên và tập hát xong, trên đường về Lý Văn và Mary ghé sạp trái cây & cửa hàng tạp hóa bên cạnh công viên để mua táo, cốc uống trà và xem áo ấm.",
+      "popup_scene": "Sạp hàng mái sọc đỏ-trắng dựng nổi với Giỏ táo đỏ, Chiếc cân đĩa lò xo bằng giấy có kim quay, Kệ cốc sứ (20块) và Chiếc áo khoác mùa đông treo cao (200块).",
+      "interaction_design": "Thả từng quả táo giấy rơi xuống Đĩa cân lò xo ('Newton Táo'): cân nhún xuống, kim quay số 斤, bảng giá nhân 5块钱, và khi có 2 quả táo mảnh giấy 二 tự lật thành 两! Bấm vào áo 200块 để bật câu 太贵了！",
+      "grammar_focus": [
+        "Cách nói số tiền (块 / 元)",
+        "Câu vị ngữ tính từ (很 / 真 / 有点儿 + Adj)",
+        "Đại từ nghi vấn 怎么样",
+        "Phân biệt 二 và 两 trước lượng từ"
+      ],
+      "pull_tab": {
+        "label": "Lẫy giấy Câu vị ngữ tính từ (Không dùng 是!)",
+        "states": [
+          {
+            "mode": "Khen rẻ (真)",
+            "zh": "这儿的苹果 [真便宜]！",
+            "py": "Zhèr de píngguǒ zhēn piányi!",
+            "vi": "Táo ở đây rẻ thật đấy!",
+            "note": "Trước tính từ dùng phó từ mức độ (很 / 真 / 非常), KHÔNG dùng 是!"
+          },
+          {
+            "mode": "Chê hơi đắt (有点儿)",
+            "zh": "那件衣服 [有点儿贵]。",
+            "py": "Nà jiàn yīfu yǒudiǎnr guì.",
+            "vi": "Chiếc áo kia hơi đắt một chút.",
+            "note": "有点儿 + Tính từ dùng khi thấy chưa ưng ý (hơi đắt, hơi lạnh, hơi khó)."
+          }
+        ]
+      },
+      "scene_props": [
+        {
+          "zh": "苹果",
+          "py": "píngguǒ",
+          "vi": "quả táo"
+        },
+        {
+          "zh": "杯子",
+          "py": "bēizi",
+          "vi": "cái cốc"
+        },
+        {
+          "zh": "衣服",
+          "py": "yīfu",
+          "vi": "quần áo"
+        },
+        {
+          "zh": "钱",
+          "py": "qián",
+          "vi": "tiền"
+        }
+      ],
+      "lines": [
+        {
+          "sp": "玛丽",
+          "zh": "李文，你看公园旁边这家商店！这些红苹果看起来真好吃。",
+          "py": "Lǐ Wén, nǐ kàn gōngyuán pángbiān zhè jiā shāngdiàn! Zhèxiē hóng píngguǒ kàn qǐlái zhēn hǎochī.",
+          "vi": "Lý Văn ơi, nhìn cửa hàng cạnh công viên này! Chỗ táo đỏ này trông ngon quá."
+        },
+        {
+          "sp": "李文",
+          "zh": "牌子上写着五块钱一斤。这儿的水果真便宜！你想买几斤？",
+          "py": "Páizi shang xiě zhe wǔ kuài qián yì jīn. Zhèr de shuǐguǒ zhēn piányi! Nǐ xiǎng mǎi jǐ jīn?",
+          "vi": "Trên bảng ghi 5 tệ một cân. Hoa quả ở đây rẻ thật đấy! Bạn muốn mua mấy cân?"
+        },
+        {
+          "sp": "玛丽",
+          "zh": "我要两斤苹果，再给你和王老师多买一斤，一共三斤苹果，十五块钱！",
+          "py": "Wǒ yào liǎng jīn píngguǒ, zài gěi nǐ hé Wáng lǎoshī duō mǎi yì jīn, yígòng sān jīn píngguǒ, shíwǔ kuài qián!",
+          "vi": "Mình lấy 2 cân táo, mua thêm 1 cân cho bạn và thầy Vương nữa, tổng cộng 3 cân táo là 15 tệ!"
+        },
+        {
+          "sp": "李文",
+          "zh": "玛丽，你的数学和汉语都越来越好了！你看那边那些衣服怎么样？",
+          "py": "Mǎlì, nǐ de shùxué hé Hànyǔ dōu yuèláiyuè hǎo le! Nǐ kàn nàbiān nàxiē yīfu zěnmeyàng?",
+          "vi": "Mary, cả toán lẫn tiếng Trung của bạn ngày càng giỏi rồi đấy! Bạn xem mấy chiếc áo bên kia thế nào?"
+        },
+        {
+          "sp": "玛丽",
+          "zh": "那件红色的冬衣很漂亮，也很合适，可是要两百元，有点儿贵。",
+          "py": "Nà jiàn hóngsè de dōngyī hěn piàoliang, yě hěn héshì, kěshì yào liǎngbǎi yuán, yǒudiǎnr guì.",
+          "vi": "Chiếc áo mùa đông màu đỏ kia rất đẹp và vừa vặn, nhưng tới 200 tệ, hơi đắt một chút."
+        },
+        {
+          "sp": "李文",
+          "zh": "那我们看看这边的杯子吧。二十块钱一个，买两个只要三十五块。",
+          "py": "Nà wǒmen kànkan zhèbiān de bēizi ba. Èrshí kuài qián yí gè, mǎi liǎng gè zhǐ yào sānshíwǔ kuài.",
+          "vi": "Vậy mình xem cốc bên này đi. 20 tệ một chiếc, mua 2 chiếc chỉ có 35 tệ thôi."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "这个白色的杯子不错，上面还有小猫的画儿！我们一人一个吧。",
+          "py": "Zhège báisè de bēizi búcuò, shàngmian hái yǒu xiǎo māo de huàr! Wǒmen yì rén yí gè ba.",
+          "vi": "Chiếc cốc màu trắng này đẹp đấy, bên trên còn vẽ hình mèo nhỏ! Chúng mình mỗi người một chiếc nhé."
+        },
+        {
+          "sp": "李文",
+          "zh": "好！三斤苹果十五块，两个杯子三十五块，一共五十块钱！",
+          "py": "Hǎo! Sān jīn píngguǒ shíwǔ kuài, liǎng gè bēizi sānshíwǔ kuài, yígòng wǔshí kuài qián!",
+          "vi": "Chốt luôn! 3 cân táo 15 tệ, 2 chiếc cốc 35 tệ, tổng cộng tròn 50 tệ!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "这儿的苹果多少钱一斤？(Táo ở đây bao nhiêu tiền một cân?)",
+          "opts": [
+            "三块钱",
+            "五块钱",
+            "二十块钱"
+          ],
+          "ans": 1
+        },
+        {
+          "q": "玛丽为什么没买那件红衣服？(Tại sao Mary không mua chiếc áo màu đỏ kia?)",
+          "opts": [
+            "不好看",
+            "有点儿贵",
+            "太小了"
+          ],
+          "ans": 1
+        },
+        {
+          "q": "苹果和杯子一共花了多少钱？(Táo và cốc hết tổng cộng bao nhiêu tiền?)",
+          "opts": [
+            "三十五块",
+            "五十块",
+            "两百块"
+          ],
+          "ans": 1
+        }
+      ],
+      "vocab": [
+        {
+          "hanzi": "百",
+          "pinyin": "bǎi",
+          "pos": "num.",
+          "vi": "trăm (100)",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "好吃",
+          "pinyin": "hǎochī",
+          "pos": "adj.",
+          "vi": "ngon",
+          "source": "Giáo trình Bài 6"
+        },
+        {
+          "hanzi": "只",
+          "pinyin": "zhī",
+          "pos": "m.",
+          "vi": "con (lượng từ cho động vật nhỏ)",
+          "source": "Giáo trình Bài 8"
+        },
+        {
+          "hanzi": "杯子",
+          "pinyin": "bēizi",
+          "pos": "n.",
+          "vi": "cái cốc, cái ly",
+          "source": "Giáo trình Bài 10"
+        },
+        {
+          "hanzi": "贵",
+          "pinyin": "guì",
+          "pos": "adj.",
+          "vi": "đắt",
+          "source": "Giáo trình Bài 10"
+        },
+        {
+          "hanzi": "件",
+          "pinyin": "jiàn",
+          "pos": "m.",
+          "vi": "chiếc, cái (lượng từ quần áo/việc)",
+          "source": "Giáo trình Bài 10"
+        },
+        {
+          "hanzi": "斤",
+          "pinyin": "jīn",
+          "pos": "m.",
+          "vi": "cân Trung Quốc (500g)",
+          "source": "Giáo trình Bài 10"
+        },
+        {
+          "hanzi": "块",
+          "pinyin": "kuài",
+          "pos": "m.",
+          "vi": "đồng, tệ (đơn vị tiền tệ)",
+          "source": "Giáo trình Bài 10"
+        },
+        {
+          "hanzi": "那些",
+          "pinyin": "nàxiē",
+          "pos": "pron.",
+          "vi": "những cái kia",
+          "source": "Giáo trình Bài 10"
+        },
+        {
+          "hanzi": "便宜",
+          "pinyin": "piányi",
+          "pos": "adj.",
+          "vi": "rẻ",
+          "source": "Giáo trình Bài 10"
+        },
+        {
+          "hanzi": "苹果",
+          "pinyin": "píngguǒ",
+          "pos": "n.",
+          "vi": "quả táo",
+          "source": "Giáo trình Bài 10"
+        },
+        {
+          "hanzi": "商店",
+          "pinyin": "shāngdiàn",
+          "pos": "n.",
+          "vi": "cửa hàng",
+          "source": "Giáo trình Bài 10"
+        },
+        {
+          "hanzi": "水果",
+          "pinyin": "shuǐguǒ",
+          "pos": "n.",
+          "vi": "hoa quả, trái cây",
+          "source": "Giáo trình Bài 10"
+        },
+        {
+          "hanzi": "衣服",
+          "pinyin": "yīfu",
+          "pos": "n.",
+          "vi": "quần áo",
+          "source": "Giáo trình Bài 10"
+        },
+        {
+          "hanzi": "元",
+          "pinyin": "yuán",
+          "pos": "m.",
+          "vi": "nhân dân tệ (đơn vị tiền tệ)",
+          "source": "Giáo trình Bài 10"
+        },
+        {
+          "hanzi": "怎么样",
+          "pinyin": "zěnmeyàng",
+          "pos": "pron.",
+          "vi": "thế nào, ra sao",
+          "source": "Giáo trình Bài 10"
+        },
+        {
+          "hanzi": "这边",
+          "pinyin": "zhèbiān",
+          "pos": "pron.",
+          "vi": "bên này",
+          "source": "Giáo trình Bài 10"
+        },
+        {
+          "hanzi": "这些",
+          "pinyin": "zhèxiē",
+          "pos": "pron.",
+          "vi": "những cái này",
+          "source": "Giáo trình Bài 10"
+        },
+        {
+          "hanzi": "水",
+          "pinyin": "shuǐ",
+          "pos": "n.",
+          "vi": "nước",
+          "source": "Giáo trình Bài 12"
+        },
+        {
+          "hanzi": "有点儿",
+          "pinyin": "yǒudiǎnr",
+          "pos": "adv.",
+          "vi": "hơi, có chút",
+          "source": "Giáo trình Bài 12"
+        },
+        {
+          "hanzi": "杯",
+          "pinyin": "bēi",
+          "pos": "m.",
+          "vi": "cốc, ly, tách (lượng từ)",
+          "source": "Giáo trình Bài 13"
+        },
+        {
+          "hanzi": "这个",
+          "pinyin": "zhège",
+          "pos": "pron.",
+          "vi": "cái này, người này",
+          "source": "Giáo trình Bài 13"
+        },
+        {
+          "hanzi": "都",
+          "pinyin": "dōu",
+          "pos": "adv.",
+          "vi": "đều",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "汉语",
+          "pinyin": "Hànyǔ",
+          "pos": "n. (riêng)",
+          "vi": "Tiếng Hán, tiếng Trung",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "一共",
+          "pinyin": "yígòng",
+          "pos": "adv.",
+          "vi": "tổng cộng",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "错",
+          "pinyin": "cuò",
+          "pos": "adj.",
+          "vi": "sai",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "不错",
+          "pinyin": "búcuò",
+          "pos": "adj.",
+          "vi": "khá tốt, không tồi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "红",
+          "pinyin": "hóng",
+          "pos": "adj.",
+          "vi": "đỏ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "白",
+          "pinyin": "bái",
+          "pos": "adj.",
+          "vi": "trắng",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "着",
+          "pinyin": "zhe",
+          "pos": "part.",
+          "vi": "đang (trạng thái tiếp diễn)",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "合适",
+          "pinyin": "héshì",
+          "pos": "adj.",
+          "vi": "phù hợp, vừa vặn",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "耳朵",
+          "pinyin": "ěrduo",
+          "pos": "n.",
+          "vi": "tai",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "音乐",
+          "pinyin": "yīnyuè",
+          "pos": "n.",
+          "vi": "âm nhạc",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "眼镜",
+          "pinyin": "yǎnjìng",
+          "pos": "n.",
+          "vi": "kính mắt",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "老人",
+          "pinyin": "lǎorén",
+          "pos": "n.",
+          "vi": "người già",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "自行车",
+          "pinyin": "zìxíngchē",
+          "pos": "n.",
+          "vi": "xe đạp",
+          "source": "HSK1 3.0+"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "act": "Chặng 3 · Mùa Đông Tuyết Đầu Mùa",
+      "location_zh": "雪天的窗户与医院",
+      "location_vi": "Khung cửa sổ ngày tuyết rơi",
+      "prototype_id": "clock_weather",
+      "is_prototype": true,
+      "title_zh": "昨天下雪了，多穿一件衣服",
+      "title_py": "Zuótiān xià xuě le, duō chuān yí jiàn yīfu",
+      "title_vi": "Hôm qua tuyết rơi rồi, mặc thêm áo ấm nhé",
+      "story_bridge": "Lẽ ra Mary nên mua chiếc áo ấm hôm trước! Đêm qua Bắc Kinh bất ngờ đổ tuyết đầu mùa lạnh buốt khiến Mary bị cảm nhẹ, Lý Văn và Thầy Vương liền hỏi thăm.",
+      "popup_scene": "Khung cửa sổ Bắc Kinh phủ tuyết giấy trắng xóa, bên trái là Đồng hồ giấy xoay kim, bên phải là Cột nhiệt kế trượt (-5°C đến 30°C) và chiếc áo khoác ấm treo trên móc.",
+      "interaction_design": "Xoay kim Đồng hồ giấy để đổi hoạt động trong ngày (正在上课 / 下班了) + Kéo Nhiệt kế giấy xuống dưới 0°C để gọi tuyết giấy rơi (下雪了！太冷了！) rồi kéo chiếc áo ấm mặc cho nhân vật + Lẫy gạt 了 vs 没!",
+      "grammar_focus": [
+        "Câu hỏi chính phản (冷不冷 / 下雨不下雨)",
+        "Đang diễn ra (在 / 正在...呢)",
+        "Câu hiện tượng thời tiết & Trợ từ 了 (1)",
+        "Cấu trúc cảm thán 太……了"
+      ],
+      "pull_tab": {
+        "label": "Lẫy giấy Đã xảy ra (了) ↔ Chưa xảy ra (没 — gập ẩn 了!)",
+        "states": [
+          {
+            "mode": "Đã xảy ra (了)",
+            "zh": "昨天北京下雪 [了]，玛丽去医院看病 [了]。",
+            "py": "Zuótiān Běijīng xià xuě le, Mǎlì qù yīyuàn kànbìng le.",
+            "vi": "Hôm qua Bắc Kinh có tuyết rơi, Mary đã đi bệnh viện khám rồi.",
+            "note": "Mảnh giấy [了] bật thẳng dậy biểu thị sự việc đã xảy ra / thay đổi."
+          },
+          {
+            "mode": "Phủ định quá khứ (没)",
+            "zh": "今天 [没] 下雨，玛丽 [没] 去学校上课。",
+            "py": "Jīntiān méi xià yǔ, Mǎlì méi qù xuéxiào shàngkè.",
+            "vi": "Hôm nay trời không mưa, Mary đã không tới trường học.",
+            "note": "Khi kéo mảnh giấy [没] ra, mảnh giấy [了] tự động GẬP CỤP XUỐNG biến mất!"
+          }
+        ]
+      },
+      "scene_props": [
+        {
+          "zh": "雪",
+          "py": "xuě",
+          "vi": "tuyết"
+        },
+        {
+          "zh": "天气",
+          "py": "tiānqì",
+          "vi": "thời tiết"
+        },
+        {
+          "zh": "药",
+          "py": "yào",
+          "vi": "thuốc"
+        },
+        {
+          "zh": "热水",
+          "py": "rè shuǐ",
+          "vi": "nước nóng"
+        }
+      ],
+      "lines": [
+        {
+          "sp": "王老师",
+          "zh": "李文，现在上午八点半，我们正在上课呢，玛丽怎么没来教室？",
+          "py": "Lǐ Wén, xiànzài shàngwǔ bā diǎn bàn, wǒmen zhèngzài shàngkè ne, Mǎlì zěnme méi lái jiàoshì?",
+          "vi": "Lý Văn ơi, bây giờ 8 giờ rưỡi sáng lớp đang học rồi, sao Mary vẫn chưa tới lớp?"
+        },
+        {
+          "sp": "李文",
+          "zh": "王老师，昨天北京下雪了，天气太冷了！玛丽生病了，今天在家休息。",
+          "py": "Wáng lǎoshī, zuótiān Běijīng xià xuě le, tiānqì tài lěng le! Mǎlì shēngbìng le, jīntiān zài jiā xiūxi.",
+          "vi": "Thưa thầy Vương, hôm qua Bắc Kinh có tuyết rơi, thời tiết lạnh quá! Mary bị ốm rồi nên hôm nay nghỉ ở nhà ạ."
+        },
+        {
+          "sp": "王老师",
+          "zh": "她去没去医院看病？身体怎么样了？",
+          "py": "Tā qù méi qù yīyuàn kànbìng? Shēntǐ zěnmeyàng le?",
+          "vi": "Em ấy đã đi bệnh viện khám chưa? Sức khỏe thế nào rồi?"
+        },
+        {
+          "sp": "李文",
+          "zh": "昨天下午我陪她去医院找我爸爸的朋友胡医生看病了。我现在下课给她打个电话。",
+          "py": "Zuótiān xiàwǔ wǒ péi tā qù yīyuàn zhǎo wǒ bàba de péngyou Hú yīshēng kànbìng le. Wǒ xiànzài xiàkè gěi tā dǎ gè diànhuà.",
+          "vi": "Chiều qua em đưa bạn ấy tới bệnh viện khám bác sĩ Hồ, bạn của bố em rồi ạ. Hết tiết em gọi điện cho bạn ấy ngay."
+        },
+        {
+          "sp": "李文",
+          "zh": "喂，玛丽，你起床了没有？今天头还疼不疼？",
+          "py": "Wèi, Mǎlì, nǐ qǐchuáng le méiyǒu? Jīntiān tóu hái téng bu téng?",
+          "vi": "Alo Mary, bạn dậy chưa? Hôm nay đầu còn đau không?"
+        },
+        {
+          "sp": "玛丽",
+          "zh": "我已经起床了，正在用我们的新杯子喝热水呢！吃了药，好多了。",
+          "py": "Wǒ yǐjīng qǐchuáng le, zhèngzài yòng wǒmen de xīn bēizi hē rè shuǐ ne! Chī le yào, hǎo duō le.",
+          "vi": "Mình dậy rồi, đang dùng chiếc cốc mới của tụi mình uống nước nóng đây! Uống thuốc xong đỡ nhiều rồi."
+        },
+        {
+          "sp": "李文",
+          "zh": "胡医生说要多喝水、好好睡觉。今天外边不下雨也不下雪，可是还是很冷。",
+          "py": "Hú yīshēng shuō yào duō hē shuǐ, hǎohāo shuìjiào. Jīntiān wàibian bú xià yǔ yě bú xià xuě, kěshì hái shì hěn lěng.",
+          "vi": "Bác sĩ Hồ dặn phải uống nhiều nước, ngủ nghỉ thật tốt. Hôm nay ngoài trời không mưa cũng không tuyết, nhưng vẫn lạnh lắm."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "我知道了，明天去上学我要多穿一件厚衣服！替我谢谢王老师！",
+          "py": "Wǒ zhīdào le, míngtiān qù shàngxué wǒ yào duō chuān yí jiàn hòu yīfu! Tì wǒ xièxie Wáng lǎoshī!",
+          "vi": "Mình biết rồi, mai đi học mình nhất định mặc thêm một chiếc áo dày! Cảm ơn thầy Vương giúp mình nhé!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "玛丽今天为什么没来上课？(Tại sao hôm nay Mary không đến lớp?)",
+          "opts": [
+            "去机场了",
+            "昨天下雪太冷，她生病了",
+            "忘记上课时间了"
+          ],
+          "ans": 1
+        },
+        {
+          "q": "李文打电话的时候，玛丽正在做什么？(Lúc Lý Văn gọi điện, Mary đang làm gì?)",
+          "opts": [
+            "正在睡觉",
+            "正在用新杯子喝热水",
+            "正在跑步"
+          ],
+          "ans": 1
+        },
+        {
+          "q": "玛丽明天去上学要怎么做？(Ngày mai đi học Mary sẽ làm gì?)",
+          "opts": [
+            "多穿一件厚衣服",
+            "穿裙子",
+            "不吃早饭"
+          ],
+          "ans": 0
+        }
+      ],
+      "vocab": [
+        {
+          "hanzi": "她",
+          "pinyin": "tā",
+          "pos": "pron.",
+          "vi": "cô ấy, bà ấy",
+          "source": "Giáo trình Bài 3"
+        },
+        {
+          "hanzi": "上课",
+          "pinyin": "shàngkè",
+          "pos": "v.",
+          "vi": "lên lớp, vào học",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "医生",
+          "pinyin": "yīshēng",
+          "pos": "n.",
+          "vi": "bác sĩ",
+          "source": "Giáo trình Bài 8"
+        },
+        {
+          "hanzi": "胡医生",
+          "pinyin": "Hú yīshēng",
+          "pos": "n. (riêng)",
+          "vi": "Bác sĩ Hồ",
+          "source": "Giáo trình Bài 8"
+        },
+        {
+          "hanzi": "外边",
+          "pinyin": "wàibian",
+          "pos": "n.",
+          "vi": "bên ngoài",
+          "source": "Giáo trình Bài 9"
+        },
+        {
+          "hanzi": "穿",
+          "pinyin": "chuān",
+          "pos": "v.",
+          "vi": "mặc (quần áo), đi (giày)",
+          "source": "Giáo trình Bài 10"
+        },
+        {
+          "hanzi": "起床",
+          "pinyin": "qǐchuáng",
+          "pos": "v.",
+          "vi": "thức dậy, rời giường",
+          "source": "Giáo trình Bài 11"
+        },
+        {
+          "hanzi": "医",
+          "pinyin": "yī",
+          "pos": "n.",
+          "vi": "y học, thầy thuốc",
+          "source": "Giáo trình Bài 11"
+        },
+        {
+          "hanzi": "正在",
+          "pinyin": "zhèngzài",
+          "pos": "adv.",
+          "vi": "đang",
+          "source": "Giáo trình Bài 11"
+        },
+        {
+          "hanzi": "知道",
+          "pinyin": "zhīdào",
+          "pos": "v.",
+          "vi": "biết",
+          "source": "Giáo trình Bài 11"
+        },
+        {
+          "hanzi": "昨天",
+          "pinyin": "zuótiān",
+          "pos": "n.",
+          "vi": "hôm qua",
+          "source": "Giáo trình Bài 11"
+        },
+        {
+          "hanzi": "病",
+          "pinyin": "bìng",
+          "pos": "n./v.",
+          "vi": "bệnh, bị ốm",
+          "source": "Giáo trình Bài 12"
+        },
+        {
+          "hanzi": "喝",
+          "pinyin": "hē",
+          "pos": "v.",
+          "vi": "uống",
+          "source": "Giáo trình Bài 12"
+        },
+        {
+          "hanzi": "看病",
+          "pinyin": "kànbìng",
+          "pos": "v.",
+          "vi": "khám bệnh",
+          "source": "Giáo trình Bài 12"
+        },
+        {
+          "hanzi": "冷",
+          "pinyin": "lěng",
+          "pos": "adj.",
+          "vi": "lạnh",
+          "source": "Giáo trình Bài 12"
+        },
+        {
+          "hanzi": "生病",
+          "pinyin": "shēngbìng",
+          "pos": "v.",
+          "vi": "bị ốm, đổ bệnh",
+          "source": "Giáo trình Bài 12"
+        },
+        {
+          "hanzi": "天气",
+          "pinyin": "tiānqì",
+          "pos": "n.",
+          "vi": "thời tiết",
+          "source": "Giáo trình Bài 12"
+        },
+        {
+          "hanzi": "下雨",
+          "pinyin": "xià yǔ",
+          "pos": "v.",
+          "vi": "trời mưa",
+          "source": "Giáo trình Bài 12"
+        },
+        {
+          "hanzi": "雪",
+          "pinyin": "xuě",
+          "pos": "n.",
+          "vi": "tuyết",
+          "source": "Giáo trình Bài 12"
+        },
+        {
+          "hanzi": "药",
+          "pinyin": "yào",
+          "pos": "n.",
+          "vi": "thuốc",
+          "source": "Giáo trình Bài 12"
+        },
+        {
+          "hanzi": "雨",
+          "pinyin": "yǔ",
+          "pos": "n.",
+          "vi": "mưa",
+          "source": "Giáo trình Bài 12"
+        },
+        {
+          "hanzi": "上学",
+          "pinyin": "shàngxué",
+          "pos": "v.",
+          "vi": "đi học",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "北京",
+          "pinyin": "Běijīng",
+          "pos": "n. (riêng)",
+          "vi": "Bắc Kinh",
+          "source": "Giáo trình Bài 15"
+        },
+        {
+          "hanzi": "头",
+          "pinyin": "tóu",
+          "pos": "n.",
+          "vi": "đầu",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "身体",
+          "pinyin": "shēntǐ",
+          "pos": "n.",
+          "vi": "sức khỏe, cơ thể",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "疼",
+          "pinyin": "téng",
+          "pos": "adj.",
+          "vi": "đau",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "用",
+          "pinyin": "yòng",
+          "pos": "v.",
+          "vi": "dùng, sử dụng",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "爱人",
+          "pinyin": "àiren",
+          "pos": "n.",
+          "vi": "vợ/chồng, người yêu",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "世界",
+          "pinyin": "shìjiè",
+          "pos": "n.",
+          "vi": "thế giới",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "眼睛",
+          "pinyin": "yǎnjing",
+          "pos": "n.",
+          "vi": "mắt",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "介绍",
+          "pinyin": "jièshào",
+          "pos": "v./n.",
+          "vi": "giới thiệu",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "为什么",
+          "pinyin": "wèishénme",
+          "pos": "pron.",
+          "vi": "tại sao",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "结束",
+          "pinyin": "jiéshù",
+          "pos": "v.",
+          "vi": "kết thúc",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "必须",
+          "pinyin": "bìxū",
+          "pos": "adv.",
+          "vi": "nhất định phải",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "矮",
+          "pinyin": "ǎi",
+          "pos": "adj.",
+          "vi": "thấp, lùn",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "瓶",
+          "pinyin": "píng",
+          "pos": "m.",
+          "vi": "chai, bình (lượng từ)",
+          "source": "HSK1 3.0+"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "act": "Chặng 3 · Mùa Đông Tuyết Đầu Mùa",
+      "location_zh": "茶馆与大兴机场",
+      "location_vi": "Quán trà & Sân bay Đại Hưng",
+      "prototype_id": null,
+      "is_prototype": false,
+      "title_zh": "请给我一杯热茶，大兴机场见！",
+      "title_py": "Qǐng gěi wǒ yì bēi rè chá, Dàxīng Jīchǎng jiàn!",
+      "title_vi": "Cho tôi một tách trà nóng, hẹn ở sân bay Đại Hưng!",
+      "story_bridge": "Vài ngày sau Mary khỏi ốm hẳn. Cuối tuần hai bạn cùng Thầy Vương uống trà sáng, rồi Lý Văn đi cùng Mary ra Sân bay Đại Hưng đón người nhà từ Pháp sang thăm.",
+      "popup_scene": "Bàn trà truyền thống có ấm trà giấy bốc khói ở trang trái, nối liền với đường băng và nhà ga hình sao biển của Sân bay Đại Hưng có máy bay giấy trượt hạ cánh ở trang phải.",
+      "interaction_design": "Kéo tách trà giấy từ khay đưa cho người nhận để lắp câu 2 tân ngữ (请 + 给 + [Người] + [Vật]) + bấm đồng hồ đếm thời lượng 1 tiếng (一个小时) ra sân bay.",
+      "grammar_focus": [
+        "Động từ năng nguyện 可以",
+        "Cấu trúc Động từ + 一下",
+        "Câu hai tân ngữ với 给",
+        "Trợ từ 了 (2) & Phó từ 都"
+      ],
+      "pull_tab": {
+        "label": "Lẫy giấy Câu hai tân ngữ & Lịch sự với 一下",
+        "states": [
+          {
+            "mode": "Hai tân ngữ (给)",
+            "zh": "请给 [王老师] [一杯热茶]。",
+            "py": "Qǐng gěi Wáng lǎoshī yì bēi rè chá.",
+            "vi": "Làm ơn đưa cho thầy Vương một tách trà nóng.",
+            "note": "Sau 给 là Tân ngữ 1 (Người nhận) rồi mới đến Tân ngữ 2 (Vật)."
+          },
+          {
+            "mode": "Nhẹ nhàng (V+一下)",
+            "zh": "我可以看 [一下] 菜单吗？",
+            "py": "Wǒ kěyǐ kàn yíxià càidān ma?",
+            "vi": "Tôi có thể xem qua thực đơn một chút được không?",
+            "note": "Thêm 一下 sau động từ giúp lời xin phép tự nhiên, lịch sự hơn hẳn."
+          }
+        ]
+      },
+      "scene_props": [
+        {
+          "zh": "茶",
+          "py": "chá",
+          "vi": "trà"
+        },
+        {
+          "zh": "菜单",
+          "py": "càidān",
+          "vi": "thực đơn"
+        },
+        {
+          "zh": "飞机",
+          "py": "fēijī",
+          "vi": "máy bay"
+        },
+        {
+          "zh": "大兴机场",
+          "py": "Dàxīng Jīchǎng",
+          "vi": "Sân bay Đại Hưng"
+        }
+      ],
+      "lines": [
+        {
+          "sp": "李文",
+          "zh": "王老师、玛丽，这家茶馆很暖和。请问我们可以看一下菜单吗？",
+          "py": "Wáng lǎoshī, Mǎlì, zhè jiā cháguǎn hěn nuǎnhuo. Qǐngwèn wǒmen kěyǐ kàn yíxià càidān ma?",
+          "vi": "Thầy Vương, Mary ơi, quán trà này ấm áp thật. Xin hỏi chúng tôi xem qua thực đơn một chút được không ạ?"
+        },
+        {
+          "sp": "王老师",
+          "zh": "玛丽刚生完病，请给她一杯热茶，再给我们来一点儿面包和早饭吧。",
+          "py": "Mǎlì gāng shēng wán bìng, qǐng gěi tā yì bēi rè chá, zài gěi wǒmen lái yìdiǎnr miànbāo hé zǎofàn ba.",
+          "vi": "Mary mới khỏi ốm, làm ơn cho em ấy một tách trà nóng, và mang thêm cho chúng tôi ít bánh mì ăn sáng nhé."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "谢谢王老师！喝了热茶，身体舒服多了。今天下午我妈妈坐飞机来北京看我！",
+          "py": "Xièxie Wáng lǎoshī! Hē le rè chá, shēntǐ shūfu duō le. Jīntiān xiàwǔ wǒ māma zuò fēijī lái Běijīng kàn wǒ!",
+          "vi": "Em cảm ơn thầy Vương! Uống trà nóng xong người dễ chịu hẳn. Chiều nay mẹ em đi máy bay sang Bắc Kinh thăm em đấy ạ!"
+        },
+        {
+          "sp": "李文",
+          "zh": "真替你高兴！阿姨的飞机下午几点到大兴机场？",
+          "py": "Zhēn tì nǐ gāoxìng! Āyí de fēijī xiàwǔ jǐ diǎn dào Dàxīng Jīchǎng?",
+          "vi": "Mừng cho bạn quá! Máy bay của cô mấy giờ chiều hạ cánh ở Sân bay Đại Hưng?"
+        },
+        {
+          "sp": "玛丽",
+          "zh": "下午三点到。从这儿去大兴机场需要一个小时，我们吃了一半早饭，一点半出发吧。",
+          "py": "Xiàwǔ sān diǎn dào. Cóng zhèr qù Dàxīng Jīchǎng xūyào yí gè xiǎoshí, wǒmen chī le yíbàn zǎofàn, yì diǎn bàn chūfā ba.",
+          "vi": "3 giờ chiều tới nơi. Từ đây ra Sân bay Đại Hưng mất 1 tiếng đồng hồ,1 giờ rưỡi chúng mình xuất phát nhé."
+        },
+        {
+          "sp": "王老师",
+          "zh": "我下午还有课，就不去接她了。你们两个路上慢一点儿！",
+          "py": "Wǒ xiàwǔ hái yǒu kè, jiù bú qù jiē tā le. Nǐmen liǎng gè lùshang màn yìdiǎnr!",
+          "vi": "Chiều thầy còn có tiết nên không ra đón cùng được. Hai em đi đường thong thả cẩn thận nhé!"
+        },
+        {
+          "sp": "李文",
+          "zh": "好的王老师！去年我哥哥开车去过大兴机场，那儿非常漂亮。玛丽，我们都准备好了吗？",
+          "py": "Hǎo de Wáng lǎoshī! Qùnián wǒ gēge kāichē qù guo Dàxīng Jīchǎng, nàr fēicháng piàoliang. Mǎlì, wǒmen dōu zhǔnbèi hǎo le ma?",
+          "vi": "Vâng ạ thầy Vương! Năm ngoái anh trai mình từng lái xe ra Sân bay Đại Hưng, ở đó đẹp lắm. Mary, tụi mình chuẩn bị xong cả chưa?"
+        },
+        {
+          "sp": "玛丽",
+          "zh": "都准备好了！王老师再见，我们大兴机场出发啦！",
+          "py": "Dōu zhǔnbèi hǎo le! Wáng lǎoshī zàijiàn, wǒmen Dàxīng Jīchǎng chūfā la!",
+          "vi": "Xong hết rồi! Tạm biệt thầy Vương, tụi em lên đường ra Sân bay Đại Hưng đây ạ!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "王老师让给玛丽喝什么？(Thầy Vương gọi đồ uống gì cho Mary?)",
+          "opts": [
+            "冰啤酒",
+            "一杯热茶",
+            "咖啡"
+          ],
+          "ans": 1
+        },
+        {
+          "q": "今天下午谁坐飞机来北京？(Chiều nay ai đi máy bay sang Bắc Kinh?)",
+          "opts": [
+            "玛丽的妈妈",
+            "李文的哥哥",
+            "胡医生"
+          ],
+          "ans": 0
+        },
+        {
+          "q": "去大兴机场需要多长时间？(Đi ra Sân bay Đại Hưng mất bao lâu?)",
+          "opts": [
+            "十分钟",
+            "一个小时",
+            "三个小时"
+          ],
+          "ans": 1
+        }
+      ],
+      "vocab": [
+        {
+          "hanzi": "再见",
+          "pinyin": "zàijiàn",
+          "pos": "v.",
+          "vi": "tạm biệt",
+          "source": "Giáo trình Bài 1"
+        },
+        {
+          "hanzi": "开车",
+          "pinyin": "kāichē",
+          "pos": "v.",
+          "vi": "lái xe",
+          "source": "Giáo trình Bài 11"
+        },
+        {
+          "hanzi": "茶",
+          "pinyin": "chá",
+          "pos": "n.",
+          "vi": "trà",
+          "source": "Giáo trình Bài 13"
+        },
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng",
+          "pos": "v.",
+          "vi": "mời, xin vui lòng",
+          "source": "Giáo trình Bài 13"
+        },
+        {
+          "hanzi": "一半",
+          "pinyin": "yíbàn",
+          "pos": "num.",
+          "vi": "một nửa",
+          "source": "Giáo trình Bài 13"
+        },
+        {
+          "hanzi": "早饭",
+          "pinyin": "zǎofàn",
+          "pos": "n.",
+          "vi": "bữa sáng",
+          "source": "Giáo trình Bài 13"
+        },
+        {
+          "hanzi": "开",
+          "pinyin": "kāi",
+          "pos": "v.",
+          "vi": "mở, lái (xe)",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "飞机",
+          "pinyin": "fēijī",
+          "pos": "n.",
+          "vi": "máy bay",
+          "source": "Giáo trình Bài 15"
+        },
+        {
+          "hanzi": "机场",
+          "pinyin": "jīchǎng",
+          "pos": "n.",
+          "vi": "sân bay",
+          "source": "Giáo trình Bài 15"
+        },
+        {
+          "hanzi": "接",
+          "pinyin": "jiē",
+          "pos": "v.",
+          "vi": "đón, nhận",
+          "source": "Giáo trình Bài 15"
+        },
+        {
+          "hanzi": "年",
+          "pinyin": "nián",
+          "pos": "n.",
+          "vi": "năm",
+          "source": "Giáo trình Bài 15"
+        },
+        {
+          "hanzi": "去年",
+          "pinyin": "qùnián",
+          "pos": "n.",
+          "vi": "năm ngoái",
+          "source": "Giáo trình Bài 15"
+        },
+        {
+          "hanzi": "小时",
+          "pinyin": "xiǎoshí",
+          "pos": "n.",
+          "vi": "tiếng đồng hồ, giờ",
+          "source": "Giáo trình Bài 15"
+        },
+        {
+          "hanzi": "早",
+          "pinyin": "zǎo",
+          "pos": "adj.",
+          "vi": "sớm",
+          "source": "Giáo trình Bài 15"
+        },
+        {
+          "hanzi": "大兴机场",
+          "pinyin": "Dàxīng Jīchǎng",
+          "pos": "n. (riêng)",
+          "vi": "Sân bay Đại Hưng",
+          "source": "Giáo trình Bài 15"
+        },
+        {
+          "hanzi": "发",
+          "pinyin": "fā",
+          "pos": "v.",
+          "vi": "gửi (tin nhắn, email)",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "菜单",
+          "pinyin": "càidān",
+          "pos": "n.",
+          "vi": "thực đơn",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "过",
+          "pinyin": "guo",
+          "pos": "part.",
+          "vi": "từng (trợ từ động thái)",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "出",
+          "pinyin": "chū",
+          "pos": "v.",
+          "vi": "ra, đi ra",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "准备",
+          "pinyin": "zhǔnbèi",
+          "pos": "v.",
+          "vi": "chuẩn bị",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "慢",
+          "pinyin": "màn",
+          "pos": "adj.",
+          "vi": "chậm",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "暖和",
+          "pinyin": "nuǎnhuo",
+          "pos": "adj.",
+          "vi": "ấm áp",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "高",
+          "pinyin": "gāo",
+          "pos": "adj.",
+          "vi": "cao",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "路",
+          "pinyin": "lù",
+          "pos": "n.",
+          "vi": "con đường",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "包",
+          "pinyin": "bāo",
+          "pos": "n.",
+          "vi": "túi xách, ba lô",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "从",
+          "pinyin": "cóng",
+          "pos": "prep.",
+          "vi": "từ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "好玩儿",
+          "pinyin": "hǎowánr",
+          "pos": "adj.",
+          "vi": "vui, thú vị",
+          "source": "Giáo trình Bài 15"
+        },
+        {
+          "hanzi": "工人",
+          "pinyin": "gōngrén",
+          "pos": "n.",
+          "vi": "công nhân",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "奶奶",
+          "pinyin": "nǎinai",
+          "pos": "n.",
+          "vi": "bà nội",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "地方",
+          "pinyin": "dìfang",
+          "pos": "n.",
+          "vi": "nơi, địa phương",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "爷爷",
+          "pinyin": "yéye",
+          "pos": "n.",
+          "vi": "ông nội",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "告诉",
+          "pinyin": "gàosu",
+          "pos": "v.",
+          "vi": "nói cho biết, bảo",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "脚",
+          "pinyin": "jiǎo",
+          "pos": "n.",
+          "vi": "bàn chân",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "阴",
+          "pinyin": "yīn",
+          "pos": "adj.",
+          "vi": "âm u, nhiều mây",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "羊肉",
+          "pinyin": "yángròu",
+          "pos": "n.",
+          "vi": "thịt cừu",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "总是",
+          "pinyin": "zǒngshì",
+          "pos": "adv.",
+          "vi": "luôn luôn",
+          "source": "HSK1 3.0+"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "act": "Chặng 3 · Mùa Đông Tuyết Đầu Mùa",
+      "location_zh": "大学操场",
+      "location_vi": "Sân vận động trường đại học",
+      "prototype_id": null,
+      "is_prototype": false,
+      "title_zh": "星期六操场上的运动",
+      "title_py": "Xīngqīliù cāochǎng shang de yùndòng",
+      "title_vi": "Buổi sáng thể thao trên sân vận động",
+      "story_bridge": "Sau trận ốm mùa đông, Mary quyết tâm tập thể dục đều đặn như lời Thầy Vương khuyên. Sáng thứ Bảy nào cô cũng hẹn Lý Văn ra sân trường vận động.",
+      "popup_scene": "Sân vận động cắt giấy màu cam đất với cột bóng rổ bật cao, quả bóng giấy nảy trên lò xo, Lý Văn mặc đồ thể thao và Mary đang chạy bộ dưới nắng sớm.",
+      "interaction_design": "Bấm nảy quả bóng giấy để đếm số lần tập (一次、两次、三次) và ghép cặp sở thích thể thao (打篮球 / 踢足球 / 跑步 / 游泳) cho từng nhân vật.",
+      "grammar_focus": [
+        "Phó từ tần suất 经常 / 每天",
+        "Động lượng từ 次 (số lần)",
+        "Phó từ 一起 (cùng nhau)"
+      ],
+      "pull_tab": {
+        "label": "Lẫy giấy Tần suất & Số lần (每个星期...两次)",
+        "states": [
+          {
+            "mode": "Thói quen (经常)",
+            "zh": "李文 [经常] 和朋友 [一起] 打篮球。",
+            "py": "Lǐ Wén jīngcháng hé péngyou yìqǐ dǎ lánqiú.",
+            "vi": "Lý Văn thường xuyên cùng bạn chơi bóng rổ.",
+            "note": "Cấu trúc làm gì cùng ai: A + 和 + B + 一起 + Động từ."
+          },
+          {
+            "mode": "Số lần (次)",
+            "zh": "夏天我每个星期去游泳 [两次]。",
+            "py": "Xiàtiān wǒ měi gè xīngqī qù yóuyǒng liǎng cì.",
+            "vi": "Mùa hè mỗi tuần tôi đi bơi hai lần.",
+            "note": "Số lần (一次, 两次) đặt ở SAU động từ."
+          }
+        ]
+      },
+      "scene_props": [
+        {
+          "zh": "操场",
+          "py": "cāochǎng",
+          "vi": "sân vận động"
+        },
+        {
+          "zh": "打篮球",
+          "py": "dǎ lánqiú",
+          "vi": "chơi bóng rổ"
+        },
+        {
+          "zh": "跑步",
+          "py": "pǎobù",
+          "vi": "chạy bộ"
+        },
+        {
+          "zh": "游泳",
+          "py": "yóuyǒng",
+          "vi": "bơi lội"
+        }
+      ],
+      "lines": [
+        {
+          "sp": "玛丽",
+          "zh": "李文，早！自从上次生病以后，我现在每天早上都在公园或者操场跑步。",
+          "py": "Lǐ Wén, zǎo! Zìcóng shàng cì shēngbìng yǐhòu, wǒ xiànzài měitiān zǎoshang dōu zài gōngyuán huòzhě cāochǎng pǎobù.",
+          "vi": "Chào buổi sáng Lý Văn! Từ sau đợt bị ốm lần trước, giờ sáng nào mình cũng chạy bộ ở công viên hoặc sân trường."
+        },
+        {
+          "sp": "李文",
+          "zh": "真认真！跑步对身体非常好。你平时还有什么别的运动爱好？",
+          "py": "Zhēn rènzhēn! Pǎobù duì shēntǐ fēicháng hǎo. Nǐ píngshí hái yǒu shénme biéde yùndòng àihào?",
+          "vi": "Chăm chỉ thật đấy! Chạy bộ rất tốt cho sức khỏe. Bình thường bạn còn thích môn thể thao nào khác không?"
+        },
+        {
+          "sp": "玛丽",
+          "zh": "我还喜欢跳舞，可是不太会游泳。你呢？你会游泳吗？",
+          "py": "Wǒ hái xǐhuan tiàowǔ, kěshì bú tài huì yóuyǒng. Nǐ ne? Nǐ huì yóuyǒng ma?",
+          "vi": "Mình còn thích nhảy múa, nhưng không biết bơi lắm. Còn bạn? Bạn biết bơi không?"
+        },
+        {
+          "sp": "李文",
+          "zh": "我会！夏天的时候，我每个星期去游泳两次，平时最喜欢打篮球和踢足球。",
+          "py": "Wǒ huì! Xiàtiān de shíhou, wǒ měi gè xīngqī qù yóuyǒng liǎng cì, píngshí zuì xǐhuan dǎ lánqiú hé tī zúqiú.",
+          "vi": "Mình biết bơi! Vào mùa hè mỗi tuần mình đi bơi hai lần, còn ngày thường thích nhất là bóng rổ và đá bóng."
+        },
+        {
+          "sp": "王老师",
+          "zh": "哈哈，你们两个来得真早！老师星期六上午也常常来操场走一走。",
+          "py": "Hāhā, nǐmen liǎng gè lái de zhēn zǎo! Lǎoshī Xīngqīliù shàngwǔ yě chángcháng lái cāochǎng zǒu yì zǒu.",
+          "vi": "Haha, hai em ra sân sớm thế! Sáng thứ Bảy thầy cũng hay ra sân vận động đi bộ một vòng."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "王老师早！那今天上午李文教我打篮球，王老师给我们当裁判，怎么样？",
+          "py": "Wáng lǎoshī zǎo! Nà jīntiān shàngwǔ Lǐ Wén jiāo wǒ dǎ lánqiú, Wáng lǎoshī gěi wǒmen dāng cáipàn, zěnmeyàng?",
+          "vi": "Em chào thầy Vương! Vậy sáng nay Lý Văn dạy em chơi bóng rổ, còn thầy Vương làm trọng tài cho tụi em nhé, thế nào ạ?"
+        },
+        {
+          "sp": "李文",
+          "zh": "太好了！运动完累了，中午我们再去喝果汁！",
+          "py": "Tài hǎo le! Yùndòng wán lèi le, zhōngwǔ wǒmen zài qù hē guǒzhī!",
+          "vi": "Tuyệt quá! Tập thể thao xong mệt thì trưa chúng mình đi uống nước ép hoa quả nhé!"
+        },
+        {
+          "sp": "王老师",
+          "zh": "好，现在开始练习吧！",
+          "py": "Hǎo, xiànzài kāishǐ liànxí ba!",
+          "vi": "Được, bây giờ bắt đầu tập nào!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "玛丽现在每天早上做什么运动？(Hiện giờ sáng nào Mary cũng tập môn gì?)",
+          "opts": [
+            "游泳",
+            "跑步",
+            "踢足球"
+          ],
+          "ans": 1
+        },
+        {
+          "q": "李文夏天每个星期去游泳几次？(Mùa hè Lý Văn đi bơi mấy lần mỗi tuần?)",
+          "opts": [
+            "一次",
+            "两次",
+            "五次"
+          ],
+          "ans": 1
+        },
+        {
+          "q": "他们在操场遇见了谁？(Họ gặp ai ở sân vận động?)",
+          "opts": [
+            "王老师",
+            "胡医生",
+            "售货员"
+          ],
+          "ans": 0
+        }
+      ],
+      "vocab": [
+        {
+          "hanzi": "爱",
+          "pinyin": "ài",
+          "pos": "v.",
+          "vi": "yêu, thích",
+          "source": "Giáo trình Bài 15"
+        },
+        {
+          "hanzi": "别的",
+          "pinyin": "biéde",
+          "pos": "pron.",
+          "vi": "khác, cái khác",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "认真",
+          "pinyin": "rènzhēn",
+          "pos": "adj.",
+          "vi": "chăm chỉ, nghiêm túc",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "次",
+          "pinyin": "cì",
+          "pos": "m.",
+          "vi": "lần (lượng từ)",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "开始",
+          "pinyin": "kāishǐ",
+          "pos": "v.",
+          "vi": "bắt đầu",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "爱好",
+          "pinyin": "àihào",
+          "pos": "n./v.",
+          "vi": "sở thích",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "跳舞",
+          "pinyin": "tiàowǔ",
+          "pos": "v.",
+          "vi": "nhảy múa",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "游泳",
+          "pinyin": "yóuyǒng",
+          "pos": "v.",
+          "vi": "bơi lội",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "跑步",
+          "pinyin": "pǎobù",
+          "pos": "v.",
+          "vi": "chạy bộ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "打篮球",
+          "pinyin": "dǎ lánqiú",
+          "pos": "v.",
+          "vi": "chơi bóng rổ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "踢足球",
+          "pinyin": "tī zúqiú",
+          "pos": "v.",
+          "vi": "đá bóng",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "运动",
+          "pinyin": "yùndòng",
+          "pos": "v./n.",
+          "vi": "vận động, thể thao",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "跑",
+          "pinyin": "pǎo",
+          "pos": "v.",
+          "vi": "chạy",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "操场",
+          "pinyin": "cāochǎng",
+          "pos": "n.",
+          "vi": "sân vận động, sân tập",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "夏天",
+          "pinyin": "xiàtiān",
+          "pos": "n.",
+          "vi": "mùa hè",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "最",
+          "pinyin": "zuì",
+          "pos": "adv.",
+          "vi": "nhất",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "累",
+          "pinyin": "lèi",
+          "pos": "adj.",
+          "vi": "mệt mỏi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "果汁",
+          "pinyin": "guǒzhī",
+          "pos": "n.",
+          "vi": "nước ép hoa quả",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "泰国",
+          "pinyin": "Tàiguó",
+          "pos": "n. (riêng)",
+          "vi": "Thái Lan",
+          "source": "Giáo trình Bài 3"
+        },
+        {
+          "hanzi": "病人",
+          "pinyin": "bìngrén",
+          "pos": "n.",
+          "vi": "bệnh nhân",
+          "source": "Giáo trình Bài 8"
+        },
+        {
+          "hanzi": "男",
+          "pinyin": "nán",
+          "pos": "adj.",
+          "vi": "nam",
+          "source": "Giáo trình Bài 10"
+        },
+        {
+          "hanzi": "大学生",
+          "pinyin": "dàxuéshēng",
+          "pos": "n.",
+          "vi": "sinh viên đại học",
+          "source": "Giáo trình Bài 11"
+        },
+        {
+          "hanzi": "公司",
+          "pinyin": "gōngsī",
+          "pos": "n.",
+          "vi": "công ty",
+          "source": "Giáo trình Bài 12"
+        },
+        {
+          "hanzi": "女士",
+          "pinyin": "nǚshì",
+          "pos": "n.",
+          "vi": "quý bà, cô, chị (lịch sự)",
+          "source": "Giáo trình Bài 13"
+        },
+        {
+          "hanzi": "哪些",
+          "pinyin": "nǎxiē",
+          "pos": "pron.",
+          "vi": "những cái nào",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "小学生",
+          "pinyin": "xiǎoxuéshēng",
+          "pos": "n.",
+          "vi": "học sinh tiểu học",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "家人",
+          "pinyin": "jiārén",
+          "pos": "n.",
+          "vi": "người nhà, gia đình",
+          "source": "Giáo trình Bài 15"
+        },
+        {
+          "hanzi": "瘦",
+          "pinyin": "shòu",
+          "pos": "adj.",
+          "vi": "gầy, ốm",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "经理",
+          "pinyin": "jīnglǐ",
+          "pos": "n.",
+          "vi": "giám đốc, quản lý",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "短信",
+          "pinyin": "duǎnxìn",
+          "pos": "n.",
+          "vi": "tin nhắn",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "司机",
+          "pinyin": "sījī",
+          "pos": "n.",
+          "vi": "tài xế, lái xe",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "画画儿",
+          "pinyin": "huà huàr",
+          "pos": "v.",
+          "vi": "vẽ tranh",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "可能",
+          "pinyin": "kěnéng",
+          "pos": "mod./adv.",
+          "vi": "có lẽ, có thể",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "城市",
+          "pinyin": "chéngshì",
+          "pos": "n.",
+          "vi": "thành phố",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "以前",
+          "pinyin": "yǐqián",
+          "pos": "n.",
+          "vi": "trước đây, trước khi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "镜子",
+          "pinyin": "jìngzi",
+          "pos": "n.",
+          "vi": "cái gương",
+          "source": "HSK1 3.0+"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "act": "Chặng 4 · Bốn Mùa & Chuyến Đi Xa",
+      "location_zh": "大学图书馆",
+      "location_vi": "Thư viện trường đại học",
+      "prototype_id": null,
+      "is_prototype": false,
+      "title_zh": "在安静的图书馆准备考试",
+      "title_py": "Zài ānjìng de túshūguǎn zhǔnbèi kǎoshì",
+      "title_vi": "Ôn thi tiếng Hán trong thư viện yên tĩnh",
+      "story_bridge": "Thoắt cái đã cuối học kỳ! Để chuẩn bị cho bài kiểm tra tiếng Hán của Thầy Vương tuần tới, Lý Văn và Mary mang vở, bút chì và từ điển vào thư viện ôn bài.",
+      "popup_scene": "Những kệ sách cao vút bằng giấy xếp tầng mở ra như đàn accordion, ở giữa là chiếc bàn đọc sách có đèn bàn giấy màu xanh lá cùng Lý Văn và Mary chụm đầu ôn tập.",
+      "interaction_design": "Kéo nối hai mảnh ghép nguyên nhân [因为...] và kết quả [所以...] khớp răng cưa giấy với nhau để đèn bàn thư viện bật sáng.",
+      "grammar_focus": [
+        "Cặp liên từ 因为……所以…… (Vì… nên…)",
+        "Động từ học tập 预习 / 复习 / 练习",
+        "Từ ly hợp (写字 / 读书 / 说话)"
+      ],
+      "pull_tab": {
+        "label": "Lẫy giấy Nhân quả 因为……所以……",
+        "states": [
+          {
+            "mode": "Nguyên nhân → Kết quả",
+            "zh": "[因为] 下周有考试，[所以] 我们去图书馆复习。",
+            "py": "Yīnwèi xià zhōu yǒu kǎoshì, suǒyǐ wǒmen qù túshūguǎn fùxí.",
+            "vi": "Bởi vì tuần sau có kỳ thi, cho nên chúng tôi tới thư viện ôn tập.",
+            "note": "因为 (bởi vì) mở đầu vế nguyên nhân, 所以 (cho nên) mở đầu vế kết quả."
+          },
+          {
+            "mode": "Đánh giá (觉得)",
+            "zh": "玛丽 [觉得] 听和说容易，写汉字有点儿难。",
+            "py": "Mǎlì juéde tīng hé shuō róngyì, xiě Hànzì yǒudiǎnr nán.",
+            "vi": "Mary cảm thấy nghe và nói dễ, còn viết chữ Hán hơi khó.",
+            "note": "觉得 dùng để nêu cảm nhận, ý kiến cá nhân."
+          }
+        ]
+      },
+      "scene_props": [
+        {
+          "zh": "图书馆",
+          "py": "túshūguǎn",
+          "vi": "thư viện"
+        },
+        {
+          "zh": "考试",
+          "py": "kǎoshì",
+          "vi": "kỳ thi"
+        },
+        {
+          "zh": "铅笔",
+          "py": "qiānbǐ",
+          "vi": "bút chì"
+        },
+        {
+          "zh": "作业",
+          "py": "zuòyè",
+          "vi": "bài tập về nhà"
+        }
+      ],
+      "lines": [
+        {
+          "sp": "玛丽",
+          "zh": "李文，下个星期五就是王老师的汉语考试了，你准备好了吗？",
+          "py": "Lǐ Wén, xià gè Xīngqīwǔ jiù shì Wáng lǎoshī de Hànyǔ kǎoshì le, nǐ zhǔnbèi hǎo le ma?",
+          "vi": "Lý Văn ơi, thứ Sáu tuần sau là kỳ thi tiếng Hán của thầy Vương rồi, bạn chuẩn bị xong chưa?"
+        },
+        {
+          "sp": "李文",
+          "zh": "差不多了。你觉得这次考试难不难？",
+          "py": "Chàbuduō le. Nǐ juéde zhè cì kǎoshì nán bu nán?",
+          "vi": "Gần xong rồi. Bạn thấy kỳ thi lần này có khó không?"
+        },
+        {
+          "sp": "玛丽",
+          "zh": "我觉得听和说比较容易，可是写汉字还是有点儿难。昨天做的作业题，我写错了三个字。",
+          "py": "Wǒ juéde tīng hé shuō bǐjiào róngyì, kěshì xiě Hànzì hái shì yǒudiǎnr nán. Zuótiān zuò de zuòyè tí, wǒ xiě cuò le sān gè zì.",
+          "vi": "Mình thấy nghe và nói khá dễ, nhưng viết chữ Hán vẫn hơi khó. Bài tập hôm qua làm, mình viết sai mất 3 chữ."
+        },
+        {
+          "sp": "李文",
+          "zh": "因为这次考试很重要，所以我们今天在图书馆一起认真复习吧！这儿特别安静。",
+          "py": "Yīnwèi zhè cì kǎoshì hěn zhòngyào, suǒyǐ wǒmen jīntiān zài túshūguǎn yìqǐ rènzhēn fùxí ba! Zhèr tèbié ānjìng.",
+          "vi": "Vì kỳ thi lần này rất quan trọng, nên hôm nay chúng mình cùng chăm chỉ ôn tập ở thư viện nhé! Ở đây cực kỳ yên tĩnh."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "好！我带了词典、本子和两支铅笔。在图书馆里我们小声说话。",
+          "py": "Hǎo! Wǒ dài le cídiǎn, běnzi hé liǎng zhī qiānbǐ. Zài túshūguǎn li wǒmen xiǎoshēng shuōhuà.",
+          "vi": "Ok! Mình mang theo từ điển, vở và hai cây bút chì rồi. Trong thư viện chúng mình nói chuyện nhỏ tiếng thôi."
+        },
+        {
+          "sp": "李文",
+          "zh": "没问题，把你写错的那三个汉字拿出来，我教你写两遍你就懂了。",
+          "py": "Méi wèntí, bǎ nǐ xiě cuò de nà sān gè Hànzì ná chūlái, wǒ jiāo nǐ xiě liǎng biàn nǐ jiù dǒng le.",
+          "vi": "Không vấn đề gì, đưa 3 chữ Hán bạn viết sai ra đây, mình chỉ bạn viết hai lượt là hiểu ngay."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "太谢谢你的帮助了！复习完旧课，我们再预习一下第十三课吧。",
+          "py": "Tài xièxie nǐ de bāngzhù le! Fùxí wán jiù kè, wǒmen zài yùxí yíxià dì-shísān kè ba.",
+          "vi": "Cảm ơn sự giúp đỡ của bạn nhiều lắm! Ôn xong bài cũ rồi chúng mình xem trước bài 13 một chút nhé."
+        },
+        {
+          "sp": "李文",
+          "zh": "好！希望我们下周都能考一百分！",
+          "py": "Hǎo! Xīwàng wǒmen xià zhōu dōu néng kǎo yìbǎi fēn!",
+          "vi": "Được luôn! Hy vọng tuần sau hai đứa mình đều đạt 100 điểm!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "玛丽觉得学汉语什么有点儿难？(Mary thấy phần nào trong tiếng Hán hơi khó?)",
+          "opts": [
+            "听汉语",
+            "说汉语",
+            "写汉字"
+          ],
+          "ans": 2
+        },
+        {
+          "q": "他们为什么选择去图书馆复习？(Tại sao họ chọn tới thư viện ôn bài?)",
+          "opts": [
+            "因为那儿有包子吃",
+            "因为考试重要，图书馆特别安静",
+            "因为要找小猫"
+          ],
+          "ans": 1
+        },
+        {
+          "q": "玛丽昨天写错了几个字？(Hôm qua Mary viết sai mấy chữ?)",
+          "opts": [
+            "一个字",
+            "三个字",
+            "十个字"
+          ],
+          "ans": 1
+        }
+      ],
+      "vocab": [
+        {
+          "hanzi": "觉得",
+          "pinyin": "juéde",
+          "pos": "v.",
+          "vi": "cảm thấy, thấy rằng",
+          "source": "Giáo trình Bài 12"
+        },
+        {
+          "hanzi": "说话",
+          "pinyin": "shuōhuà",
+          "pos": "v.",
+          "vi": "nói chuyện",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "差",
+          "pinyin": "chà",
+          "pos": "v.",
+          "vi": "kém (giờ), thiếu",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "一起",
+          "pinyin": "yìqǐ",
+          "pos": "adv.",
+          "vi": "cùng nhau",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "特别",
+          "pinyin": "tèbié",
+          "pos": "adv.",
+          "vi": "đặc biệt, cực kỳ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "考试",
+          "pinyin": "kǎoshì",
+          "pos": "v./n.",
+          "vi": "thi, kỳ thi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "作业",
+          "pinyin": "zuòyè",
+          "pos": "n.",
+          "vi": "bài tập về nhà",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "笔",
+          "pinyin": "bǐ",
+          "pos": "n.",
+          "vi": "cái bút",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "铅笔",
+          "pinyin": "qiānbǐ",
+          "pos": "n.",
+          "vi": "bút chì",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "本子",
+          "pinyin": "běnzi",
+          "pos": "n.",
+          "vi": "quyển vở",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "词典",
+          "pinyin": "cídiǎn",
+          "pos": "n.",
+          "vi": "từ điển",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "图书馆",
+          "pinyin": "túshūguǎn",
+          "pos": "n.",
+          "vi": "thư viện",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "复习",
+          "pinyin": "fùxí",
+          "pos": "v.",
+          "vi": "ôn tập",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "预习",
+          "pinyin": "yùxí",
+          "pos": "v.",
+          "vi": "chuẩn bị bài trước",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "容易",
+          "pinyin": "róngyì",
+          "pos": "adj.",
+          "vi": "dễ dàng",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "难",
+          "pinyin": "nán",
+          "pos": "adj.",
+          "vi": "khó",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "重要",
+          "pinyin": "zhòngyào",
+          "pos": "adj.",
+          "vi": "quan trọng",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "希望",
+          "pinyin": "xīwàng",
+          "pos": "v./n.",
+          "vi": "hy vọng",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "试",
+          "pinyin": "shì",
+          "pos": "v.",
+          "vi": "thử (quần áo)",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "因为",
+          "pinyin": "yīnwèi",
+          "pos": "conj.",
+          "vi": "bởi vì",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "所以",
+          "pinyin": "suǒyǐ",
+          "pos": "conj.",
+          "vi": "cho nên",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "旧",
+          "pinyin": "jiù",
+          "pos": "adj.",
+          "vi": "cũ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "帮助",
+          "pinyin": "bāngzhù",
+          "pos": "v./n.",
+          "vi": "giúp đỡ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "懂",
+          "pinyin": "dǒng",
+          "pos": "v.",
+          "vi": "hiểu",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "它们",
+          "pinyin": "tāmen",
+          "pos": "pron.",
+          "vi": "chúng nó (đồ vật, con vật)",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "有的",
+          "pinyin": "yǒude",
+          "pos": "pron.",
+          "vi": "có người, có cái",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "男朋友",
+          "pinyin": "nánpéngyou",
+          "pos": "n.",
+          "vi": "bạn trai",
+          "source": "Giáo trình Bài 15"
+        },
+        {
+          "hanzi": "船",
+          "pinyin": "chuán",
+          "pos": "n.",
+          "vi": "thuyền, tàu thủy",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "聪明",
+          "pinyin": "cōngming",
+          "pos": "adj.",
+          "vi": "thông minh",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "空调",
+          "pinyin": "kōngtiáo",
+          "pos": "n.",
+          "vi": "máy điều hòa",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "游戏",
+          "pinyin": "yóuxì",
+          "pos": "n.",
+          "vi": "trò chơi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "经常",
+          "pinyin": "jīngcháng",
+          "pos": "adv.",
+          "vi": "thường xuyên",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "打算",
+          "pinyin": "dǎsuàn",
+          "pos": "v./n.",
+          "vi": "dự định",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "英文",
+          "pinyin": "Yīngwén",
+          "pos": "n.",
+          "vi": "tiếng Anh",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "灯",
+          "pinyin": "dēng",
+          "pos": "n.",
+          "vi": "đèn",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "黑",
+          "pinyin": "hēi",
+          "pos": "adj.",
+          "vi": "đen",
+          "source": "HSK1 3.0+"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "act": "Chặng 4 · Bốn Mùa & Chuyến Đi Xa",
+      "location_zh": "校园银杏树下",
+      "location_vi": "Dưới tán cây ngân hạnh sân trường",
+      "prototype_id": null,
+      "is_prototype": false,
+      "title_zh": "玛丽的北京四季相册",
+      "title_py": "Mǎlì de Běijīng sìjì xiàngcè",
+      "title_vi": "Cuốn album ảnh Bốn Mùa Bắc Kinh của Mary",
+      "story_bridge": "Kỳ thi kết thúc với kết quả xuất sắc! Thời gian thấm thoắt trôi qua đủ bốn mùa ở Bắc Kinh, Mary mang cuốn album ảnh tự chụp khoe với Thầy Vương và Lý Văn.",
+      "popup_scene": "Vòng xoay 4 cánh giấy lập thể (Carousel Pop-up): xoay nhẹ trang sách sẽ mở lần lượt 4 góc cảnh Xuân hoa nở – Hạ dưa hấu – Thu lá vàng đỏ – Đông tuyết trắng.",
+      "interaction_design": "Xoay đĩa giấy 4 mùa (春天 / 夏天 / 秋天 / 冬天) để tán cây giấy trên sân trường tự đổi màu lá (xanh non → xanh đậm → vàng đỏ → phủ tuyết) kèm câu miêu tả khí hậu.",
+      "grammar_focus": [
+        "Phó từ cấp bậc cao nhất 最 (nhất) & 特别",
+        "Liên từ nhượng bộ 虽然……可是……",
+        "Liên từ giả thiết 如果……"
+      ],
+      "pull_tab": {
+        "label": "Lẫy giấy Bậc nhất (最) & Nhượng bộ (虽然…可是…)",
+        "states": [
+          {
+            "mode": "Thích nhất (最)",
+            "zh": "玛丽 [最] 喜欢北京的秋天。",
+            "py": "Mǎlì zuì xǐhuan Běijīng de qiūtiān.",
+            "vi": "Mary thích nhất mùa thu Bắc Kinh.",
+            "note": "最 + Động từ tâm lý / Tính từ để diễn tả mức độ cao nhất."
+          },
+          {
+            "mode": "Tuy… nhưng…",
+            "zh": "冬天 [虽然] 很冷，[可是] 雪景特别干净漂亮。",
+            "py": "Dōngtiān suīrán hěn lěng, kěshì xuějǐng tèbié gānjìng piàoliang.",
+            "vi": "Mùa đông tuy rất lạnh, nhưng cảnh tuyết lại đặc biệt sạch và đẹp.",
+            "note": "虽然 (tuy/mặc dù) luôn đi cặp với 可是 hoặc 但是 (nhưng)."
+          }
+        ]
+      },
+      "scene_props": [
+        {
+          "zh": "春天",
+          "py": "chūntiān",
+          "vi": "mùa xuân"
+        },
+        {
+          "zh": "夏天",
+          "py": "xiàtiān",
+          "vi": "mùa hè"
+        },
+        {
+          "zh": "秋天",
+          "py": "qiūtiān",
+          "vi": "mùa thu"
+        },
+        {
+          "zh": "冬天",
+          "py": "dōngtiān",
+          "vi": "mùa đông"
+        }
+      ],
+      "lines": [
+        {
+          "sp": "王老师",
+          "zh": "恭喜你们！这次汉语考试，玛丽和李文都考得非常好！",
+          "py": "Gōngxǐ nǐmen! Zhè cì Hànyǔ kǎoshì, Mǎlì hé Lǐ Wén dōu kǎo de fēicháng hǎo!",
+          "vi": "Chúc mừng hai em! Kỳ thi tiếng Hán vừa rồi, cả Mary và Lý Văn đều làm bài rất xuất sắc!"
+        },
+        {
+          "sp": "玛丽",
+          "zh": "谢谢王老师和李文一直帮助我！您看，这是我这一年在北京拍的四季相册。",
+          "py": "Xièxie Wáng lǎoshī hé Lǐ Wén yìzhí bāngzhù wǒ! Nín kàn, zhè shì wǒ zhè yì nián zài Běijīng pāi de sìjì xiàngcè.",
+          "vi": "Em cảm ơn thầy Vương và Lý Văn đã luôn giúp đỡ em! Thầy xem này, đây là cuốn album bốn mùa em chụp suốt 1 năm ở Bắc Kinh."
+        },
+        {
+          "sp": "李文",
+          "zh": "哇，第一页是春天！春天天气暖和了，公园里的红花都开了，虽然有时候刮风。",
+          "py": "Wa, dì-yī yè shì chūntiān! Chūntiān tiānqì nuǎnhuo le, gōngyuán li de hóng huā dōu kāi le, suīrán yǒushíhou guā fēng.",
+          "vi": "Oa, trang đầu là mùa xuân! Mùa xuân thời tiết ấm lên, hoa đỏ trong công viên nở rộ, tuy thỉnh thoảng có gió."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "第二页是夏天。夏天虽然很热、常常下雨，可是穿短裙子、吃冰西瓜特别快乐！",
+          "py": "Dì-èr yè shì xiàtiān. Xiàtiān suīrán hěn rè, chángcháng xià yǔ, kěshì chuān duǎn qúnzi, chī bīng xīguā tèbié kuàilè!",
+          "vi": "Trang thứ hai là mùa hạ. Mùa hạ tuy nóng và hay mưa, nhưng mặc váy ngắn, ăn dưa hấu mát lạnh vui cực kỳ!"
+        },
+        {
+          "sp": "王老师",
+          "zh": "那四个季节里，玛丽你最喜欢北京的哪个季节？",
+          "py": "Nà sì gè jìjié li, Mǎlì nǐ zuì xǐhuan Běijīng de nǎge jìjié?",
+          "vi": "Thế trong bốn mùa, Mary thích nhất mùa nào ở Bắc Kinh?"
+        },
+        {
+          "sp": "玛丽",
+          "zh": "我最喜欢秋天！秋天常常是晴天，不冷也不热，非常凉快，黄色的树叶最漂亮！",
+          "py": "Wǒ zuì xǐhuan qiūtiān! Qiūtiān chángcháng shì qíngtiān, bù lěng yě bú rè, fēicháng liángkuai, huángsè de shùyè zuì piàoliang!",
+          "vi": "Em thích nhất mùa thu! Mùa thu thường nắng đẹp, không lạnh không nóng, rất mát mẻ, lá cây màu vàng đẹp nhất!"
+        },
+        {
+          "sp": "李文",
+          "zh": "最后一页是冬天的白雪，还有小猫咪咪坐在窗户旁边看雪的照片呢！",
+          "py": "Zuìhòu yí yè shì dōngtiān de bái xuě, hái yǒu xiǎo māo Mīmī zuò zài chuānghu pángbiān kàn xuě de zhàopiàn ne!",
+          "vi": "Trang cuối là tuyết trắng mùa đông, còn có cả tấm ảnh chú mèo Mimi ngồi bên cửa sổ ngắm tuyết nữa kìa!"
+        },
+        {
+          "sp": "玛丽",
+          "zh": "如果以后我的法国朋友来中国旅游，我一定带他们秋天来北京！",
+          "py": "Rúguǒ yǐhòu wǒ de Fǎguó péngyou lái Zhōngguó lǚyóu, wǒ yídìng dài tāmen qiūtiān lái Běijīng!",
+          "vi": "Nếu sau này bạn bè bên Pháp sang Trung Quốc du lịch, nhất định em sẽ dẫn họ tới Bắc Kinh vào mùa thu!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "玛丽的相册里拍了什么？(Trong cuốn album của Mary chụp gì?)",
+          "opts": [
+            "北京的四个季节",
+            "法国的超市",
+            "医院的医生"
+          ],
+          "ans": 0
+        },
+        {
+          "q": "玛丽最喜欢北京的哪个季节？(Mary thích nhất mùa nào ở Bắc Kinh?)",
+          "opts": [
+            "春天",
+            "夏天",
+            "秋天"
+          ],
+          "ans": 2
+        },
+        {
+          "q": "最后一页有谁看雪的照片？(Trang cuối có ảnh ai ngồi ngắm tuyết?)",
+          "opts": [
+            "小猫咪咪",
+            "小狗",
+            "司机"
+          ],
+          "ans": 0
+        }
+      ],
+      "vocab": [
+        {
+          "hanzi": "他们",
+          "pinyin": "tāmen",
+          "pos": "pron.",
+          "vi": "họ, bọn họ",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "哪个",
+          "pinyin": "nǎge",
+          "pos": "pron.",
+          "vi": "cái nào, người nào",
+          "source": "Giáo trình Bài 15"
+        },
+        {
+          "hanzi": "裙子",
+          "pinyin": "qúnzi",
+          "pos": "n.",
+          "vi": "cái váy",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "西瓜",
+          "pinyin": "xīguā",
+          "pos": "n.",
+          "vi": "dưa hấu",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "快",
+          "pinyin": "kuài",
+          "pos": "adj.",
+          "vi": "nhanh",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "黄",
+          "pinyin": "huáng",
+          "pos": "adj.",
+          "vi": "vàng",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "短",
+          "pinyin": "duǎn",
+          "pos": "adj.",
+          "vi": "ngắn",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "晴",
+          "pinyin": "qíng",
+          "pos": "adj.",
+          "vi": "nắng, trời quang",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "风",
+          "pinyin": "fēng",
+          "pos": "n.",
+          "vi": "gió",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "刮风",
+          "pinyin": "guā fēng",
+          "pos": "v.",
+          "vi": "thổi gió",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "凉快",
+          "pinyin": "liángkuai",
+          "pos": "adj.",
+          "vi": "mát mẻ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "春天",
+          "pinyin": "chūntiān",
+          "pos": "n.",
+          "vi": "mùa xuân",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "秋天",
+          "pinyin": "qiūtiān",
+          "pos": "n.",
+          "vi": "mùa thu",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "冬天",
+          "pinyin": "dōngtiān",
+          "pos": "n.",
+          "vi": "mùa đông",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "旅游",
+          "pinyin": "lǚyóu",
+          "pos": "v.",
+          "vi": "du lịch",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "如果",
+          "pinyin": "rúguǒ",
+          "pos": "conj.",
+          "vi": "nếu như",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "快乐",
+          "pinyin": "kuàilè",
+          "pos": "adj.",
+          "vi": "vui vẻ, hạnh phúc",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "没事",
+          "pinyin": "méishì",
+          "pos": "phr.",
+          "vi": "không có việc gì, không sao",
+          "source": "Giáo trình Bài 2"
+        },
+        {
+          "hanzi": "千",
+          "pinyin": "qiān",
+          "pos": "num.",
+          "vi": "nghìn (1000)",
+          "source": "Giáo trình Bài 4"
+        },
+        {
+          "hanzi": "白天",
+          "pinyin": "báitiān",
+          "pos": "n.",
+          "vi": "ban ngày",
+          "source": "Giáo trình Bài 9"
+        },
+        {
+          "hanzi": "女",
+          "pinyin": "nǚ",
+          "pos": "adj.",
+          "vi": "nữ",
+          "source": "Giáo trình Bài 10"
+        },
+        {
+          "hanzi": "弟弟",
+          "pinyin": "dìdi",
+          "pos": "n.",
+          "vi": "em trai",
+          "source": "Giáo trình Bài 11"
+        },
+        {
+          "hanzi": "这里",
+          "pinyin": "zhèlǐ",
+          "pos": "pron.",
+          "vi": "ở đây",
+          "source": "Giáo trình Bài 12"
+        },
+        {
+          "hanzi": "先生",
+          "pinyin": "xiānsheng",
+          "pos": "n.",
+          "vi": "ông, anh, ngài",
+          "source": "Giáo trình Bài 13"
+        },
+        {
+          "hanzi": "她们",
+          "pinyin": "tāmen",
+          "pos": "pron.",
+          "vi": "các cô ấy",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "有些",
+          "pinyin": "yǒuxiē",
+          "pos": "pron.",
+          "vi": "một số, có một vài",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "蓝",
+          "pinyin": "lán",
+          "pos": "adj.",
+          "vi": "xanh dương",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "公斤",
+          "pinyin": "gōngjīn",
+          "pos": "m.",
+          "vi": "ki-lô-gam (kg)",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "刻",
+          "pinyin": "kè",
+          "pos": "m.",
+          "vi": "khắc (15 phút)",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "鼻子",
+          "pinyin": "bízi",
+          "pos": "n.",
+          "vi": "mũi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "右边",
+          "pinyin": "yòubian",
+          "pos": "n.",
+          "vi": "bên phải",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "马上",
+          "pinyin": "mǎshàng",
+          "pos": "adv.",
+          "vi": "lập tức, ngay bây giờ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "姓",
+          "pinyin": "xìng",
+          "pos": "v./n.",
+          "vi": "họ (tên họ)",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "父母",
+          "pinyin": "fùmǔ",
+          "pos": "n.",
+          "vi": "bố mẹ, cha mẹ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "颜色",
+          "pinyin": "yánsè",
+          "pos": "n.",
+          "vi": "màu sắc",
+          "source": "HSK1 3.0+"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "act": "Chặng 4 · Bốn Mùa & Chuyến Đi Xa",
+      "location_zh": "李文家的客厅",
+      "location_vi": "Phòng khách nhà Lý Văn",
+      "prototype_id": null,
+      "is_prototype": false,
+      "title_zh": "给玛丽过一个惊喜生日",
+      "title_py": "Gěi Mǎlì guò yí gè jīngxǐ shēngrì",
+      "title_vi": "Bữa tiệc sinh nhật bất ngờ cho Mary",
+      "story_bridge": "Tròn một năm kể từ ngày đầu gặp nhau ở lớp cũng chính là sinh nhật của Mary! Lý Văn, Thầy Vương và chú mèo Mimi đội mũ giấy bí mật tổ chức tiệc mừng cho cô.",
+      "popup_scene": "Chiếc bánh kem sinh nhật 2 tầng bằng giấy bật thẳng dậy ở chính giữa gáy sách với ngọn nến giấy lấp lánh; xung quanh là Thầy Vương, Lý Văn, Mary và mèo Mimi đội mũ chóp.",
+      "interaction_design": "Thổi/chạm tắt nến giấy trên bánh kem và mở hộp quà giấy 3D để học cấu trúc tặng quà (送给玛丽一块白色的手表) & trình tự 先……再…….",
+      "grammar_focus": [
+        "Câu tặng quà với 送 / 给",
+        "Trình tự hành động 先……，再…… (Trước tiên…, sau đó…)",
+        "Câu ghép ……，还/也……"
+      ],
+      "pull_tab": {
+        "label": "Lẫy giấy Trình tự 先……再…… (Trước… sau…)",
+        "states": [
+          {
+            "mode": "Trình tự (先…再…)",
+            "zh": "我们 [先] 唱生日歌，[再] 吃蛋糕。",
+            "py": "Wǒmen xiān chàng shēngrì gē, zài chī dàngāo.",
+            "vi": "Chúng ta hát mừng sinh nhật trước, rồi ăn bánh kem sau.",
+            "note": "先 đặt trước hành động 1, 再 đặt trước hành động 2."
+          },
+          {
+            "mode": "Bổ sung (还)",
+            "zh": "李文做了饺子，[还] 买了一个大蛋糕。",
+            "py": "Lǐ Wén zuò le jiǎozi, hái mǎi le yí gè dà dàngāo.",
+            "vi": "Lý Văn đã làm sủi cảo, còn mua thêm một chiếc bánh kem lớn.",
+            "note": "还 nối vế câu bổ sung thêm việc đã/sẽ làm."
+          }
+        ]
+      },
+      "scene_props": [
+        {
+          "zh": "蛋糕",
+          "py": "dàngāo",
+          "vi": "bánh kem"
+        },
+        {
+          "zh": "生日",
+          "py": "shēngrì",
+          "vi": "sinh nhật"
+        },
+        {
+          "zh": "果汁",
+          "py": "guǒzhī",
+          "vi": "nước ép hoa quả"
+        },
+        {
+          "zh": "帽子",
+          "py": "màozi",
+          "vi": "cái mũ"
+        }
+      ],
+      "lines": [
+        {
+          "sp": "李文",
+          "zh": "玛丽，快进来！祝你生日快乐！你看，小猫咪咪今天也戴着小红帽子欢迎你！",
+          "py": "Mǎlì, kuài jìnlái! Zhù nǐ shēngrì kuàilè! Nǐ kàn, xiǎo māo Mīmī jīntiān yě dài zhe xiǎo hóng màozi huānyíng nǐ!",
+          "vi": "Mary, mau vào đi! Chúc mừng sinh nhật bạn! Nhìn kìa, hôm nay mèo Mimi cũng đội mũ đỏ nhỏ chào đón bạn đấy!"
+        },
+        {
+          "sp": "王老师",
+          "zh": "玛丽，生日快乐！这是老师送给你的礼物，一本中文故事书。",
+          "py": "Mǎlì, shēngrì kuàilè! Zhè shì lǎoshī sòng gěi nǐ de lǐwù, yì běn Zhōngwén gùshishū.",
+          "vi": "Mary, sinh nhật vui vẻ nhé! Đây là món quà thầy tặng em, một cuốn truyện tiếng Trung."
+        },
+        {
+          "sp": "李文",
+          "zh": "这是我送你的礼物，你打开看一看吧！我还买了一个大蛋糕、香蕉和西瓜。",
+          "py": "Zhè shì wǒ sòng nǐ de lǐwù, nǐ dǎkāi kàn yíkàn ba! Wǒ hái mǎi le yí gè dà dàngāo, xiāngjiāo hé xīguā.",
+          "vi": "Còn đây là quà mình tặng bạn, mở ra xem thử đi! Mình còn mua một chiếc bánh kem lớn, chuối và dưa hấu nữa."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "哇，是一块白色的手表！太漂亮了！你们太热情了，我都快高兴得哭了！",
+          "py": "Wa, shì yí kuài báisè de shǒubiǎo! Tài piàoliang le! Nǐmen tài rèqíng le, wǒ dōu kuài gāoxìng de kū le!",
+          "vi": "Oa, là một chiếc đồng hồ màu trắng! Đẹp quá đi mất! Thầy và bạn nhiệt tình quá làm mình vui sắp khóc rồi!"
+        },
+        {
+          "sp": "李文",
+          "zh": "别哭，要多笑一笑！快请坐，桌子上还有我做的牛肉、鱼和你最爱吃的饺子。",
+          "py": "Bié kū, yào duō xiào yí xiào! Kuài qǐng zuò, zhuōzi shang hái yǒu wǒ zuò de niúròu, yú hé nǐ zuì ài chī de jiǎozi.",
+          "vi": "Đừng khóc, phải cười thật tươi chứ! Mau ngồi xuống đi, trên bàn còn có thịt bò, cá và món sủi cảo bạn mê nhất do mình nấu."
+        },
+        {
+          "sp": "王老师",
+          "zh": "老师一会儿还要开车回家，所以不喝啤酒，我喝一杯果汁或者咖啡就好。",
+          "py": "Lǎoshī yíhuìr hái yào kāichē huí jiā, suǒyǐ bù hē píjiǔ, wǒ hē yì bēi guǒzhī huòzhě kāfēi jiù hǎo.",
+          "vi": "Lát nữa thầy còn phải lái xe về nhà nên không uống bia, thầy uống một ly nước ép hoặc cà phê là được rồi."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "好！那我们先一起唱中文生日歌，再吃蛋糕，最后用相机拍一张合照！",
+          "py": "Hǎo! Nà wǒmen xiān yìqǐ chàng Zhōngwén shēngrì gē, zài chī dàngāo, zuìhòu yòng xiàngjī pāi yì zhāng hézhào!",
+          "vi": "Vâng! Vậy chúng ta cùng hát bài sinh nhật tiếng Trung trước, rồi ăn bánh kem, cuối cùng chụp chung một bức ảnh nhé!"
+        },
+        {
+          "sp": "李文",
+          "zh": "来，咪咪也坐到中间来！一、二、三——生日快乐！",
+          "py": "Lái, Mīmī yě zuò dào zhōngjiān lái! Yī, èr, sān — shēngrì kuàilè!",
+          "vi": "Nào, Mimi cũng ngồi vào giữa nào! Một, hai, ba — Chúc mừng sinh nhật!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "王老师送给玛丽什么生日礼物？(Thầy Vương tặng Mary quà sinh nhật gì?)",
+          "opts": [
+            "一块白色手表",
+            "一本中文故事书",
+            "一只小猫"
+          ],
+          "ans": 1
+        },
+        {
+          "q": "李文送给玛丽什么礼物？(Lý Văn tặng Mary món quà gì?)",
+          "opts": [
+            "一块白色的手表",
+            "一件红衣服",
+            "一台电脑"
+          ],
+          "ans": 0
+        },
+        {
+          "q": "王老师为什么不喝啤酒？(Tại sao Thầy Vương không uống bia?)",
+          "opts": [
+            "因为生病了",
+            "因为一会儿还要开车回家",
+            "因为没有啤酒"
+          ],
+          "ans": 1
+        }
+      ],
+      "vocab": [
+        {
+          "hanzi": "日",
+          "pinyin": "rì",
+          "pos": "n.",
+          "vi": "ngày (văn viết)",
+          "source": "Giáo trình Bài 5"
+        },
+        {
+          "hanzi": "哭",
+          "pinyin": "kū",
+          "pos": "v.",
+          "vi": "khóc",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "欢迎",
+          "pinyin": "huānyíng",
+          "pos": "v.",
+          "vi": "hoan nghênh, chào đón",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "进",
+          "pinyin": "jìn",
+          "pos": "v.",
+          "vi": "vào, bước vào",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "帽子",
+          "pinyin": "màozi",
+          "pos": "n.",
+          "vi": "cái mũ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "热情",
+          "pinyin": "rèqíng",
+          "pos": "adj.",
+          "vi": "nhiệt tình",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "咖啡",
+          "pinyin": "kāfēi",
+          "pos": "n.",
+          "vi": "cà phê",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "啤酒",
+          "pinyin": "píjiǔ",
+          "pos": "n.",
+          "vi": "bia",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "牛肉",
+          "pinyin": "niúròu",
+          "pos": "n.",
+          "vi": "thịt bò",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "鱼",
+          "pinyin": "yú",
+          "pos": "n.",
+          "vi": "cá",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "香蕉",
+          "pinyin": "xiāngjiāo",
+          "pos": "n.",
+          "vi": "chuối",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "蛋糕",
+          "pinyin": "dàngāo",
+          "pos": "n.",
+          "vi": "bánh kem, bánh ngọt",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "生日",
+          "pinyin": "shēngrì",
+          "pos": "n.",
+          "vi": "sinh nhật",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "手表",
+          "pinyin": "shǒubiǎo",
+          "pos": "n.",
+          "vi": "đồng hồ đeo tay",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "送",
+          "pinyin": "sòng",
+          "pos": "v.",
+          "vi": "tặng, tiễn, giao",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "笑",
+          "pinyin": "xiào",
+          "pos": "v.",
+          "vi": "cười",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "对不起",
+          "pinyin": "duìbuqǐ",
+          "pos": "v.",
+          "vi": "xin lỗi",
+          "source": "Giáo trình Bài 2"
+        },
+        {
+          "hanzi": "姐姐",
+          "pinyin": "jiějie",
+          "pos": "n.",
+          "vi": "chị gái",
+          "source": "Giáo trình Bài 3"
+        },
+        {
+          "hanzi": "星期日",
+          "pinyin": "Xīngqīrì",
+          "pos": "n.",
+          "vi": "Chủ Nhật",
+          "source": "Giáo trình Bài 5"
+        },
+        {
+          "hanzi": "电视",
+          "pinyin": "diànshì",
+          "pos": "n.",
+          "vi": "tivi",
+          "source": "Giáo trình Bài 9"
+        },
+        {
+          "hanzi": "售货员",
+          "pinyin": "shòuhuòyuán",
+          "pos": "n.",
+          "vi": "nhân viên bán hàng",
+          "source": "Giáo trình Bài 10"
+        },
+        {
+          "hanzi": "哪里",
+          "pinyin": "nǎlǐ",
+          "pos": "pron.",
+          "vi": "ở đâu, chỗ nào",
+          "source": "Giáo trình Bài 11"
+        },
+        {
+          "hanzi": "服务员",
+          "pinyin": "fúwùyuán",
+          "pos": "n.",
+          "vi": "nhân viên phục vụ",
+          "source": "Giáo trình Bài 13"
+        },
+        {
+          "hanzi": "不要",
+          "pinyin": "búyào",
+          "pos": "adv.",
+          "vi": "đừng, không cần",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "听见",
+          "pinyin": "tīngjiàn",
+          "pos": "v.",
+          "vi": "nghe thấy",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "中学",
+          "pinyin": "zhōngxué",
+          "pos": "n.",
+          "vi": "trường trung học",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "毛",
+          "pinyin": "máo",
+          "pos": "m.",
+          "vi": "hào (1/10 tệ)",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "座位",
+          "pinyin": "zuòwèi",
+          "pos": "n.",
+          "vi": "chỗ ngồi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "冰箱",
+          "pinyin": "bīngxiāng",
+          "pos": "n.",
+          "vi": "tủ lạnh",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "但是",
+          "pinyin": "dànshì",
+          "pos": "conj.",
+          "vi": "nhưng mà",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "可爱",
+          "pinyin": "kě'ài",
+          "pos": "adj.",
+          "vi": "đáng yêu",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "丈夫",
+          "pinyin": "zhàngfu",
+          "pos": "n.",
+          "vi": "chồng",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "妻子",
+          "pinyin": "qīzi",
+          "pos": "n.",
+          "vi": "vợ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "放",
+          "pinyin": "fàng",
+          "pos": "v.",
+          "vi": "đặt, để",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "洗",
+          "pinyin": "xǐ",
+          "pos": "v.",
+          "vi": "rửa, giặt",
+          "source": "HSK1 3.0+"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "act": "Chặng 4 · Bốn Mùa & Chuyến Đi Xa",
+      "location_zh": "北京地铁站与西安之旅",
+      "location_vi": "Ga tàu điện ngầm & Khởi hành đi Tây An",
+      "prototype_id": null,
+      "is_prototype": false,
+      "title_zh": "坐地铁出发，下一站西安！",
+      "title_py": "Zuò dìtiě chūfā, xià yí zhàn Xī'ān!",
+      "title_vi": "Lên tàu điện ngầm khởi hành — Trạm tiếp theo: Tây An!",
+      "story_bridge": "Khép lại năm học đầu tiên đầy kỷ niệm (và gửi mèo Mimi nhờ Thầy Vương chăm giúp vài hôm), Lý Văn cùng Mary kéo vali đi tàu điện ngầm ra ga lớn bắt đầu chuyến du lịch Tây An!",
+      "popup_scene": "Sa bàn bản đồ gấp nổi mở rộng toàn cảnh: Ngã tư đường phố, Ga tàu điện ngầm với đoàn tàu giấy trượt trên rãnh cắt, Ngân hàng đối diện Bưu điện và Khách sạn phía xa.",
+      "interaction_design": "Kéo đoàn tàu điện ngầm giấy trượt qua 3 trạm từ 路口 → 地铁站 → 银行对面 để ghép câu chỉ đường 从……往左边走 & phương vị đối chiếu 对面 / 旁边.",
+      "grammar_focus": [
+        "Giới từ khoảng cách & xuất phát 从…… / 离……",
+        "Phương vị đối chiếu 对面 / 旁边 / 左边 / 右边",
+        "Câu ghép đẳng lập ……，还/也……"
+      ],
+      "pull_tab": {
+        "label": "Lẫy giấy Chỉ đường & Khoảng cách (从 / 离 / 对面)",
+        "states": [
+          {
+            "mode": "Khoảng cách (离)",
+            "zh": "火车站 [离] 这儿有点儿远，我们坐地铁去。",
+            "py": "Huǒchēzhàn lí zhèr yǒudiǎnr yuǎn, wǒmen zuò dìtiě qù.",
+            "vi": "Ga tàu hỏa cách đây hơi xa, chúng ta đi tàu điện ngầm tới đó.",
+            "note": "A + 离 + B + 远/近 dùng để nói khoảng cách giữa hai nơi."
+          },
+          {
+            "mode": "Chỉ hướng (从…对面)",
+            "zh": "[从] 这个路口往左走，宾馆就在银行 [对面]。",
+            "py": "Cóng zhège lùkǒu wǎng zuǒ zǒu, bīnguǎn jiù zài yínháng duìmiàn.",
+            "vi": "Từ ngã tư này rẽ trái, khách sạn nằm ngay đối diện ngân hàng.",
+            "note": "从 chỉ điểm xuất phát; 对面 chỉ vị trí đối diện."
+          }
+        ]
+      },
+      "scene_props": [
+        {
+          "zh": "地铁",
+          "py": "dìtiě",
+          "vi": "tàu điện ngầm"
+        },
+        {
+          "zh": "行李",
+          "py": "xíngli",
+          "vi": "hành lý"
+        },
+        {
+          "zh": "地图",
+          "py": "dìtú",
+          "vi": "bản đồ"
+        },
+        {
+          "zh": "宾馆",
+          "py": "bīnguǎn",
+          "vi": "khách sạn"
+        }
+      ],
+      "lines": [
+        {
+          "sp": "玛丽",
+          "zh": "李文，我们已经把小猫咪咪送到王老师家了，现在怎么去火车站坐火车去西安？",
+          "py": "Lǐ Wén, wǒmen yǐjīng bǎ xiǎo māo Mīmī sòng dào Wáng lǎoshī jiā le, xiànzài zěnme qù huǒchēzhàn zuò huǒchē qù Xī'ān?",
+          "vi": "Lý Văn ơi, tụi mình đã gửi mèo Mimi sang nhà thầy Vương rồi, giờ đi ra ga tàu hỏa để đi Tây An bằng cách nào?"
+        },
+        {
+          "sp": "李文",
+          "zh": "火车站离这儿有点儿远，而且我们带着两个大行李包，坐地铁比坐公共汽车快多了！",
+          "py": "Huǒchēzhàn lí zhèr yǒudiǎnr yuǎn, érqiě wǒmen dài zhe liǎng gè dà xíngli bāo, zuò dìtiě bǐ zuò gōnggòng qìchē kuài duō le!",
+          "vi": "Ga tàu hỏa cách đây hơi xa, hơn nữa tụi mình mang 2 túi hành lý lớn, đi tàu điện ngầm nhanh hơn xe buýt nhiều!"
+        },
+        {
+          "sp": "玛丽",
+          "zh": "我看一下手机地图！从前面这个路口往左边走两分钟，就是地铁站！",
+          "py": "Wǒ kàn yíxià shǒujī dìtú! Cóng qiánmian zhège lùkǒu wǎng zuǒbian zǒu liǎng fēnzhōng, jiù shì dìtiězhàn!",
+          "vi": "Để mình xem bản đồ trên điện thoại! Từ ngã tư phía trước rẽ trái đi bộ 2 phút là tới ga tàu điện ngầm!"
+        },
+        {
+          "sp": "李文",
+          "zh": "哇，玛丽现在看中文地图一点儿问题都没有了！地铁票四块钱一张，我们坐五站就到。",
+          "py": "Wa, Mǎlì xiànzài kàn Zhōngwén dìtú yìdiǎnr wèntí dōu méiyǒu le! Dìtiěpiào sì kuài qián yì zhāng, wǒmen zuò wǔ zhàn jiù dào.",
+          "vi": "Oa, giờ Mary đọc bản đồ tiếng Trung không chút khó khăn nào luôn! Vé tàu điện ngầm 4 tệ một vé, mình đi 5 trạm là tới."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "我带好护照和火车票了。到了西安以后，我们预订的宾馆在哪儿？",
+          "py": "Wǒ dài hǎo hùzhào hé huǒchēpiào le. Dào le Xī'ān yǐhòu, wǒmen yùdìng de bīnguǎn zài nǎr?",
+          "vi": "Mình mang đủ hộ chiếu và vé tàu hỏa rồi. Tới Tây An xong, khách sạn tụi mình đặt nằm ở đâu nhỉ?"
+        },
+        {
+          "sp": "李文",
+          "zh": "那家宾馆就在中国银行的对面、邮局的旁边，离市中心非常近，吃东西特别方便。",
+          "py": "Nà jiā bīnguǎn jiù zài Zhōngguó Yínháng de duìmiàn, yóujú de pángbiān, lí shìzhōngxīn fēicháng jìn, chī dōngxi tèbié fāngbiàn.",
+          "vi": "Khách sạn đó ở ngay đối diện Ngân hàng Trung Quốc, bên cạnh bưu điện, rất gần trung tâm thành phố nên ăn uống tiện lắm."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "这一年我在北京认识了王老师和你，学会了说汉语，还爱上了中国菜！",
+          "py": "Zhè yì nián wǒ zài Běijīng rènshi le Wáng lǎoshī hé nǐ, xuéhuì le shuō Hànyǔ, hái ài shang le Zhōngguó cài!",
+          "vi": "Một năm qua ở Bắc Kinh mình đã được quen thầy Vương và bạn, học biết nói tiếng Hán, lại còn phải lòng món ăn Trung Quốc nữa!"
+        },
+        {
+          "sp": "李文",
+          "zh": "我也很高兴有你这个好朋友！走吧，我们都爱北京，现在一起去看看美丽的西安！",
+          "py": "Wǒ yě hěn gāoxìng yǒu nǐ zhège hǎo péngyou! Zǒu ba, wǒmen dōu ài Běijīng, xiànzài yìqǐ qù kànkan měilì de Xī'ān!",
+          "vi": "Mình cũng rất vui khi có người bạn tốt như bạn! Đi thôi, chúng ta đều yêu Bắc Kinh, và giờ cùng đi ngắm Tây An tươi đẹp nào!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "去西安旅游以前，他们把小猫咪咪送到谁家了？(Trước khi đi Tây An, họ gửi mèo Mimi ở nhà ai?)",
+          "opts": [
+            "胡医生家",
+            "王老师家",
+            "饭店里"
+          ],
+          "ans": 1
+        },
+        {
+          "q": "他们为什么选择坐地铁去火车站？(Tại sao họ chọn đi tàu điện ngầm ra ga tàu hỏa?)",
+          "opts": [
+            "因为带着大行李包，坐地铁更快",
+            "因为没有公共汽车",
+            "因为地铁不要钱"
+          ],
+          "ans": 0
+        },
+        {
+          "q": "他们在西安预订的宾馆在哪儿？(Khách sạn họ đặt ở Tây An nằm ở đâu?)",
+          "opts": [
+            "机场里边",
+            "中国银行的对面、邮局的旁边",
+            "学校后边"
+          ],
+          "ans": 1
+        }
+      ],
+      "vocab": [
+        {
+          "hanzi": "火车",
+          "pinyin": "huǒchē",
+          "pos": "n.",
+          "vi": "tàu hỏa",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "车站",
+          "pinyin": "chēzhàn",
+          "pos": "n.",
+          "vi": "bến xe, nhà ga",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "公共汽车",
+          "pinyin": "gōnggòng qìchē",
+          "pos": "n.",
+          "vi": "xe buýt",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "地铁",
+          "pinyin": "dìtiě",
+          "pos": "n.",
+          "vi": "tàu điện ngầm",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "路口",
+          "pinyin": "lùkǒu",
+          "pos": "n.",
+          "vi": "ngã tư, giao lộ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "远",
+          "pinyin": "yuǎn",
+          "pos": "adj.",
+          "vi": "xa",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "票",
+          "pinyin": "piào",
+          "pos": "n.",
+          "vi": "vé (xem phim, tàu xe)",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "左边",
+          "pinyin": "zuǒbian",
+          "pos": "n.",
+          "vi": "bên trái",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "对面",
+          "pinyin": "duìmiàn",
+          "pos": "n.",
+          "vi": "đối diện",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "银行",
+          "pinyin": "yínháng",
+          "pos": "n.",
+          "vi": "ngân hàng",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "邮局",
+          "pinyin": "yóujú",
+          "pos": "n.",
+          "vi": "bưu điện",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "宾馆",
+          "pinyin": "bīnguǎn",
+          "pos": "n.",
+          "vi": "khách sạn",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "护照",
+          "pinyin": "hùzhào",
+          "pos": "n.",
+          "vi": "hộ chiếu",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "行李",
+          "pinyin": "xíngli",
+          "pos": "n.",
+          "vi": "hành lý",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "地图",
+          "pinyin": "dìtú",
+          "pos": "n.",
+          "vi": "bản đồ",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "离",
+          "pinyin": "lí",
+          "pos": "prep.",
+          "vi": "cách (khoảng cách)",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "没关系",
+          "pinyin": "méi guānxi",
+          "pos": "phr.",
+          "vi": "không sao đâu",
+          "source": "Giáo trình Bài 2"
+        },
+        {
+          "hanzi": "女朋友",
+          "pinyin": "nǚpéngyou",
+          "pos": "n.",
+          "vi": "bạn gái",
+          "source": "Giáo trình Bài 3"
+        },
+        {
+          "hanzi": "上班",
+          "pinyin": "shàngbān",
+          "pos": "v.",
+          "vi": "đi làm",
+          "source": "Giáo trình Bài 7"
+        },
+        {
+          "hanzi": "读书",
+          "pinyin": "dúshū",
+          "pos": "v.",
+          "vi": "đọc sách, đi học",
+          "source": "Giáo trình Bài 9"
+        },
+        {
+          "hanzi": "大学",
+          "pinyin": "dàxué",
+          "pos": "n.",
+          "vi": "đại học",
+          "source": "Giáo trình Bài 11"
+        },
+        {
+          "hanzi": "那里",
+          "pinyin": "nàlǐ",
+          "pos": "pron.",
+          "vi": "ở đó, chỗ kia",
+          "source": "Giáo trình Bài 11"
+        },
+        {
+          "hanzi": "卖",
+          "pinyin": "mài",
+          "pos": "v.",
+          "vi": "bán",
+          "source": "Giáo trình Bài 13"
+        },
+        {
+          "hanzi": "明年",
+          "pinyin": "míngnián",
+          "pos": "n.",
+          "vi": "năm sau",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "小学",
+          "pinyin": "xiǎoxué",
+          "pos": "n.",
+          "vi": "trường tiểu học",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "中学生",
+          "pinyin": "zhōngxuéshēng",
+          "pos": "n.",
+          "vi": "học sinh trung học",
+          "source": "Giáo trình Bài 14"
+        },
+        {
+          "hanzi": "回答",
+          "pinyin": "huídá",
+          "pos": "v./n.",
+          "vi": "trả lời",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "电视机",
+          "pinyin": "diànshìjī",
+          "pos": "n.",
+          "vi": "máy tivi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "裤子",
+          "pinyin": "kùzi",
+          "pos": "n.",
+          "vi": "cái quần",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "当然",
+          "pinyin": "dāngrán",
+          "pos": "adv.",
+          "vi": "tất nhiên",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "鞋",
+          "pinyin": "xié",
+          "pos": "n.",
+          "vi": "giày",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "记者",
+          "pinyin": "jìzhě",
+          "pos": "n.",
+          "vi": "phóng viên",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "年轻",
+          "pinyin": "niánqīng",
+          "pos": "adj.",
+          "vi": "trẻ tuổi",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "长",
+          "pinyin": "cháng",
+          "pos": "adj.",
+          "vi": "dài",
+          "source": "HSK1 3.0+"
+        },
+        {
+          "hanzi": "语言",
+          "pinyin": "yǔyán",
+          "pos": "n.",
+          "vi": "ngôn ngữ",
+          "source": "HSK1 3.0+"
+        }
+      ]
+    }
+  ]
+}
