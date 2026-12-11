@@ -1,38 +1,38 @@
 {
-  "story_title_zh": "北京一年 · 立体纸艺故事书",
-  "story_title_vi": "Một Năm Ở Bắc Kinh — Sách Pop-up Cắt Giấy Tương Tác",
+  "story_title_zh": "我在北京 · 立体纸艺探索书",
+  "story_title_vi": "Tôi Ở Bắc Kinh — Game Sách Pop-up Đi Cảnh HSK 1",
   "total_vocab": 537,
   "cast": [
     {
-      "id": "liwen",
-      "name_zh": "李文",
-      "name_py": "Lǐ Wén",
-      "name_vi": "Lý Văn",
-      "role": "Sinh viên đại học 22 tuổi ở Bắc Kinh — chăm chỉ, biết làm sủi cảo, chủ của mèo Mimi.",
+      "id": "player",
+      "name_zh": "我 (你)",
+      "name_py": "Wǒ (Nǐ)",
+      "name_vi": "Bạn (Người chơi)",
+      "role": "Nhân vật chính do bạn điều khiển bước đi (← → / A D / chạm đất) để gặp gỡ mọi người và tương tác đồ vật.",
       "color": "#2b5b84"
-    },
-    {
-      "id": "mali",
-      "name_zh": "玛丽",
-      "name_py": "Mǎlì",
-      "name_vi": "Mary",
-      "role": "Lưu học sinh người Pháp học cùng lớp — tò mò, mê chụp ảnh và khám phá Bắc Kinh.",
-      "color": "#c84b31"
     },
     {
       "id": "wang",
       "name_zh": "王老师",
       "name_py": "Wáng lǎoshī",
       "name_vi": "Thầy Vương",
-      "role": "Thầy dạy tiếng Hán ấm áp, vui tính, đồng hành cùng hai bạn suốt năm học.",
+      "role": "Thầy dạy tiếng Hán — khi bạn đi tới trước mặt thầy, thầy sẽ chào và hướng dẫn bạn.",
       "color": "#3d6b52"
+    },
+    {
+      "id": "mali",
+      "name_zh": "玛丽",
+      "name_py": "Mǎlì",
+      "name_vi": "Mary",
+      "role": "Cô bạn người Pháp cùng lớp — bạn có thể đi tới chỗ Mary trước hoặc sau khi gặp thầy!",
+      "color": "#c84b31"
     },
     {
       "id": "mimi",
       "name_zh": "小猫咪咪",
       "name_py": "Xiǎo māo Mīmī",
-      "name_vi": "Mèo nhỏ Mimi",
-      "role": "Chú mèo vàng 2 tuổi tinh nghịch trong phòng Lý Văn, chuyên nhảy bàn và trốn hộp giấy.",
+      "name_vi": "Mèo Mimi",
+      "role": "Chú mèo vàng tinh nghịch trong phòng trọ, hay trốn trong hộp và nhảy lên bàn.",
       "color": "#d9822b"
     }
   ],
@@ -44,12 +44,12 @@
       "location_vi": "Lớp học Đại học Bắc Kinh",
       "prototype_id": "globe",
       "is_prototype": true,
-      "title_zh": "王老师教室里的新同学",
+      "title_zh": "走进王老师的教室",
       "title_py": "Wáng lǎoshī jiàoshì li de xīn tóngxué",
-      "title_vi": "Người bạn mới trong lớp Thầy Vương",
-      "story_bridge": "Mở đầu hành trình: Ngày khai giảng mùa thu ở Bắc Kinh, Lý Văn bước vào lớp của Thầy Vương và ngồi cạnh cô bạn người Pháp Mary.",
+      "title_vi": "Bước vào lớp học Thầy Vương (Tự điều khiển đi chào)",
+      "story_bridge": "Bạn vừa đặt chân tới Đại học Bắc Kinh! Hãy điều khiển nhân vật của bạn bước đi trong lớp: tới gặp Thầy Vương trước hay làm quen Mary trước đều được — hội thoại sẽ tự đổi theo bước chân của bạn!",
       "popup_scene": "Cổng trường & lớp học cắt giấy 3 lớp: bảng đen của Thầy Vương ở hậu cảnh, bàn gỗ có Quả địa cầu giấy ở trung cảnh, Lý Văn và Mary bật dậy ở tiền cảnh.",
-      "interaction_design": "Xoay Quả địa cầu giấy chọn quốc gia (中国 / 法国 / 泰国) để đổi câu giới thiệu quốc tịch + kéo Lẫy giấy (Pull-tab) để gập/mở chữ 不 và 吗？",
+      "interaction_design": "Dùng phím ← → (hoặc A / D, hoặc bấm trực tiếp lên sàn giấy) để điều khiển nhân vật đi gặp Thầy Vương, Mary và xoay Quả địa cầu giấy.",
       "grammar_focus": [
         "Trật tự câu S + V + O",
         "Câu chữ 是 / 不是",
@@ -442,6 +442,88 @@
           "vi": "năm nay",
           "source": "Giáo trình Bài 4"
         }
+      ],
+      "exploration_nodes": [
+        {
+          "id": "wang",
+          "x_pct": 18,
+          "label_zh": "王老师",
+          "label_vi": "Thầy Vương",
+          "first_talk": [
+            {
+              "sp": "王老师",
+              "zh": "同学，你好！欢迎来到我们的汉语班。我是王老师！",
+              "py": "Tóngxué, nǐ hǎo! Huānyíng lái dào wǒmen de Hànyǔ bān. Wǒ shì Wáng lǎoshī!",
+              "vi": "Chào em! Chào mừng em đến với lớp tiếng Hán. Thầy là thầy Vương!"
+            },
+            {
+              "sp": "我",
+              "zh": "王老师，您好！我是新来的学生，很高兴认识您！",
+              "py": "Wáng lǎoshī, nín hǎo! Wǒ shì xīn lái de xuésheng, hěn gāoxìng rènshi nín!",
+              "vi": "Em chào thầy Vương ạ! Em là học sinh mới, rất vui được gặp thầy!"
+            },
+            {
+              "sp": "王老师",
+              "zh": "请坐！那边还有一位法国同学叫玛丽，你也过去打个招呼吧。",
+              "py": "Qǐng zuò! Nàbiān hái yǒu yí wèi Fǎguó tóngxué jiào Mǎlì, nǐ yě guòqù dǎ gè zhāohu ba.",
+              "vi": "Mời em ngồi! Đằng kia còn có một bạn người Pháp tên là Mary, em cũng qua chào bạn ấy nhé."
+            }
+          ],
+          "after_other_talk": [
+            {
+              "sp": "我",
+              "zh": "王老师，您好！刚才我已经认识玛丽同学了。",
+              "py": "Wáng lǎoshī, nín hǎo! Gāngcái wǒ yǐjīng rènshi Mǎlì tóngxué le.",
+              "vi": "Em chào thầy Vương ạ! Vừa nãy em đã làm quen với bạn Mary rồi ạ."
+            },
+            {
+              "sp": "王老师",
+              "zh": "太好了！以后你们就是同桌，一起加油学习汉语吧！",
+              "py": "Tài hǎo le! Yǐhòu nǐmen jiù shì tóngzhuō, yìqǐ jiāyóu xuéxí Hànyǔ ba!",
+              "vi": "Tốt quá! Từ giờ hai em là bạn cùng bàn, cùng cố gắng học tiếng Hán nhé!"
+            }
+          ]
+        },
+        {
+          "id": "mali",
+          "x_pct": 78,
+          "label_zh": "玛丽",
+          "label_vi": "Bạn Mary",
+          "first_talk": [
+            {
+              "sp": "我",
+              "zh": "你好！我是新同学，请问你叫什么名字？",
+              "py": "Nǐ hǎo! Wǒ shì xīn tóngxué, qǐngwèn nǐ jiào shénme míngzi?",
+              "vi": "Chào bạn! Mình là học sinh mới, xin hỏi bạn tên là gì?"
+            },
+            {
+              "sp": "玛丽",
+              "zh": "你好！我叫玛丽，我是法国人。你呢？",
+              "py": "Nǐ hǎo! Wǒ jiào Mǎlì, wǒ shì Fǎguórén. Nǐ ne?",
+              "vi": "Chào bạn! Mình tên là Mary, mình là người Pháp. Còn bạn?"
+            },
+            {
+              "sp": "我",
+              "zh": "很高兴认识你！前面那位是王老师吗？我们一起过去吧！",
+              "py": "Hěn gāoxìng rènshi nǐ! Qiánmian nà wèi shì Wáng lǎoshī ma? Wǒmen yìqǐ guòqù ba!",
+              "vi": "Rất vui được quen bạn! Vị phía trước là thầy Vương phải không? Mình cùng qua chào thầy nhé!"
+            }
+          ],
+          "after_other_talk": [
+            {
+              "sp": "玛丽",
+              "zh": "你好！刚才我看见你和王老师说话了，请问你叫什么名字？",
+              "py": "Nǐ hǎo! Gāngcái wǒ kànjiàn nǐ hé Wáng lǎoshī shuōhuà le, qǐngwèn nǐ jiào shénme míngzi?",
+              "vi": "Chào bạn! Vừa nãy mình thấy bạn nói chuyện với thầy Vương, cho hỏi bạn tên là gì?"
+            },
+            {
+              "sp": "我",
+              "zh": "你好玛丽！很高兴认识你，我是王老师班上的新同学！",
+              "py": "Nǐ hǎo Mǎlì! Hěn gāoxìng rènshi nǐ, wǒ shì Wáng lǎoshī bānshang de xīn tóngxué!",
+              "vi": "Chào Mary! Rất vui được quen bạn, mình là học sinh mới lớp thầy Vương!"
+            }
+          ]
+        }
       ]
     },
     {
@@ -454,7 +536,7 @@
       "title_zh": "本子里的家人照片",
       "title_py": "Běnzi li de jiārén zhàopiàn",
       "title_vi": "Tấm ảnh gia đình kẹp trong trang vở",
-      "story_bridge": "Tan buổi học đầu tiên, Mary nhìn thấy tấm ảnh gia đình kẹp trong vở của Lý Văn (có cả một chú mèo nhỏ!), hai bạn liền kể cho nhau nghe về người thân.",
+      "story_bridge": "Rời lớp học, bạn bước ra hành lang ký túc xá và xem tấm ảnh gia đình cùng Mary.",
       "popup_scene": "Khung ảnh gia đình bằng giấy gấp mở ra như album nổi 3D: bố, mẹ, anh trai, em gái Lý Văn và bóng dáng chú mèo nhỏ ở góc ảnh.",
       "interaction_design": "Lật từng nhân vật giấy trong khung ảnh gia đình để đếm số nhân khẩu (口 / 个) và phân biệt 二十岁 (số đếm) với 两个孩子 (dùng 两 trước lượng từ).",
       "grammar_focus": [
@@ -848,7 +930,7 @@
       "title_zh": "星期天的饺子之约",
       "title_py": "Xīngqītiān de jiǎozi zhī yuē",
       "title_vi": "Lời hẹn làm sủi cảo ngày Chủ Nhật",
-      "story_bridge": "Nghe Mary nói nhớ bữa cơm gia đình và muốn gặp chú mèo Mimi, Lý Văn xem tờ lịch tháng 10 rồi mời Mary Chủ Nhật này tới nhà cùng gói sủi cảo.",
+      "story_bridge": "Bạn đi tới chiếc ghế đá sân trường, xem lịch tháng 10 và hẹn Mary Chủ Nhật gói sủi cảo.",
       "popup_scene": "Cuốn lịch bàn bằng giấy lật từng tờ ngày tháng (十月八号 · 星期天) bên cạnh khay bánh sủi cảo và bát mì sợi bằng giấy cắt.",
       "interaction_design": "Lật tờ lịch giấy chọn Tháng (月) → Ngày (号) → Thứ (星期) theo đúng trật tự từ lớn đến nhỏ của tiếng Trung + bật/tắt kỹ năng 会 / 不会.",
       "grammar_focus": [
@@ -1241,7 +1323,7 @@
       "title_zh": "坐出租车去超市买东西",
       "title_py": "Zuò chūzūchē qù chāoshì mǎi dōngxi",
       "title_vi": "Đi taxi ra siêu thị mua nguyên liệu",
-      "story_bridge": "Sáng Chủ Nhật đúng hẹn, Lý Văn và Mary cùng bắt taxi đến siêu thị lớn mua rau, trứng, sữa và bánh mì để chuẩn bị bữa sủi cảo.",
+      "story_bridge": "Sáng Chủ Nhật, bạn bước lên chiếc xe taxi vàng để cùng Mary ra siêu thị mua đồ.",
       "popup_scene": "Chiếc xe taxi vàng bằng giấy trượt trên con đường gấp nếp dẫn tới tòa siêu thị dựng nổi với xe đẩy hàng đầy sữa, trứng, bánh bao.",
       "interaction_design": "Chọn phương tiện giấy (出租车 / 公共汽车 / 自行车) gắn vào trước động từ 去超市买东西 để lắp câu liên động đúng thứ tự.",
       "grammar_focus": [
@@ -1634,7 +1716,7 @@
       "title_zh": "晚上六点半下班去看电影",
       "title_py": "Wǎnshang liù diǎn bàn xiàbān qù kàn diànyǐng",
       "title_vi": "6 giờ rưỡi tối tan làm đi xem phim",
-      "story_bridge": "Nhờ đã lưu số điện thoại ở siêu thị, chiều thứ Sáu Mary gọi cho Lý Văn (đang làm thêm ở hiệu sách trường) để rủ tối nay ăn tối rồi đi xem phim.",
+      "story_bridge": "Chiều thứ Sáu, bạn đi qua tháp đồng hồ, ghé Nhà hàng Tây An rồi tới Rạp chiếu phim.",
       "popup_scene": "Mặt tiền Rạp chiếu phim cổ điển và Nhà hàng Tây An dựng nổi dưới bầu trời hoàng hôn giấy, phía trên có tháp đồng hồ điểm 6:30.",
       "interaction_design": "Xoay kim đồng hồ giấy qua các mốc 5:10 tan học → 6:30 tan làm → 7:30 xem phim để thấy vị trí trạng ngữ thời gian trong câu.",
       "grammar_focus": [
@@ -2028,7 +2110,7 @@
       "title_zh": "房间里调皮的小猫咪咪",
       "title_py": "Fángjiān li tiáopí de xiǎo māo Mīmī",
       "title_vi": "Chú mèo Mimi tinh nghịch trong phòng",
-      "story_bridge": "Hôm sau Mary ghé phòng Lý Văn mượn cuốn sách tiếng Trung để đọc thêm về bộ phim tối qua, nhưng chú mèo Mimi cứ chạy trốn khắp phòng bắt hai bạn đi tìm!",
+      "story_bridge": "Bạn bước vào căn phòng của mình và đi tìm chú mèo Mimi đang trốn khắp nơi!",
       "popup_scene": "Căn phòng cắt giấy dựng nổi gồm Cửa sổ nhìn ra vườn cây, Chiếc bàn gỗ có máy tính & sách, Chiếc ghế, Hộp giấy mở nắp và Chú mèo Mimi gắn lò xo.",
       "interaction_design": "Kéo-thả chú mèo giấy Mimi đặt lên mặt bàn (桌子上), chui xuống gầm bàn (桌子下边), nhảy vào hộp (盒子里), lên ghế (椅子上) hoặc ra ngoài cửa sổ (窗户外面) — cả 2 mẫu câu 在 và 有 tự đổi tức thì!",
       "grammar_focus": [
@@ -2422,7 +2504,7 @@
       "title_zh": "王老师的唱歌课和公园散步",
       "title_py": "Wáng lǎoshī de chànggē kè hé gōngyuán sànbù",
       "title_vi": "Tiết học hát của Thầy Vương và buổi chiều công viên",
-      "story_bridge": "Đầu tuần mới, Lý Văn và Mary háo hức lên trường vì Thầy Vương có một tiết học đặc biệt: học tiếng Trung qua bài hát, rồi chiều cả hai ra công viên trước cổng trường.",
+      "story_bridge": "Bạn tới lớp học hát của Thầy Vương rồi dạo bước ra công viên trước cổng trường.",
       "popup_scene": "Bên trái trang sách là bục giảng của Thầy Vương với khuông nhạc giấy bay lên; bên phải là cổng công viên có ghế gỗ, cây xanh và chú chó nhỏ.",
       "interaction_design": "Sắp xếp các mảnh ghép thẻ giấy [Chủ ngữ] + [Thời gian] + [在 + Địa điểm] + [Động từ] vào rãnh giấy trên trang sách; nếu đặt Địa điểm trước Thời gian thẻ sẽ nảy ra nhắc sửa!",
       "grammar_focus": [
@@ -2815,7 +2897,7 @@
       "title_zh": "这儿的苹果真便宜！",
       "title_py": "Zhèr de píngguǒ zhēn piányi!",
       "title_vi": "Táo ở đây rẻ thật đấy!",
-      "story_bridge": "Dạo công viên và tập hát xong, trên đường về Lý Văn và Mary ghé sạp trái cây & cửa hàng tạp hóa bên cạnh công viên để mua táo, cốc uống trà và xem áo ấm.",
+      "story_bridge": "Từ công viên về, bạn ghé sạp táo (cân thử táo rơi!) và tiệm quần áo bên đường.",
       "popup_scene": "Sạp hàng mái sọc đỏ-trắng dựng nổi với Giỏ táo đỏ, Chiếc cân đĩa lò xo bằng giấy có kim quay, Kệ cốc sứ (20块) và Chiếc áo khoác mùa đông treo cao (200块).",
       "interaction_design": "Thả từng quả táo giấy rơi xuống Đĩa cân lò xo ('Newton Táo'): cân nhún xuống, kim quay số 斤, bảng giá nhân 5块钱, và khi có 2 quả táo mảnh giấy 二 tự lật thành 两! Bấm vào áo 200块 để bật câu 太贵了！",
       "grammar_focus": [
@@ -3209,7 +3291,7 @@
       "title_zh": "昨天下雪了，多穿一件衣服",
       "title_py": "Zuótiān xià xuě le, duō chuān yí jiàn yīfu",
       "title_vi": "Hôm qua tuyết rơi rồi, mặc thêm áo ấm nhé",
-      "story_bridge": "Lẽ ra Mary nên mua chiếc áo ấm hôm trước! Đêm qua Bắc Kinh bất ngờ đổ tuyết đầu mùa lạnh buốt khiến Mary bị cảm nhẹ, Lý Văn và Thầy Vương liền hỏi thăm.",
+      "story_bridge": "Ngoài cửa sổ tuyết đầu mùa rơi trắng xóa — bạn kiểm tra nhiệt kế và mang áo ấm cho Mary.",
       "popup_scene": "Khung cửa sổ Bắc Kinh phủ tuyết giấy trắng xóa, bên trái là Đồng hồ giấy xoay kim, bên phải là Cột nhiệt kế trượt (-5°C đến 30°C) và chiếc áo khoác ấm treo trên móc.",
       "interaction_design": "Xoay kim Đồng hồ giấy để đổi hoạt động trong ngày (正在上课 / 下班了) + Kéo Nhiệt kế giấy xuống dưới 0°C để gọi tuyết giấy rơi (下雪了！太冷了！) rồi kéo chiếc áo ấm mặc cho nhân vật + Lẫy gạt 了 vs 没!",
       "grammar_focus": [
@@ -3603,7 +3685,7 @@
       "title_zh": "请给我一杯热茶，大兴机场见！",
       "title_py": "Qǐng gěi wǒ yì bēi rè chá, Dàxīng Jīchǎng jiàn!",
       "title_vi": "Cho tôi một tách trà nóng, hẹn ở sân bay Đại Hưng!",
-      "story_bridge": "Vài ngày sau Mary khỏi ốm hẳn. Cuối tuần hai bạn cùng Thầy Vương uống trà sáng, rồi Lý Văn đi cùng Mary ra Sân bay Đại Hưng đón người nhà từ Pháp sang thăm.",
+      "story_bridge": "Bạn ghé quán trà mời Thầy Vương một tách trà nóng rồi cùng Mary ra Sân bay Đại Hưng.",
       "popup_scene": "Bàn trà truyền thống có ấm trà giấy bốc khói ở trang trái, nối liền với đường băng và nhà ga hình sao biển của Sân bay Đại Hưng có máy bay giấy trượt hạ cánh ở trang phải.",
       "interaction_design": "Kéo tách trà giấy từ khay đưa cho người nhận để lắp câu 2 tân ngữ (请 + 给 + [Người] + [Vật]) + bấm đồng hồ đếm thời lượng 1 tiếng (一个小时) ra sân bay.",
       "grammar_focus": [
@@ -3997,7 +4079,7 @@
       "title_zh": "星期六操场上的运动",
       "title_py": "Xīngqīliù cāochǎng shang de yùndòng",
       "title_vi": "Buổi sáng thể thao trên sân vận động",
-      "story_bridge": "Sau trận ốm mùa đông, Mary quyết tâm tập thể dục đều đặn như lời Thầy Vương khuyên. Sáng thứ Bảy nào cô cũng hẹn Lý Văn ra sân trường vận động.",
+      "story_bridge": "Sáng thứ Bảy, bạn ra sân vận động chạy bộ và chơi bóng rổ cùng Mary và Thầy Vương.",
       "popup_scene": "Sân vận động cắt giấy màu cam đất với cột bóng rổ bật cao, quả bóng giấy nảy trên lò xo, Lý Văn mặc đồ thể thao và Mary đang chạy bộ dưới nắng sớm.",
       "interaction_design": "Bấm nảy quả bóng giấy để đếm số lần tập (一次、两次、三次) và ghép cặp sở thích thể thao (打篮球 / 踢足球 / 跑步 / 游泳) cho từng nhân vật.",
       "grammar_focus": [
@@ -4390,7 +4472,7 @@
       "title_zh": "在安静的图书馆准备考试",
       "title_py": "Zài ānjìng de túshūguǎn zhǔnbèi kǎoshì",
       "title_vi": "Ôn thi tiếng Hán trong thư viện yên tĩnh",
-      "story_bridge": "Thoắt cái đã cuối học kỳ! Để chuẩn bị cho bài kiểm tra tiếng Hán của Thầy Vương tuần tới, Lý Văn và Mary mang vở, bút chì và từ điển vào thư viện ôn bài.",
+      "story_bridge": "Trước kỳ thi, bạn mang từ điển vào thư viện yên tĩnh ôn bài cùng Mary.",
       "popup_scene": "Những kệ sách cao vút bằng giấy xếp tầng mở ra như đàn accordion, ở giữa là chiếc bàn đọc sách có đèn bàn giấy màu xanh lá cùng Lý Văn và Mary chụm đầu ôn tập.",
       "interaction_design": "Kéo nối hai mảnh ghép nguyên nhân [因为...] và kết quả [所以...] khớp răng cưa giấy với nhau để đèn bàn thư viện bật sáng.",
       "grammar_focus": [
@@ -4783,7 +4865,7 @@
       "title_zh": "玛丽的北京四季相册",
       "title_py": "Mǎlì de Běijīng sìjì xiàngcè",
       "title_vi": "Cuốn album ảnh Bốn Mùa Bắc Kinh của Mary",
-      "story_bridge": "Kỳ thi kết thúc với kết quả xuất sắc! Thời gian thấm thoắt trôi qua đủ bốn mùa ở Bắc Kinh, Mary mang cuốn album ảnh tự chụp khoe với Thầy Vương và Lý Văn.",
+      "story_bridge": "Bạn ngắm nhìn bốn mùa Bắc Kinh qua album ảnh mà Mary chụp suốt một năm.",
       "popup_scene": "Vòng xoay 4 cánh giấy lập thể (Carousel Pop-up): xoay nhẹ trang sách sẽ mở lần lượt 4 góc cảnh Xuân hoa nở – Hạ dưa hấu – Thu lá vàng đỏ – Đông tuyết trắng.",
       "interaction_design": "Xoay đĩa giấy 4 mùa (春天 / 夏天 / 秋天 / 冬天) để tán cây giấy trên sân trường tự đổi màu lá (xanh non → xanh đậm → vàng đỏ → phủ tuyết) kèm câu miêu tả khí hậu.",
       "grammar_focus": [
@@ -5169,7 +5251,7 @@
       "title_zh": "给玛丽过一个惊喜生日",
       "title_py": "Gěi Mǎlì guò yí gè jīngxǐ shēngrì",
       "title_vi": "Bữa tiệc sinh nhật bất ngờ cho Mary",
-      "story_bridge": "Tròn một năm kể từ ngày đầu gặp nhau ở lớp cũng chính là sinh nhật của Mary! Lý Văn, Thầy Vương và chú mèo Mimi đội mũ giấy bí mật tổ chức tiệc mừng cho cô.",
+      "story_bridge": "Hôm nay là sinh nhật Mary! Bạn mang quà tới phòng khách cùng Thầy Vương và mèo Mimi.",
       "popup_scene": "Chiếc bánh kem sinh nhật 2 tầng bằng giấy bật thẳng dậy ở chính giữa gáy sách với ngọn nến giấy lấp lánh; xung quanh là Thầy Vương, Lý Văn, Mary và mèo Mimi đội mũ chóp.",
       "interaction_design": "Thổi/chạm tắt nến giấy trên bánh kem và mở hộp quà giấy 3D để học cấu trúc tặng quà (送给玛丽一块白色的手表) & trình tự 先……再…….",
       "grammar_focus": [
@@ -5555,7 +5637,7 @@
       "title_zh": "坐地铁出发，下一站西安！",
       "title_py": "Zuò dìtiě chūfā, xià yí zhàn Xī'ān!",
       "title_vi": "Lên tàu điện ngầm khởi hành — Trạm tiếp theo: Tây An!",
-      "story_bridge": "Khép lại năm học đầu tiên đầy kỷ niệm (và gửi mèo Mimi nhờ Thầy Vương chăm giúp vài hôm), Lý Văn cùng Mary kéo vali đi tàu điện ngầm ra ga lớn bắt đầu chuyến du lịch Tây An!",
+      "story_bridge": "Bạn kéo vali đi vào ga tàu điện ngầm, bắt đầu chuyến du lịch tới thành phố Tây An!",
       "popup_scene": "Sa bàn bản đồ gấp nổi mở rộng toàn cảnh: Ngã tư đường phố, Ga tàu điện ngầm với đoàn tàu giấy trượt trên rãnh cắt, Ngân hàng đối diện Bưu điện và Khách sạn phía xa.",
       "interaction_design": "Kéo đoàn tàu điện ngầm giấy trượt qua 3 trạm từ 路口 → 地铁站 → 银行对面 để ghép câu chỉ đường 从……往左边走 & phương vị đối chiếu 对面 / 旁边.",
       "grammar_focus": [
