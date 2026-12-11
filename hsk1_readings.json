@@ -48,6 +48,30 @@
           "zh": "太好了！王老师也是我的老师。我们是同学！",
           "py": "Tài hǎo le! Wáng lǎoshī yě shì wǒ de lǎoshī. Wǒmen shì tóngxué!",
           "vi": "Tốt quá rồi! Thầy Vương cũng là thầy của mình. Chúng ta là bạn học!"
+        },
+        {
+          "sp": "李文",
+          "zh": "你还有别的朋友在这个学校学习吗？",
+          "py": "Nǐ hái yǒu bié de péngyou zài zhège xuéxiào xuéxí ma?",
+          "vi": "Bạn còn có bạn bè nào khác học ở trường này không?"
+        },
+        {
+          "sp": "玛丽",
+          "zh": "有，我有一个泰国朋友，她也很喜欢学汉语，可是她今天有点儿忙。",
+          "py": "Yǒu, wǒ yǒu yí gè Tàiguó péngyou, tā yě hěn xǐhuan xué Hànyǔ, kěshì tā jīntiān yǒudiǎnr máng.",
+          "vi": "Có chứ, mình có một người bạn Thái Lan, bạn ấy cũng rất thích học tiếng Hán, nhưng hôm nay bạn ấy hơi bận."
+        },
+        {
+          "sp": "李文",
+          "zh": "没关系，明天我们可以一起去教室上课。谢谢你，再见！",
+          "py": "Méi guānxi, míngtiān wǒmen kěyǐ yìqǐ qù jiàoshì shàngkè. Xièxie nǐ, zàijiàn!",
+          "vi": "Không sao đâu, ngày mai chúng mình có thể cùng nhau lên lớp học. Cảm ơn bạn, tạm biệt!"
+        },
+        {
+          "sp": "玛丽",
+          "zh": "不客气！明天见，再见！",
+          "py": "Bú kèqi! Míngtiān jiàn, zàijiàn!",
+          "vi": "Đừng khách sáo! Hẹn gặp ngày mai, tạm biệt!"
         }
       ],
       "questions": [
@@ -68,6 +92,15 @@
             "李文和玛丽的老师"
           ],
           "ans": 2
+        },
+        {
+          "q": "玛丽的泰国朋友今天怎么样？(Bạn Thái Lan của Mary hôm nay thế nào?)",
+          "opts": [
+            "有点儿忙",
+            "在睡觉",
+            "去机场了"
+          ],
+          "ans": 0
         }
       ]
     },
@@ -86,9 +119,9 @@
       "lines": [
         {
           "sp": "",
-          "zh": "大家好！我今年二十二岁。",
-          "py": "Dàjiā hǎo! Wǒ jīnnián èrshí'èr suì.",
-          "vi": "Chào mọi người! Năm nay tôi 22 tuổi."
+          "zh": "大家好！我今年二十二岁，是一名大学生。",
+          "py": "Dàjiā hǎo! Wǒ jīnnián èrshí'èr suì, shì yì míng dàxuéshēng.",
+          "vi": "Chào mọi người! Năm nay tôi 22 tuổi, là một sinh viên đại học."
         },
         {
           "sp": "",
@@ -104,21 +137,39 @@
         },
         {
           "sp": "",
-          "zh": "我妈妈是老师，她的工作很忙。",
-          "py": "Wǒ māma shì lǎoshī, tā de gōngzuò hěn máng.",
-          "vi": "Mẹ tôi là giáo viên, công việc của bà rất bận."
+          "zh": "我妈妈今年四十八岁，她是中学老师，她的工作很忙。",
+          "py": "Wǒ māma jīnnián sìshíbā suì, tā shì zhōngxué lǎoshī, tā de gōngzuò hěn máng.",
+          "vi": "Mẹ tôi năm nay 48 tuổi, bà là giáo viên trung học, công việc của bà rất bận."
         },
         {
           "sp": "",
-          "zh": "我哥哥有两个孩子：一个儿子，一个女儿。",
-          "py": "Wǒ gēge yǒu liǎng gè háizi: yí gè érzi, yí gè nǚ'ér.",
-          "vi": "Anh trai tôi có hai người con: một con trai, một con gái."
+          "zh": "我哥哥今年三十岁，他在一家大公司工作。",
+          "py": "Wǒ gēge jīnnián sānshí suì, tā zài yì jiā dà gōngsī gōngzuò.",
+          "vi": "Anh trai tôi năm nay 30 tuổi, anh ấy làm việc ở một công ty lớn."
         },
         {
           "sp": "",
-          "zh": "我没有姐姐，也没有弟弟。你家有几口人呢？",
-          "py": "Wǒ méiyǒu jiějie, yě méiyǒu dìdi. Nǐ jiā yǒu jǐ kǒu rén ne?",
-          "vi": "Tôi không có chị gái, cũng không có em trai. Còn nhà bạn có mấy người?"
+          "zh": "我哥哥有两个孩子：一个儿子，一个女儿。他们都是小学生。",
+          "py": "Wǒ gēge yǒu liǎng gè háizi: yí gè érzi, yí gè nǚ'ér. Tāmen dōu shì xiǎoxuéshēng.",
+          "vi": "Anh trai tôi có hai người con: một con trai, một con gái. Chúng đều là học sinh tiểu học."
+        },
+        {
+          "sp": "",
+          "zh": "我妹妹今年十六岁，她是中学生，非常喜欢读书和唱歌。",
+          "py": "Wǒ mèimei jīnnián shíliù suì, tā shì zhōngxuéshēng, fēicháng xǐhuan dúshū hé chànggē.",
+          "vi": "Em gái tôi năm nay 16 tuổi, là học sinh trung học, vô cùng thích đọc sách và ca hát."
+        },
+        {
+          "sp": "",
+          "zh": "我没有姐姐，也没有弟弟，可是我们一家人都非常高兴。",
+          "py": "Wǒ méiyǒu jiějie, yě méiyǒu dìdi, kěshì wǒmen yì jiā rén dōu fēicháng gāoxìng.",
+          "vi": "Tôi không có chị gái, cũng không có em trai, nhưng cả nhà tôi đều rất vui vẻ."
+        },
+        {
+          "sp": "",
+          "zh": "你家有几口人呢？他们都在哪儿工作？",
+          "py": "Nǐ jiā yǒu jǐ kǒu rén ne? Tāmen dōu zài nǎr gōngzuò?",
+          "vi": "Còn nhà bạn có mấy người? Họ đều làm việc ở đâu?"
         }
       ],
       "questions": [
@@ -132,13 +183,22 @@
           "ans": 1
         },
         {
-          "q": "哥哥有几个孩子？(Anh trai có mấy người con?)",
+          "q": "哥哥在哪儿工作？(Anh trai làm việc ở đâu?)",
           "opts": [
-            "一个",
-            "两个",
-            "三个"
+            "医院",
+            "学校",
+            "一家大公司"
           ],
-          "ans": 1
+          "ans": 2
+        },
+        {
+          "q": "妹妹今年几岁？(Em gái năm nay bao nhiêu tuổi?)",
+          "opts": [
+            "十六岁",
+            "二十二岁",
+            "三十岁"
+          ],
+          "ans": 0
         }
       ]
     },
@@ -186,9 +246,27 @@
         },
         {
           "sp": "李文",
-          "zh": "没关系，今天中午你来我家吃饺子吧！",
-          "py": "Méi guānxi, jīntiān zhōngwǔ nǐ lái wǒ jiā chī jiǎozi ba!",
-          "vi": "Không sao đâu, trưa nay bạn đến nhà mình ăn sủi cảo nhé!"
+          "zh": "没关系，今天中午你来我家吃饺子吧！我做很多菜。",
+          "py": "Méi guānxi, jīntiān zhōngwǔ nǐ lái wǒ jiā chī jiǎozi ba! Wǒ zuò hěn duō cài.",
+          "vi": "Không sao đâu, trưa nay bạn đến nhà mình ăn sủi cảo nhé! Mình sẽ nấu nhiều món."
+        },
+        {
+          "sp": "小王",
+          "zh": "太好了！吃完午饭，下午我们做什么？",
+          "py": "Tài hǎo le! Chī wán wǔfàn, xiàwǔ wǒmen zuò shénme?",
+          "vi": "Tuyệt quá! Ăn trưa xong, buổi chiều chúng ta làm gì?"
+        },
+        {
+          "sp": "李文",
+          "zh": "我买了一台新电脑，下午我们可以在家看电影，也可以喝茶说话。",
+          "py": "Wǒ mǎi le yì tái xīn diànnǎo, xiàwǔ wǒmen kěyǐ zài jiā kàn diànyǐng, yě kěyǐ hē chá shuōhuà.",
+          "vi": "Mình mới mua một chiếc máy tính mới, buổi chiều chúng mình có thể xem phim ở nhà, cũng có thể uống trà nói chuyện."
+        },
+        {
+          "sp": "小王",
+          "zh": "好的！我去买一些水果带去你家。一会儿见！",
+          "py": "Hǎo de! Wǒ qù mǎi yìxiē shuǐguǒ dài qù nǐ jiā. Yíhuìr jiàn!",
+          "vi": "Được luôn! Mình đi mua một ít hoa quả mang tới nhà bạn. Lát nữa gặp nhé!"
         }
       ],
       "questions": [
@@ -209,6 +287,15 @@
             "不知道"
           ],
           "ans": 1
+        },
+        {
+          "q": "小王要买什么带去李文家？(Tiểu Vương sẽ mua gì mang tới nhà Lý Văn?)",
+          "opts": [
+            "一些水果",
+            "新电脑",
+            "牛奶"
+          ],
+          "ans": 0
         }
       ]
     },
@@ -232,33 +319,51 @@
         },
         {
           "sp": "女儿",
-          "zh": "明天我想去超市买一些东西。",
-          "py": "Míngtiān wǒ xiǎng qù chāoshì mǎi yìxiē dōngxi.",
-          "vi": "Ngày mai con muốn đi siêu thị mua một ít đồ."
+          "zh": "明天上午我想去超市买一些东西。",
+          "py": "Míngtiān shàngwǔ wǒ xiǎng qù chāoshì mǎi yìxiē dōngxi.",
+          "vi": "Sáng mai con muốn đi siêu thị mua một ít đồ."
         },
         {
           "sp": "妈妈",
-          "zh": "你想买什么？",
-          "py": "Nǐ xiǎng mǎi shénme?",
-          "vi": "Con muốn mua gì?"
+          "zh": "你想买什么？家里还有很多米饭。",
+          "py": "Nǐ xiǎng mǎi shénme? Jiālǐ hái yǒu hěn duō mǐfàn.",
+          "vi": "Con muốn mua gì? Ở nhà vẫn còn nhiều gạo mà."
         },
         {
           "sp": "女儿",
-          "zh": "我想买牛奶、鸡蛋、面包和米饭。那边也有很好吃的包子。",
-          "py": "Wǒ xiǎng mǎi niúnǎi, jīdàn, miànbāo hé mǐfàn. Nàbiān yě yǒu hěn hǎochī de bāozi.",
-          "vi": "Con muốn mua sữa bò, trứng gà, bánh mì và gạo. Bên kia cũng có bánh bao rất ngon."
+          "zh": "我想买牛奶、鸡蛋、面包和水果。那边也有很好吃的包子。",
+          "py": "Wǒ xiǎng mǎi niúnǎi, jīdàn, miànbāo hé shuǐguǒ. Nàbiān yě yǒu hěn hǎochī de bāozi.",
+          "vi": "Con muốn mua sữa bò, trứng gà, bánh mì và hoa quả. Bên kia cũng có bánh bao rất ngon."
         },
         {
           "sp": "妈妈",
-          "zh": "你怎么去超市？",
-          "py": "Nǐ zěnme qù chāoshì?",
-          "vi": "Con đi siêu thị bằng cách nào?"
+          "zh": "对了，明天晚上我们在家吃晚饭，你再买一些菜吧。",
+          "py": "Duìle, míngtiān wǎnshang wǒmen zài jiā chī wǎnfàn, nǐ zài mǎi yìxiē cài ba.",
+          "vi": "À đúng rồi, tối mai nhà mình ăn cơm tối ở nhà, con mua thêm ít rau nữa nhé."
         },
         {
           "sp": "女儿",
-          "zh": "我坐出租车去。买完东西我给你打电话。",
-          "py": "Wǒ zuò chūzūchē qù. Mǎi wán dōngxi wǒ gěi nǐ dǎ diànhuà.",
-          "vi": "Con đi taxi tới đó. Mua xong đồ con sẽ gọi điện cho mẹ."
+          "zh": "好的，没问题！那家超市很大，东西都很便宜。",
+          "py": "Hǎo de, méi wèntí! Nà jiā chāoshì hěn dà, dōngxi dōu hěn piányi.",
+          "vi": "Vâng, không vấn đề gì! Siêu thị đó rất lớn, đồ đạc đều rất rẻ."
+        },
+        {
+          "sp": "妈妈",
+          "zh": "你怎么去超市？那里离我们家有点儿远。",
+          "py": "Nǐ zěnme qù chāoshì? Nàlǐ lí wǒmen jiā yǒudiǎnr yuǎn.",
+          "vi": "Con đi siêu thị bằng cách nào? Chỗ đó hơi xa nhà mình."
+        },
+        {
+          "sp": "女儿",
+          "zh": "我坐出租车去。买完东西我用手机给你打电话。",
+          "py": "Wǒ zuò chūzūchē qù. Mǎi wán dōngxi wǒ yòng shǒujī gěi nǐ dǎ diànhuà.",
+          "vi": "Con đi taxi tới đó. Mua xong đồ con sẽ dùng điện thoại gọi cho mẹ."
+        },
+        {
+          "sp": "妈妈",
+          "zh": "好，你的手机号是多少？我再记一下。",
+          "py": "Hǎo, nǐ de shǒujīhào shì duōshao? Wǒ zài jì yíxià.",
+          "vi": "Ừ, số điện thoại của con là bao nhiêu? Mẹ lưu lại một chút."
         }
       ],
       "questions": [
@@ -279,6 +384,15 @@
             "开车"
           ],
           "ans": 0
+        },
+        {
+          "q": "妈妈让女儿再买什么？(Mẹ bảo con gái mua thêm gì?)",
+          "opts": [
+            "衣服",
+            "一些菜",
+            "杯子"
+          ],
+          "ans": 1
         }
       ]
     },
@@ -315,21 +429,39 @@
         },
         {
           "sp": "李文",
-          "zh": "我晚上六点半下班。有事吗？",
-          "py": "Wǒ wǎnshang liù diǎn bàn xiàbān. Yǒu shì ma?",
-          "vi": "Mình tan làm lúc 6 giờ rưỡi tối. Có việc gì không?"
+          "zh": "我晚上六点半下班。今天公司有很多事，我非常忙。",
+          "py": "Wǒ wǎnshang liù diǎn bàn xiàbān. Jīntiān gōngsī yǒu hěn duō shì, wǒ fēicháng máng.",
+          "vi": "Mình tan làm lúc 6 giờ rưỡi tối. Hôm nay công ty có nhiều việc, mình cực kỳ bận."
         },
         {
           "sp": "大卫",
-          "zh": "我们晚上七点半去电影院看电影吧！那个电影非常好看。",
-          "py": "Wǒmen wǎnshang qī diǎn bàn qù diànyǐngyuàn kàn diànyǐng ba! Nàge diànyǐng fēicháng hǎokàn.",
-          "vi": "7 giờ rưỡi tối nay chúng ta đi rạp xem phim nhé! Bộ phim đó cực kỳ hay."
+          "zh": "那你下班以后我们去西安饭店吃晚饭，七点半去电影院看电影吧！",
+          "py": "Nà nǐ xiàbān yǐhòu wǒmen qù Xī'ān Fàndiàn chī wǎnfàn, qī diǎn bàn qù diànyǐngyuàn kàn diànyǐng ba!",
+          "vi": "Thế sau khi bạn tan làm chúng mình đi nhà hàng Tây An ăn tối, 7 giờ rưỡi đi rạp xem phim nhé!"
         },
         {
           "sp": "李文",
-          "zh": "好啊！对了，你的新手机呢？我给你发时间。",
-          "py": "Hǎo a! Duìle, nǐ de xīn shǒujī ne? Wǒ gěi nǐ fā shíjiān.",
-          "vi": "Được chứ! À đúng rồi, điện thoại mới của bạn đâu? Mình gửi giờ cho bạn."
+          "zh": "好啊！那个电影非常好看，我早就想看了。",
+          "py": "Hǎo a! Nàge diànyǐng fēicháng hǎokàn, wǒ zǎo jiù xiǎng kàn le.",
+          "vi": "Được chứ! Bộ phim đó cực kỳ hay, mình muốn xem từ lâu rồi."
+        },
+        {
+          "sp": "大卫",
+          "zh": "电影院就在饭店后边，走五分钟就到了。",
+          "py": "Diànyǐngyuàn jiù zài fàndiàn hòubian, zǒu wǔ fēnzhōng jiù dào le.",
+          "vi": "Rạp chiếu phim ở ngay phía sau nhà hàng, đi bộ 5 phút là tới."
+        },
+        {
+          "sp": "李文",
+          "zh": "太方便了！对了，我的手机呢？我找一下，一会儿见！",
+          "py": "Tài fāngbiàn le! Duìle, wǒ de shǒujī ne? Wǒ zhǎo yíxià, yíhuìr jiàn!",
+          "vi": "Tiện quá! À đúng rồi, điện thoại của mình đâu rồi? Để mình tìm một chút, lát nữa gặp nhé!"
+        },
+        {
+          "sp": "大卫",
+          "zh": "好的，晚上六点四十我们在饭店前边见！",
+          "py": "Hǎo de, wǎnshang liù diǎn sìshí wǒmen zài fàndiàn qiánbian jiàn!",
+          "vi": "Ok, 6 giờ 40 tối chúng mình gặp nhau trước cửa nhà hàng nhé!"
         }
       ],
       "questions": [
@@ -343,13 +475,22 @@
           "ans": 1
         },
         {
-          "q": "他们晚上想去做什么？(Tối nay họ muốn đi làm gì?)",
+          "q": "电影院在哪儿？(Rạp chiếu phim ở đâu?)",
           "opts": [
-            "看电影",
-            "吃晚饭",
-            "去书店"
+            "饭店后边",
+            "学校里边",
+            "医院前边"
           ],
           "ans": 0
+        },
+        {
+          "q": "他们几点在饭店前边见？(Họ gặp nhau trước nhà hàng lúc mấy giờ?)",
+          "opts": [
+            "六点半",
+            "六点四十",
+            "七点半"
+          ],
+          "ans": 1
         }
       ]
     },
@@ -367,39 +508,51 @@
       "lines": [
         {
           "sp": "",
-          "zh": "这是我的房间。我的房间不大，可是很漂亮。",
-          "py": "Zhè shì wǒ de fángjiān. Wǒ de fángjiān bú dà, kěshì hěn piàoliang.",
-          "vi": "Đây là phòng của tôi. Phòng tôi không lớn, nhưng rất đẹp."
+          "zh": "这是我的房间。我的房间不大，可是非常漂亮。",
+          "py": "Zhè shì wǒ de fángjiān. Wǒ de fángjiān bú dà, kěshì fēicháng piàoliang.",
+          "vi": "Đây là phòng của tôi. Phòng tôi không lớn, nhưng vô cùng đẹp."
         },
         {
           "sp": "",
-          "zh": "房间里有一张桌子，桌子上有一台新电脑和很多书。",
-          "py": "Fángjiān li yǒu yì zhāng zhuōzi, zhuōzi shang yǒu yì tái xīn diànnǎo hé hěn duō shū.",
-          "vi": "Trong phòng có một cái bàn, trên bàn có một chiếc máy tính mới và rất nhiều sách."
+          "zh": "房间里有一张大桌子，桌子上有一台新电脑和很多中文书。",
+          "py": "Fángjiān li yǒu yì zhāng dà zhuōzi, zhuōzi shang yǒu yì tái xīn diànnǎo hé hěn duō Zhōngwén shū.",
+          "vi": "Trong phòng có một cái bàn lớn, trên bàn có một chiếc máy tính mới và rất nhiều sách tiếng Trung."
         },
         {
           "sp": "",
-          "zh": "桌子下边有一只小猫，它非常可爱。",
-          "py": "Zhuōzi xiàbian yǒu yì zhī xiǎo māo, tā fēicháng kě'ài.",
-          "vi": "Dưới bàn có một con mèo nhỏ, nó vô cùng đáng yêu."
+          "zh": "桌子下边有一只小猫，它今年两岁，非常可爱。",
+          "py": "Zhuōzi xiàbian yǒu yì zhī xiǎo māo, tā jīnnián liǎng suì, fēicháng kě'ài.",
+          "vi": "Dưới bàn có một con mèo nhỏ, năm nay nó 2 tuổi, vô cùng đáng yêu."
         },
         {
           "sp": "",
-          "zh": "我每天晚上在房间里学习，小猫也在椅子上睡觉。",
-          "py": "Wǒ měitiān wǎnshang zài fángjiān li xuéxí, xiǎo māo yě zài yǐzi shang shuìjiào.",
-          "vi": "Mỗi tối tôi học bài trong phòng, chú mèo nhỏ cũng ngủ trên ghế."
+          "zh": "白天我去学校上课，小猫一个人在家里玩儿。",
+          "py": "Báitiān wǒ qù xuéxiào shàngkè, xiǎo māo yí gè rén zài jiālǐ wánr.",
+          "vi": "Ban ngày tôi đi học ở trường, chú mèo nhỏ chơi một mình ở nhà."
         },
         {
           "sp": "",
-          "zh": "外边有一家书店，我常常去那里买书。",
-          "py": "Wàibian yǒu yì jiā shūdiàn, wǒ chángcháng qù nàlǐ mǎi shū.",
-          "vi": "Bên ngoài có một hiệu sách, tôi thường tới đó mua sách."
+          "zh": "每天晚上我在房间里学习汉语、写汉字，小猫就在椅子上睡觉。",
+          "py": "Měitiān wǎnshang wǒ zài fángjiān li xuéxí Hànyǔ, xiě Hànzì, xiǎo māo jiù zài yǐzi shang shuìjiào.",
+          "vi": "Mỗi tối tôi học tiếng Hán, viết chữ Hán trong phòng, còn chú mèo nhỏ thì ngủ trên ghế."
         },
         {
           "sp": "",
-          "zh": "你能在照片里看见我的小猫吗？",
-          "py": "Nǐ néng zài zhàopiàn li kànjiàn wǒ de xiǎo māo ma?",
-          "vi": "Bạn có thể nhìn thấy chú mèo nhỏ của tôi trong bức ảnh không?"
+          "zh": "房间外边有一家小书店，我常常去那里买书，也会买一些东西给小猫吃。",
+          "py": "Fángjiān wàibian yǒu yì jiā xiǎo shūdiàn, wǒ chángcháng qù nàlǐ mǎi shū, yě huì mǎi yìxiē dōngxi gěi xiǎo māo chī.",
+          "vi": "Bên ngoài có một hiệu sách nhỏ, tôi thường tới đó mua sách, và cũng mua một ít đồ cho mèo nhỏ ăn."
+        },
+        {
+          "sp": "",
+          "zh": "有时候我的朋友来我家看电视，他们都很喜欢这只小猫。",
+          "py": "Yǒushíhou wǒ de péngyou lái wǒ jiā kàn diànshì, tāmen dōu hěn xǐhuan zhè zhī xiǎo māo.",
+          "vi": "Thỉnh thoảng bạn bè tôi đến nhà xem tivi, họ đều rất thích chú mèo nhỏ này."
+        },
+        {
+          "sp": "",
+          "zh": "你能在照片里看见我的小猫吗？它就在桌子下边！",
+          "py": "Nǐ néng zài zhàopiàn li kànjiàn wǒ de xiǎo māo ma? Tā jiù zài zhuōzi xiàbian!",
+          "vi": "Bạn có thể nhìn thấy chú mèo nhỏ của tôi trong bức ảnh không? Nó ở ngay dưới bàn đấy!"
         }
       ],
       "questions": [
@@ -416,10 +569,19 @@
           "q": "“我”每天晚上在房间里做什么？(Mỗi tối 'tôi' làm gì trong phòng?)",
           "opts": [
             "看电视",
-            "学习",
+            "学习汉语、写汉字",
             "做饭"
           ],
           "ans": 1
+        },
+        {
+          "q": "房间外边有什么？(Bên ngoài phòng có gì?)",
+          "opts": [
+            "一家小书店",
+            "一家医院",
+            "一个机场"
+          ],
+          "ans": 0
         }
       ]
     },
@@ -443,9 +605,9 @@
         },
         {
           "sp": "李文",
-          "zh": "我明天上午八点在学校学习。明天有两节课。",
-          "py": "Wǒ míngtiān shàngwǔ bā diǎn zài xuéxiào xuéxí. Míngtiān yǒu liǎng jié kè.",
-          "vi": "8 giờ sáng mai mình học ở trường. Ngày mai có hai tiết học."
+          "zh": "我明天上午八点在学校学习。明天上午有两节课。",
+          "py": "Wǒ míngtiān shàngwǔ bā diǎn zài xuéxiào xuéxí. Míngtiān shàngwǔ yǒu liǎng jié kè.",
+          "vi": "8 giờ sáng mai mình học ở trường. Sáng mai có hai tiết học."
         },
         {
           "sp": "安娜",
@@ -455,21 +617,39 @@
         },
         {
           "sp": "李文",
-          "zh": "第一节课是汉语课，第二节课是唱歌课。中文歌非常好听！",
-          "py": "Dì-yī jié kè shì Hànyǔ kè, dì-èr jié kè shì chànggē kè. Zhōngwén gē fēicháng hǎotīng!",
-          "vi": "Tiết đầu là tiết tiếng Hán, tiết thứ hai là tiết học hát. Nhạc tiếng Trung rất hay!"
+          "zh": "第一节课是汉语课，我们读新书，学写汉字。",
+          "py": "Dì-yī jié kè shì Hànyǔ kè, wǒmen dú xīn shū, xué xiě Hànzì.",
+          "vi": "Tiết đầu là tiết tiếng Hán, chúng mình đọc sách mới và học viết chữ Hán."
         },
         {
           "sp": "安娜",
-          "zh": "明天下午你有时间吗？前边有个公园，我们去玩儿吧。",
-          "py": "Míngtiān xiàwǔ nǐ yǒu shíjiān ma? Qiánbian yǒu gè gōngyuán, wǒmen qù wánr ba.",
-          "vi": "Chiều mai bạn có thời gian không? Đằng trước có một công viên, chúng mình đi chơi nhé."
+          "zh": "那第二节课呢？",
+          "py": "Nà dì-èr jié kè ne?",
+          "vi": "Thế còn tiết thứ hai?"
         },
         {
           "sp": "李文",
-          "zh": "好的！明天下午我在家吃完午饭就去。",
-          "py": "Hǎo de! Míngtiān xiàwǔ wǒ zài jiā chī wán wǔfàn jiù qù.",
-          "vi": "Được thôi! Chiều mai mình ăn trưa xong ở nhà rồi đi ngay."
+          "zh": "第二节课是唱歌课。王老师教我们唱中文歌，非常好听！",
+          "py": "Dì-èr jié kè shì chànggē kè. Wáng lǎoshī jiāo wǒmen chàng Zhōngwén gē, fēicháng hǎotīng!",
+          "vi": "Tiết thứ hai là tiết học hát. Thầy Vương dạy bọn mình hát nhạc tiếng Trung, cực kỳ hay!"
+        },
+        {
+          "sp": "安娜",
+          "zh": "真好玩儿！明天下午你有时间吗？学校前边有个公园，我们去玩儿吧。",
+          "py": "Zhēn hǎowánr! Míngtiān xiàwǔ nǐ yǒu shíjiān ma? Xuéxiào qiánbian yǒu gè gōngyuán, wǒmen qù wánr ba.",
+          "vi": "Vui thật đấy! Chiều mai bạn có thời gian không? Trước trường có một công viên, chúng mình đi chơi nhé."
+        },
+        {
+          "sp": "李文",
+          "zh": "有时间！明天中午我在家吃完午饭，下午两点去找你。",
+          "py": "Yǒu shíjiān! Míngtiān zhōngwǔ wǒ zài jiā chī wán wǔfàn, xiàwǔ liǎng diǎn qù zhǎo nǐ.",
+          "vi": "Có chứ! Trưa mai mình ăn cơm trưa ở nhà xong, 2 giờ chiều sẽ qua tìm bạn."
+        },
+        {
+          "sp": "安娜",
+          "zh": "太好了！那里有很多小狗和小朋友，我们明天见！",
+          "py": "Tài hǎo le! Nàlǐ yǒu hěn duō xiǎogǒu hé xiǎopéngyǒu, wǒmen míngtiān jiàn!",
+          "vi": "Tuyệt quá! Ở đó có rất nhiều chó con và các em nhỏ, hẹn gặp ngày mai nhé!"
         }
       ],
       "questions": [
@@ -490,6 +670,15 @@
             "电脑课"
           ],
           "ans": 1
+        },
+        {
+          "q": "李文明天下午几点去找安娜？(Chiều mai mấy giờ Lý Văn đi tìm Anna?)",
+          "opts": [
+            "两点",
+            "三点",
+            "五点"
+          ],
+          "ans": 0
         }
       ]
     },
@@ -525,21 +714,45 @@
         },
         {
           "sp": "售货员",
-          "zh": "好的，十五元。那边还有衣服和杯子，您看看怎么样？",
-          "py": "Hǎo de, shíwǔ yuán. Nàbiān hái yǒu yīfu hé bēizi, nín kànkan zěnmeyàng?",
-          "vi": "Vâng, 15 tệ ạ. Bên kia còn có quần áo và cốc nữa, anh/chị xem thử thế nào ạ?"
+          "zh": "好的，十五元。您还要买别的东西吗？",
+          "py": "Hǎo de, shíwǔ yuán. Nín hái yào mǎi bié de dōngxi ma?",
+          "vi": "Vâng, 15 tệ ạ. Quý khách còn muốn mua gì khác không ạ?"
         },
         {
           "sp": "顾客",
-          "zh": "那件衣服很漂亮，可是有点儿贵。这个杯子不错，我买两个。",
-          "py": "Nà jiàn yīfu hěn piàoliang, kěshì yǒudiǎnr guì. Zhège bēizi búcuò, wǒ mǎi liǎng gè.",
-          "vi": "Chiếc áo kia rất đẹp, nhưng hơi đắt. Cái cốc này được đấy, tôi mua 2 cái."
+          "zh": "我想买一件衣服。那边那些衣服怎么样？",
+          "py": "Wǒ xiǎng mǎi yí jiàn yīfu. Nàbiān nàxiē yīfu zěnmeyàng?",
+          "vi": "Tôi muốn mua một chiếc áo. Mấy bộ quần áo bên kia thế nào?"
         },
         {
           "sp": "售货员",
-          "zh": "好的，谢谢您！",
-          "py": "Hǎo de, xièxie nín!",
-          "vi": "Vâng, cảm ơn quý khách!"
+          "zh": "这边是男衣服，那边是女衣服，都很漂亮。这件两百块。",
+          "py": "Zhèbiān shì nán yīfu, nàbiān shì nǚ yīfu, dōu hěn piàoliang. Zhè jiàn liǎngbǎi kuài.",
+          "vi": "Bên này là đồ nam, bên kia là đồ nữ, đều rất đẹp. Chiếc này 200 tệ ạ."
+        },
+        {
+          "sp": "顾客",
+          "zh": "那件衣服很漂亮，可是有点儿贵。这个杯子多少钱？",
+          "py": "Nà jiàn yīfu hěn piàoliang, kěshì yǒudiǎnr guì. Zhège bēizi duōshao qián?",
+          "vi": "Chiếc áo kia rất đẹp, nhưng hơi đắt. Cái cốc này bao nhiêu tiền?"
+        },
+        {
+          "sp": "售货员",
+          "zh": "这个杯子二十块钱一个，买两个三十五块。",
+          "py": "Zhège bēizi èrshí kuài qián yí gè, mǎi liǎng gè sānshíwǔ kuài.",
+          "vi": "Cái cốc này 20 tệ một cái, mua 2 cái thì 35 tệ ạ."
+        },
+        {
+          "sp": "顾客",
+          "zh": "太好了！我买两个杯子，一共五十块钱，给你钱。",
+          "py": "Tài hǎo le! Wǒ mǎi liǎng gè bēizi, yígòng wǔshí kuài qián, gěi nǐ qián.",
+          "vi": "Tốt quá! Tôi mua 2 cái cốc, tổng cộng 50 tệ, gửi bạn tiền."
+        },
+        {
+          "sp": "售货员",
+          "zh": "谢谢您！欢迎再来！",
+          "py": "Xièxie nín! Huānyíng zài lái!",
+          "vi": "Cảm ơn quý khách! Hoan nghênh lần sau lại đến!"
         }
       ],
       "questions": [
@@ -560,6 +773,15 @@
             "有点儿贵"
           ],
           "ans": 2
+        },
+        {
+          "q": "顾客一共花了多少钱？(Khách đã trả tổng cộng bao nhiêu tiền?)",
+          "opts": [
+            "三十五块",
+            "五十块",
+            "两百块"
+          ],
+          "ans": 1
         }
       ]
     },
@@ -596,21 +818,39 @@
         },
         {
           "sp": "姐姐",
-          "zh": "去了。胡医生说没事，多喝点儿热水，再吃一点儿药就好了。",
-          "py": "Qù le. Hú yīshēng shuō méishì, duō hē diǎnr rè shuǐ, zài chī yìdiǎnr yào jiù hǎo le.",
-          "vi": "Đi rồi ạ. Bác sĩ Hồ bảo không sao, uống nhiều nước nóng và uống thêm chút thuốc là khỏi thôi."
+          "zh": "去了。昨天下午爸爸开车带他去医院找胡医生。",
+          "py": "Qù le. Zuótiān xiàwǔ bàba kāichē dài tā qù yīyuàn zhǎo Hú yīshēng.",
+          "vi": "Đi rồi ạ. Chiều qua bố đã lái xe đưa em tới bệnh viện gặp bác sĩ Hồ."
         },
         {
           "sp": "妈妈",
-          "zh": "那今天下雨不下雨？",
-          "py": "Nà jīntiān xià yǔ bu xià yǔ?",
-          "vi": "Thế hôm nay trời có mưa không?"
+          "zh": "胡医生怎么说？弟弟的病不要紧吧？",
+          "py": "Hú yīshēng zěnme shuō? Dìdi de bìng bú yàojǐn ba?",
+          "vi": "Bác sĩ Hồ nói sao? Bệnh của em không nghiêm trọng chứ?"
         },
         {
           "sp": "姐姐",
-          "zh": "不下雨，可是还是很冷。我要多穿一件衣服。",
-          "py": "Bú xià yǔ, kěshì hái shì hěn lěng. Wǒ yào duō chuān yí jiàn yīfu.",
-          "vi": "Không mưa, nhưng vẫn rất lạnh. Con phải mặc thêm một chiếc áo."
+          "zh": "胡医生说没事，多喝点儿热水，好好休息，再吃一点儿药就好了。",
+          "py": "Hú yīshēng shuō méishì, duō hē diǎnr rè shuǐ, hǎohāo xiūxi, zài chī yìdiǎnr yào jiù hǎo le.",
+          "vi": "Bác sĩ Hồ bảo không sao, uống nhiều nước nóng, nghỉ ngơi tốt và uống thêm chút thuốc là khỏi thôi."
+        },
+        {
+          "sp": "妈妈",
+          "zh": "那今天下雨不下雨？天气热不热？",
+          "py": "Nà jīntiān xià yǔ bu xià yǔ? Tiānqì rè bu rè?",
+          "vi": "Thế hôm nay trời có mưa không? Thời tiết có ấm không?"
+        },
+        {
+          "sp": "姐姐",
+          "zh": "不下雨，可是还是很冷。我要多穿一件衣服再去上班。",
+          "py": "Bú xià yǔ, kěshì hái shì hěn lěng. Wǒ yào duō chuān yí jiàn yīfu zài qù shàngbān.",
+          "vi": "Không mưa, nhưng vẫn rất lạnh. Con phải mặc thêm một chiếc áo rồi mới đi làm."
+        },
+        {
+          "sp": "妈妈",
+          "zh": "好的，你也要多喝水，不要生病了。",
+          "py": "Hǎo de, nǐ yě yào duō hē shuǐ, búyào shēngbìng le.",
+          "vi": "Ừ, con cũng phải uống nhiều nước, đừng để bị ốm nhé."
         }
       ],
       "questions": [
@@ -624,13 +864,22 @@
           "ans": 1
         },
         {
-          "q": "胡医生让弟弟怎么做？(Bác sĩ Hồ bảo em trai làm gì?)",
+          "q": "昨天谁带弟弟去医院？(Hôm qua ai đưa em trai đi bệnh viện?)",
           "opts": [
-            "多喝热水，吃一点儿药",
-            "去跑步",
-            "吃苹果"
+            "爸爸",
+            "妈妈",
+            "姐姐"
           ],
           "ans": 0
+        },
+        {
+          "q": "今天天气怎么样？(Thời tiết hôm nay thế nào?)",
+          "opts": [
+            "下雨了",
+            "很热",
+            "不下雨，可是很冷"
+          ],
+          "ans": 2
         }
       ]
     },
@@ -649,9 +898,9 @@
       "lines": [
         {
           "sp": "服务员",
-          "zh": "先生、女士，请问你们要喝点儿什么？",
-          "py": "Xiānsheng, nǚshì, qǐngwèn nǐmen yào hē diǎnr shénme?",
-          "vi": "Thưa ông, thưa bà, xin hỏi hai vị muốn uống chút gì ạ?"
+          "zh": "先生、女士，欢迎光临！请问你们要喝点儿什么？",
+          "py": "Xiānsheng, nǚshì, huānyíng guānglín! Qǐngwèn nǐmen yào hē diǎnr shénme?",
+          "vi": "Thưa ông, thưa bà, hoan nghênh quý khách! Xin hỏi hai vị muốn uống chút gì ạ?"
         },
         {
           "sp": "李文",
@@ -660,46 +909,73 @@
           "vi": "Làm ơn cho tôi một tách trà. Tôi có thể xem qua thực đơn một chút không?"
         },
         {
-          "sp": "玛丽",
-          "zh": "我们昨天看了一个电影，今天早上吃了早饭就来了。",
-          "py": "Wǒmen zuótiān kàn le yí gè diànyǐng, jīntiān zǎoshang chī le zǎofàn jiù lái le.",
-          "vi": "Hôm qua bọn mình đã xem một bộ phim, sáng nay ăn sáng xong là tới luôn."
-        },
-        {
-          "sp": "李文",
-          "zh": "你男朋友的飞机几点到北京？",
-          "py": "Nǐ nánpéngyou de fēijī jǐ diǎn dào Běijīng?",
-          "vi": "Máy bay của bạn trai bạn mấy giờ hạ cánh ở Bắc Kinh?"
+          "sp": "服务员",
+          "zh": "当然可以，给您菜单。女士您要喝什么？",
+          "py": "Dāngrán kěyǐ, gěi nín càidān. Nǚshì nín yào hē shénme?",
+          "vi": "Tất nhiên được ạ, gửi anh thực đơn. Thưa cô, cô muốn uống gì ạ?"
         },
         {
           "sp": "玛丽",
-          "zh": "下午三点到大兴机场。我们开车去接他吧！",
-          "py": "Xiàwǔ sān diǎn dào Dàxīng Jīchǎng. Wǒmen kāichē qù jiē tā ba!",
-          "vi": "3 giờ chiều tới sân bay Đại Hưng. Chúng mình lái xe đi đón anh ấy nhé!"
+          "zh": "我也要一杯热茶，谢谢。李文，你昨天做什么了？",
+          "py": "Wǒ yě yào yì bēi rè chá, xièxie. Lǐ Wén, nǐ zuótiān zuò shénme le?",
+          "vi": "Tôi cũng muốn một tách trà nóng, cảm ơn. Lý Văn, hôm qua bạn đã làm gì thế?"
         },
         {
           "sp": "李文",
-          "zh": "太好了！我们都爱北京，还想去西安玩儿几天。大兴机场见！",
-          "py": "Tài hǎo le! Wǒmen dōu ài Běijīng, hái xiǎng qù Xī'ān wánr jǐ tiān. Dàxīng Jīchǎng jiàn!",
-          "vi": "Tuyệt quá! Chúng ta đều yêu Bắc Kinh, còn muốn đi Tây An chơi vài ngày nữa. Hẹn gặp ở sân bay Đại Hưng!"
+          "zh": "我昨天看了一个中国电影，今天早上吃了早饭、读了一会儿书就来了。",
+          "py": "Wǒ zuótiān kàn le yí gè Zhōngguó diànyǐng, jīntiān zǎoshang chī le zǎofàn, dú le yíhuìr shū jiù lái le.",
+          "vi": "Hôm qua mình đã xem một bộ phim Trung Quốc, sáng nay ăn sáng, đọc sách một lát rồi tới đây luôn."
+        },
+        {
+          "sp": "李文",
+          "zh": "对了，你男朋友的飞机几点到北京？",
+          "py": "Duìle, nǐ nánpéngyou de fēijī jǐ diǎn dào Běijīng?",
+          "vi": "À đúng rồi, máy bay của bạn trai bạn mấy giờ hạ cánh ở Bắc Kinh?"
+        },
+        {
+          "sp": "玛丽",
+          "zh": "下午三点到大兴机场。我们开车去接他吧！开车只要一个小时。",
+          "py": "Xiàwǔ sān diǎn dào Dàxīng Jīchǎng. Wǒmen kāichē qù jiē tā ba! Kāichē zhǐ yào yí gè xiǎoshí.",
+          "vi": "3 giờ chiều tới sân bay Đại Hưng. Chúng mình lái xe đi đón anh ấy nhé! Lái xe chỉ mất 1 tiếng thôi."
+        },
+        {
+          "sp": "李文",
+          "zh": "去年我坐火车去过一次西安，那里特别好玩儿。",
+          "py": "Qùnián wǒ zuò huǒchē qù guo yí cì Xī'ān, nàlǐ tèbié hǎowánr.",
+          "vi": "Năm ngoái mình đi tàu hỏa tới Tây An một lần, ở đó cực kỳ vui."
+        },
+        {
+          "sp": "玛丽",
+          "zh": "太好了！我们都爱北京，还想明年一起去西安玩儿几天。大兴机场见！",
+          "py": "Tài hǎo le! Wǒmen dōu ài Běijīng, hái xiǎng míngnián yìqǐ qù Xī'ān wánr jǐ tiān. Dàxīng Jīchǎng jiàn!",
+          "vi": "Tuyệt quá! Chúng ta đều yêu Bắc Kinh, còn muốn năm sau cùng nhau đi Tây An chơi vài ngày nữa. Hẹn gặp ở sân bay Đại Hưng!"
         }
       ],
       "questions": [
         {
-          "q": "李文要喝什么？(Lý Văn muốn uống gì?)",
+          "q": "李文和玛丽都要喝什么？(Lý Văn và Mary đều muốn uống gì?)",
           "opts": [
             "牛奶",
-            "一杯茶",
-            "热水"
+            "茶",
+            "果汁"
           ],
           "ans": 1
         },
         {
-          "q": "他们怎么去大兴机场接人？(Họ đi sân bay Đại Hưng đón người bằng gì?)",
+          "q": "开车去大兴机场要多长时间？(Lái xe tới sân bay Đại Hưng mất bao lâu?)",
           "opts": [
-            "开车",
-            "坐火车",
-            "坐飞机"
+            "半个小时",
+            "一个小时",
+            "两个小时"
+          ],
+          "ans": 1
+        },
+        {
+          "q": "他们明年还想去哪儿玩儿？(Năm sau họ còn muốn đi đâu chơi?)",
+          "opts": [
+            "西安",
+            "法国",
+            "泰国"
           ],
           "ans": 0
         }
